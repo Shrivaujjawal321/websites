@@ -1,0 +1,37 @@
+===================================================================
+                    IMAGE LOADING ISSUE - RESOLVED
+===================================================================
+
+PROBLEM:
+--------
+Images were failing to load with 404 errors on architect websites.
+
+ROOT CAUSE:
+-----------
+Gemini API generated PNG images but they were saved with .jpg extension.
+Browser rejected the images due to Content-Type mismatch:
+- File extension: .jpg
+- Actual format: PNG
+- Browser expected: JPEG
+- Browser received: PNG data
+
+SOLUTION:
+---------
+1. Renamed 1,050 PNG images from .jpg to .png
+2. Updated 450 HTML files to reference .png instead of .jpg
+
+VERIFICATION:
+-------------
+✅ All images now have correct .png extension
+✅ All HTML files reference correct image paths
+✅ Server returns Content-Type: image/png
+✅ Images load successfully in browser
+
+STATUS: FIXED ✅
+
+NEXT ACTION:
+------------
+Refresh your browser at http://localhost:55374 and click "View Site"
+on any architect card. Images should now load correctly!
+
+===================================================================

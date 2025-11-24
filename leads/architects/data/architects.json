@@ -1,0 +1,3615 @@
+[
+  {
+    "id": 1,
+    "name": "Saket Design Consultancy",
+    "slug": "saket-design-consultancy",
+    "location": "South Extension",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Commercial Spaces",
+      "Sustainable Architecture",
+      "Urban Planning",
+      "Heritage Conservation"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 19,
+    "website_path": "businesses/saket-design-consultancy/website/index.html",
+    "original_folder": "Saket Design Consultancy",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/saket-design-consultancy/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 2,
+    "name": "Priya Kapoor Design Consultancy",
+    "slug": "priya-kapoor-design-consultancy",
+    "location": "Vasant Vihar",
+    "founder": "Priya Kapoor",
+    "specialization": [
+      "Interior Architecture",
+      "Landscape Architecture",
+      "Educational Spaces",
+      "Sustainable Architecture"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 23,
+    "website_path": "businesses/priya-kapoor-design-consultancy/website/index.html",
+    "original_folder": "Priya Kapoor Design Consultancy",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/priya-kapoor-design-consultancy/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 3,
+    "name": "Innovative Building Designers",
+    "slug": "innovative-building-designers",
+    "location": "Paschim Vihar",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Sustainable Architecture",
+      "Healthcare Architecture",
+      "Heritage Conservation",
+      "Residential Design"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 15,
+    "website_path": "businesses/innovative-building-designers/website/index.html",
+    "original_folder": "Innovative Building Designers",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/innovative-building-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 4,
+    "name": "Meera Kapoor Design & Build",
+    "slug": "meera-kapoor-design-and-build",
+    "location": "Janakpuri",
+    "founder": "Meera Kapoor",
+    "specialization": [
+      "Hospitality Design",
+      "Educational Spaces"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 15,
+    "website_path": "businesses/meera-kapoor-design-and-build/website/index.html",
+    "original_folder": "Meera Kapoor Design & Build",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/meera-kapoor-design-and-build/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 5,
+    "name": "Karan Mehta Interior Architects",
+    "slug": "karan-mehta-interior-architects",
+    "location": "Defence Colony",
+    "founder": "Karan Mehta",
+    "specialization": [
+      "Interior Architecture",
+      "Landscape Architecture",
+      "Heritage Conservation",
+      "Commercial Spaces"
+    ],
+    "style": "Industrial Chic",
+    "experience": 11,
+    "website_path": "businesses/karan-mehta-interior-architects/website/index.html",
+    "original_folder": "Karan Mehta Interior Architects",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/karan-mehta-interior-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 6,
+    "name": "Canvas Associates",
+    "slug": "canvas-associates",
+    "location": "Janakpuri",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Commercial Spaces",
+      "Hospitality Design",
+      "Residential Design",
+      "Landscape Architecture"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 13,
+    "website_path": "businesses/canvas-associates/website/index.html",
+    "original_folder": "Canvas Associates",
+    "build_status": "built",
+    "thumbnail": "businesses/canvas-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 7,
+    "name": "Nexus Architects",
+    "slug": "nexus-architects",
+    "location": "Gurugram DLF Phase 1",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Educational Spaces",
+      "Residential Design"
+    ],
+    "style": "Industrial Chic",
+    "experience": 8,
+    "website_path": "businesses/nexus-architects/website/index.html",
+    "original_folder": "Nexus Architects",
+    "build_status": "built",
+    "thumbnail": "businesses/nexus-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 8,
+    "name": "Saket Construction Consultants",
+    "slug": "saket-construction-consultants",
+    "location": "Malviya Nagar",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Sustainable Architecture",
+      "Landscape Architecture",
+      "Heritage Conservation"
+    ],
+    "style": "Minimalist",
+    "experience": 11,
+    "website_path": "businesses/saket-construction-consultants/website/index.html",
+    "original_folder": "Saket Construction Consultants",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/saket-construction-consultants/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 9,
+    "name": "Silhouette Associates",
+    "slug": "silhouette-associates",
+    "location": "Karol Bagh",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Urban Planning",
+      "Commercial Spaces",
+      "Residential Design"
+    ],
+    "style": "Neo-Classical",
+    "experience": 21,
+    "website_path": "businesses/silhouette-associates/website/index.html",
+    "original_folder": "Silhouette Associates",
+    "build_status": "built",
+    "thumbnail": "businesses/silhouette-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 10,
+    "name": "Greater Kailash Architect & Associates",
+    "slug": "greater-kailash-architect-and-associates",
+    "location": "Hauz Khas",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Hospitality Design",
+      "Landscape Architecture",
+      "Interior Architecture"
+    ],
+    "style": "Minimalist",
+    "experience": 11,
+    "website_path": "businesses/greater-kailash-architect-and-associates/website/index.html",
+    "original_folder": "Greater Kailash Architect & Associates",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/greater-kailash-architect-and-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 11,
+    "name": "Premium Design & Build",
+    "slug": "premium-design-and-build",
+    "location": "Chanakyapuri",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Interior Architecture",
+      "Healthcare Architecture",
+      "Hospitality Design"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 18,
+    "website_path": "businesses/premium-design-and-build/website/index.html",
+    "original_folder": "Premium Design & Build",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/premium-design-and-build/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 12,
+    "name": "Innovative Space Designers",
+    "slug": "innovative-space-designers",
+    "location": "Chanakyapuri",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Sustainable Architecture",
+      "Hospitality Design"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 15,
+    "website_path": "businesses/innovative-space-designers/website/index.html",
+    "original_folder": "Innovative Space Designers",
+    "build_status": "built",
+    "thumbnail": "businesses/innovative-space-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 13,
+    "name": "Vasant Vihar Planning Consultants",
+    "slug": "vasant-vihar-planning-consultants",
+    "location": "Pitampura",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Hospitality Design",
+      "Educational Spaces",
+      "Landscape Architecture"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 14,
+    "website_path": "businesses/vasant-vihar-planning-consultants/website/index.html",
+    "original_folder": "Vasant Vihar Planning Consultants",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/vasant-vihar-planning-consultants/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 14,
+    "name": "Urban Design Workshop",
+    "slug": "urban-design-workshop",
+    "location": "Saket",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Sustainable Architecture",
+      "Healthcare Architecture",
+      "Interior Architecture",
+      "Hospitality Design"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 19,
+    "website_path": "businesses/urban-design-workshop/website/index.html",
+    "original_folder": "Urban Design Workshop",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/urban-design-workshop/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 15,
+    "name": "Gaurav Kapoor Building Designers",
+    "slug": "gaurav-kapoor-building-designers",
+    "location": "Saket",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Residential Design",
+      "Healthcare Architecture",
+      "Sustainable Architecture"
+    ],
+    "style": "Neo-Classical",
+    "experience": 16,
+    "website_path": "businesses/gaurav-kapoor-building-designers/website/index.html",
+    "original_folder": "Gaurav Kapoor Building Designers",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/gaurav-kapoor-building-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 16,
+    "name": "Canvas Associates",
+    "slug": "canvas-associates",
+    "location": "Connaught Place",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Interior Architecture",
+      "Sustainable Architecture"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 16,
+    "website_path": "businesses/canvas-associates/website/index.html",
+    "original_folder": "Canvas Associates",
+    "build_status": "built",
+    "thumbnail": "businesses/canvas-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 17,
+    "name": "Manish Kapoor Planning Consultants",
+    "slug": "manish-kapoor-planning-consultants",
+    "location": "Vasant Kunj",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Healthcare Architecture",
+      "Hospitality Design"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 18,
+    "website_path": "businesses/manish-kapoor-planning-consultants/website/index.html",
+    "original_folder": "Manish Kapoor Planning Consultants",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/manish-kapoor-planning-consultants/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 18,
+    "name": "Defence Colony Planning Studio",
+    "slug": "defence-colony-planning-studio",
+    "location": "Gurugram DLF Phase 1",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Sustainable Architecture",
+      "Heritage Conservation"
+    ],
+    "style": "Industrial Chic",
+    "experience": 25,
+    "website_path": "businesses/defence-colony-planning-studio/website/index.html",
+    "original_folder": "Defence Colony Planning Studio",
+    "build_status": "built",
+    "thumbnail": "businesses/defence-colony-planning-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 19,
+    "name": "Matrix Design Studio",
+    "slug": "matrix-design-studio",
+    "location": "Vasant Vihar",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Sustainable Architecture",
+      "Landscape Architecture",
+      "Educational Spaces"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 13,
+    "website_path": "businesses/matrix-design-studio/website/index.html",
+    "original_folder": "Matrix Design Studio",
+    "build_status": "built",
+    "thumbnail": "businesses/matrix-design-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 20,
+    "name": "Innovative Space Designers",
+    "slug": "innovative-space-designers",
+    "location": "Janakpuri",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Heritage Conservation",
+      "Educational Spaces",
+      "Urban Planning",
+      "Sustainable Architecture"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 12,
+    "website_path": "businesses/innovative-space-designers/website/index.html",
+    "original_folder": "Innovative Space Designers",
+    "build_status": "built",
+    "thumbnail": "businesses/innovative-space-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 21,
+    "name": "Amit Bhatia Building Designers",
+    "slug": "amit-bhatia-building-designers",
+    "location": "Kalkaji",
+    "founder": "Amit Bhatia",
+    "specialization": [
+      "Residential Design",
+      "Interior Architecture",
+      "Urban Planning",
+      "Commercial Spaces"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 14,
+    "website_path": "businesses/amit-bhatia-building-designers/website/index.html",
+    "original_folder": "Amit Bhatia Building Designers",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/amit-bhatia-building-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 22,
+    "name": "Nikhil Jain Design Associates",
+    "slug": "nikhil-jain-design-associates",
+    "location": "Hauz Khas",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Residential Design",
+      "Healthcare Architecture",
+      "Landscape Architecture",
+      "Commercial Spaces"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 9,
+    "website_path": "businesses/nikhil-jain-design-associates/website/index.html",
+    "original_folder": "Nikhil Jain Design Associates",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/nikhil-jain-design-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 23,
+    "name": "Ritu Sharma Construction Consultants",
+    "slug": "ritu-sharma-construction-consultants",
+    "location": "Preet Vihar",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Educational Spaces",
+      "Commercial Spaces"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 16,
+    "website_path": "businesses/ritu-sharma-construction-consultants/website/index.html",
+    "original_folder": "Ritu Sharma Construction Consultants",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/ritu-sharma-construction-consultants/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 24,
+    "name": "Vaastu Associates",
+    "slug": "vaastu-associates",
+    "location": "Rohini",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Interior Architecture",
+      "Educational Spaces",
+      "Residential Design",
+      "Commercial Spaces"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 9,
+    "website_path": "businesses/vaastu-associates/website/index.html",
+    "original_folder": "Vaastu Associates",
+    "build_status": "built",
+    "thumbnail": "businesses/vaastu-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 25,
+    "name": "Anita Singh Construction Consultants",
+    "slug": "anita-singh-construction-consultants",
+    "location": "Shahdara",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Sustainable Architecture",
+      "Hospitality Design",
+      "Healthcare Architecture",
+      "Educational Spaces"
+    ],
+    "style": "Minimalist",
+    "experience": 9,
+    "website_path": "businesses/anita-singh-construction-consultants/website/index.html",
+    "original_folder": "Anita Singh Construction Consultants",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/anita-singh-construction-consultants/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 26,
+    "name": "Green Park Architects",
+    "slug": "green-park-architects",
+    "location": "Janakpuri",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Healthcare Architecture",
+      "Urban Planning",
+      "Hospitality Design",
+      "Residential Design"
+    ],
+    "style": "Neo-Classical",
+    "experience": 25,
+    "website_path": "businesses/green-park-architects/website/index.html",
+    "original_folder": "Green Park Architects",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/green-park-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 27,
+    "name": "Defence Colony Space Designers",
+    "slug": "defence-colony-space-designers",
+    "location": "South Extension",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Urban Planning",
+      "Interior Architecture",
+      "Hospitality Design"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 20,
+    "website_path": "businesses/defence-colony-space-designers/website/index.html",
+    "original_folder": "Defence Colony Space Designers",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/defence-colony-space-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 28,
+    "name": "Sanjay Chopra Planning Studio",
+    "slug": "sanjay-chopra-planning-studio",
+    "location": "Gurugram DLF Phase 1",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Healthcare Architecture",
+      "Residential Design",
+      "Hospitality Design"
+    ],
+    "style": "Industrial Chic",
+    "experience": 20,
+    "website_path": "businesses/sanjay-chopra-planning-studio/website/index.html",
+    "original_folder": "Sanjay Chopra Planning Studio",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/sanjay-chopra-planning-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 29,
+    "name": "Elite Architecture Studio",
+    "slug": "elite-architecture-studio",
+    "location": "Nehru Place",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Commercial Spaces",
+      "Landscape Architecture",
+      "Hospitality Design",
+      "Heritage Conservation"
+    ],
+    "style": "Neo-Classical",
+    "experience": 21,
+    "website_path": "businesses/elite-architecture-studio/website/index.html",
+    "original_folder": "Elite Architecture Studio",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/elite-architecture-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 30,
+    "name": "Vikram Malhotra Interior Architects",
+    "slug": "vikram-malhotra-interior-architects",
+    "location": "Gurugram DLF Phase 1",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Commercial Spaces",
+      "Urban Planning"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 13,
+    "website_path": "businesses/vikram-malhotra-interior-architects/website/index.html",
+    "original_folder": "Vikram Malhotra Interior Architects",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/vikram-malhotra-interior-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 31,
+    "name": "Silhouette Architects",
+    "slug": "silhouette-architects",
+    "location": "Mayur Vihar",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Commercial Spaces",
+      "Urban Planning",
+      "Residential Design"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 15,
+    "website_path": "businesses/silhouette-architects/website/index.html",
+    "original_folder": "Silhouette Architects",
+    "build_status": "built",
+    "thumbnail": "businesses/silhouette-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 32,
+    "name": "Skyline Associates",
+    "slug": "skyline-associates",
+    "location": "Defence Colony",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Educational Spaces",
+      "Landscape Architecture"
+    ],
+    "style": "Minimalist",
+    "experience": 23,
+    "website_path": "businesses/skyline-associates/website/index.html",
+    "original_folder": "Skyline Associates",
+    "build_status": "built",
+    "thumbnail": "businesses/skyline-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 33,
+    "name": "Modern Planning Studio",
+    "slug": "modern-planning-studio",
+    "location": "Malviya Nagar",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Healthcare Architecture",
+      "Interior Architecture",
+      "Urban Planning",
+      "Commercial Spaces"
+    ],
+    "style": "Neo-Classical",
+    "experience": 19,
+    "website_path": "businesses/modern-planning-studio/website/index.html",
+    "original_folder": "Modern Planning Studio",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/modern-planning-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 34,
+    "name": "Innovative Architecture Studio",
+    "slug": "innovative-architecture-studio",
+    "location": "Janakpuri",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Educational Spaces",
+      "Interior Architecture"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 15,
+    "website_path": "businesses/innovative-architecture-studio/website/index.html",
+    "original_folder": "Innovative Architecture Studio",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/innovative-architecture-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 35,
+    "name": "Modern Space Designers",
+    "slug": "modern-space-designers",
+    "location": "Gurugram DLF Phase 1",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Urban Planning",
+      "Hospitality Design",
+      "Sustainable Architecture"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 8,
+    "website_path": "businesses/modern-space-designers/website/index.html",
+    "original_folder": "Modern Space Designers",
+    "build_status": "built",
+    "thumbnail": "businesses/modern-space-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 36,
+    "name": "Canvas Associates",
+    "slug": "canvas-associates",
+    "location": "Greater Kailash",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Educational Spaces",
+      "Sustainable Architecture",
+      "Healthcare Architecture"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 10,
+    "website_path": "businesses/canvas-associates/website/index.html",
+    "original_folder": "Canvas Associates",
+    "build_status": "built",
+    "thumbnail": "businesses/canvas-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 37,
+    "name": "Hauz Khas Architecture Studio",
+    "slug": "hauz-khas-architecture-studio",
+    "location": "Vasant Vihar",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Commercial Spaces",
+      "Healthcare Architecture",
+      "Interior Architecture"
+    ],
+    "style": "Industrial Chic",
+    "experience": 13,
+    "website_path": "businesses/hauz-khas-architecture-studio/website/index.html",
+    "original_folder": "Hauz Khas Architecture Studio",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/hauz-khas-architecture-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 38,
+    "name": "Blueprint Design Studio",
+    "slug": "blueprint-design-studio",
+    "location": "Connaught Place",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Residential Design",
+      "Hospitality Design"
+    ],
+    "style": "Neo-Classical",
+    "experience": 17,
+    "website_path": "businesses/blueprint-design-studio/website/index.html",
+    "original_folder": "Blueprint Design Studio",
+    "build_status": "built",
+    "thumbnail": "businesses/blueprint-design-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 39,
+    "name": "Connaught Place Architecture Studio",
+    "slug": "connaught-place-architecture-studio",
+    "location": "Noida Sector 18",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Urban Planning",
+      "Heritage Conservation",
+      "Landscape Architecture"
+    ],
+    "style": "Neo-Classical",
+    "experience": 11,
+    "website_path": "businesses/connaught-place-architecture-studio/website/index.html",
+    "original_folder": "Connaught Place Architecture Studio",
+    "build_status": "built",
+    "thumbnail": "businesses/connaught-place-architecture-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 40,
+    "name": "Premium Planning Consultants",
+    "slug": "premium-planning-consultants",
+    "location": "Karol Bagh",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Landscape Architecture",
+      "Healthcare Architecture",
+      "Hospitality Design"
+    ],
+    "style": "Industrial Chic",
+    "experience": 24,
+    "website_path": "businesses/premium-planning-consultants/website/index.html",
+    "original_folder": "Premium Planning Consultants",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/premium-planning-consultants/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 41,
+    "name": "Nehru Place Design Workshop",
+    "slug": "nehru-place-design-workshop",
+    "location": "Noida Sector 18",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Sustainable Architecture",
+      "Interior Architecture"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 13,
+    "website_path": "businesses/nehru-place-design-workshop/website/index.html",
+    "original_folder": "Nehru Place Design Workshop",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/nehru-place-design-workshop/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 42,
+    "name": "Nexus Architects",
+    "slug": "nexus-architects",
+    "location": "Vasant Vihar",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Hospitality Design",
+      "Interior Architecture",
+      "Residential Design"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 10,
+    "website_path": "businesses/nexus-architects/website/index.html",
+    "original_folder": "Nexus Architects",
+    "build_status": "built",
+    "thumbnail": "businesses/nexus-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 43,
+    "name": "Arun Chopra Architects",
+    "slug": "arun-chopra-architects",
+    "location": "Civil Lines",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Heritage Conservation",
+      "Commercial Spaces",
+      "Educational Spaces",
+      "Healthcare Architecture"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 12,
+    "website_path": "businesses/arun-chopra-architects/website/index.html",
+    "original_folder": "Arun Chopra Architects",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/arun-chopra-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 44,
+    "name": "Nexus Architects",
+    "slug": "nexus-architects",
+    "location": "Green Park",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Residential Design",
+      "Commercial Spaces",
+      "Sustainable Architecture"
+    ],
+    "style": "Minimalist",
+    "experience": 17,
+    "website_path": "businesses/nexus-architects/website/index.html",
+    "original_folder": "Nexus Architects",
+    "build_status": "built",
+    "thumbnail": "businesses/nexus-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 45,
+    "name": "Anita Mehta Design Associates",
+    "slug": "anita-mehta-design-associates",
+    "location": "Chanakyapuri",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Interior Architecture",
+      "Educational Spaces",
+      "Urban Planning",
+      "Sustainable Architecture"
+    ],
+    "style": "Minimalist",
+    "experience": 20,
+    "website_path": "businesses/anita-mehta-design-associates/website/index.html",
+    "original_folder": "Anita Mehta Design Associates",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/anita-mehta-design-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 46,
+    "name": "Hauz Khas Architects",
+    "slug": "hauz-khas-architects",
+    "location": "Defence Colony",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Heritage Conservation",
+      "Educational Spaces",
+      "Healthcare Architecture",
+      "Hospitality Design"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 16,
+    "website_path": "businesses/hauz-khas-architects/website/index.html",
+    "original_folder": "Hauz Khas Architects",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/hauz-khas-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 47,
+    "name": "Saket Space Designers",
+    "slug": "saket-space-designers",
+    "location": "Saket",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Landscape Architecture",
+      "Sustainable Architecture",
+      "Commercial Spaces",
+      "Educational Spaces"
+    ],
+    "style": "Minimalist",
+    "experience": 25,
+    "website_path": "businesses/saket-space-designers/website/index.html",
+    "original_folder": "Saket Space Designers",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/saket-space-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 48,
+    "name": "Vasant Kunj Design Consultancy",
+    "slug": "vasant-kunj-design-consultancy",
+    "location": "Dwarka",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Educational Spaces",
+      "Residential Design",
+      "Urban Planning",
+      "Landscape Architecture"
+    ],
+    "style": "Neo-Classical",
+    "experience": 9,
+    "website_path": "businesses/vasant-kunj-design-consultancy/website/index.html",
+    "original_folder": "Vasant Kunj Design Consultancy",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/vasant-kunj-design-consultancy/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 49,
+    "name": "Vasant Kunj Urban Designers",
+    "slug": "vasant-kunj-urban-designers",
+    "location": "Mayur Vihar",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Sustainable Architecture",
+      "Healthcare Architecture"
+    ],
+    "style": "Neo-Classical",
+    "experience": 24,
+    "website_path": "businesses/vasant-kunj-urban-designers/website/index.html",
+    "original_folder": "Vasant Kunj Urban Designers",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/vasant-kunj-urban-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 50,
+    "name": "Arjun Bhatia Planning Studio",
+    "slug": "arjun-bhatia-planning-studio",
+    "location": "Connaught Place",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Urban Planning",
+      "Sustainable Architecture"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 14,
+    "website_path": "businesses/arjun-bhatia-planning-studio/website/index.html",
+    "original_folder": "Arjun Bhatia Planning Studio",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/arjun-bhatia-planning-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 51,
+    "name": "Defence Colony Urban Designers",
+    "slug": "defence-colony-urban-designers",
+    "location": "Connaught Place",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Hospitality Design",
+      "Sustainable Architecture",
+      "Commercial Spaces",
+      "Healthcare Architecture"
+    ],
+    "style": "Industrial Chic",
+    "experience": 14,
+    "website_path": "businesses/defence-colony-urban-designers/website/index.html",
+    "original_folder": "Defence Colony Urban Designers",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/defence-colony-urban-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 52,
+    "name": "Hauz Khas Design Associates",
+    "slug": "hauz-khas-design-associates",
+    "location": "Dwarka",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Commercial Spaces",
+      "Healthcare Architecture"
+    ],
+    "style": "Minimalist",
+    "experience": 24,
+    "website_path": "businesses/hauz-khas-design-associates/website/index.html",
+    "original_folder": "Hauz Khas Design Associates",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/hauz-khas-design-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 53,
+    "name": "Contemporary Architect & Associates",
+    "slug": "contemporary-architect-and-associates",
+    "location": "Rajouri Garden",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Residential Design",
+      "Healthcare Architecture"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 22,
+    "website_path": "businesses/contemporary-architect-and-associates/website/index.html",
+    "original_folder": "Contemporary Architect & Associates",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/contemporary-architect-and-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 54,
+    "name": "Deepa Jain Architecture Studio",
+    "slug": "deepa-jain-architecture-studio",
+    "location": "Punjabi Bagh",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Heritage Conservation",
+      "Hospitality Design",
+      "Healthcare Architecture"
+    ],
+    "style": "Neo-Classical",
+    "experience": 10,
+    "website_path": "businesses/deepa-jain-architecture-studio/website/index.html",
+    "original_folder": "Deepa Jain Architecture Studio",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/deepa-jain-architecture-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 55,
+    "name": "Skyline Design Studio",
+    "slug": "skyline-design-studio",
+    "location": "Punjabi Bagh",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Sustainable Architecture",
+      "Residential Design",
+      "Landscape Architecture"
+    ],
+    "style": "Minimalist",
+    "experience": 17,
+    "website_path": "businesses/skyline-design-studio/website/index.html",
+    "original_folder": "Skyline Design Studio",
+    "build_status": "built",
+    "thumbnail": "businesses/skyline-design-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 56,
+    "name": "Anita Chopra Interior Architects",
+    "slug": "anita-chopra-interior-architects",
+    "location": "Rohini",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Commercial Spaces",
+      "Interior Architecture",
+      "Heritage Conservation",
+      "Residential Design"
+    ],
+    "style": "Minimalist",
+    "experience": 18,
+    "website_path": "businesses/anita-chopra-interior-architects/website/index.html",
+    "original_folder": "Anita Chopra Interior Architects",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/anita-chopra-interior-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 57,
+    "name": "Vikram Iyer Design & Build",
+    "slug": "vikram-iyer-design-and-build",
+    "location": "Civil Lines",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Heritage Conservation",
+      "Landscape Architecture",
+      "Educational Spaces"
+    ],
+    "style": "Minimalist",
+    "experience": 21,
+    "website_path": "businesses/vikram-iyer-design-and-build/website/index.html",
+    "original_folder": "Vikram Iyer Design & Build",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/vikram-iyer-design-and-build/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 58,
+    "name": "Silhouette Architects",
+    "slug": "silhouette-architects",
+    "location": "Dilshad Garden",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Landscape Architecture",
+      "Healthcare Architecture",
+      "Interior Architecture"
+    ],
+    "style": "Minimalist",
+    "experience": 15,
+    "website_path": "businesses/silhouette-architects/website/index.html",
+    "original_folder": "Silhouette Architects",
+    "build_status": "built",
+    "thumbnail": "businesses/silhouette-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 59,
+    "name": "Defence Colony Design Associates",
+    "slug": "defence-colony-design-associates",
+    "location": "Model Town",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Commercial Spaces",
+      "Interior Architecture",
+      "Urban Planning"
+    ],
+    "style": "Industrial Chic",
+    "experience": 10,
+    "website_path": "businesses/defence-colony-design-associates/website/index.html",
+    "original_folder": "Defence Colony Design Associates",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/defence-colony-design-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 60,
+    "name": "Nexus Associates",
+    "slug": "nexus-associates",
+    "location": "Hauz Khas",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Interior Architecture",
+      "Urban Planning",
+      "Healthcare Architecture"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 23,
+    "website_path": "businesses/nexus-associates/website/index.html",
+    "original_folder": "Nexus Associates",
+    "build_status": "built",
+    "thumbnail": "businesses/nexus-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 61,
+    "name": "Canvas Architects",
+    "slug": "canvas-architects",
+    "location": "Saket",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Educational Spaces",
+      "Landscape Architecture",
+      "Residential Design",
+      "Urban Planning"
+    ],
+    "style": "Minimalist",
+    "experience": 12,
+    "website_path": "businesses/canvas-architects/website/index.html",
+    "original_folder": "Canvas Architects",
+    "build_status": "built",
+    "thumbnail": "businesses/canvas-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 62,
+    "name": "Skyline Architects",
+    "slug": "skyline-architects",
+    "location": "South Extension",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Commercial Spaces",
+      "Hospitality Design",
+      "Educational Spaces"
+    ],
+    "style": "Minimalist",
+    "experience": 14,
+    "website_path": "businesses/skyline-architects/website/index.html",
+    "original_folder": "Skyline Architects",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/skyline-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 63,
+    "name": "Priya Patel Design Associates",
+    "slug": "priya-patel-design-associates",
+    "location": "Defence Colony",
+    "founder": "Priya Patel",
+    "specialization": [
+      "Urban Planning",
+      "Residential Design",
+      "Hospitality Design",
+      "Heritage Conservation"
+    ],
+    "style": "Industrial Chic",
+    "experience": 20,
+    "website_path": "businesses/priya-patel-design-associates/website/index.html",
+    "original_folder": "Priya Patel Design Associates",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/priya-patel-design-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 64,
+    "name": "Neha Bhatia Design Consultancy",
+    "slug": "neha-bhatia-design-consultancy",
+    "location": "Civil Lines",
+    "founder": "Neha Bhatia",
+    "specialization": [
+      "Healthcare Architecture",
+      "Commercial Spaces",
+      "Interior Architecture",
+      "Heritage Conservation"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 13,
+    "website_path": "businesses/neha-bhatia-design-consultancy/website/index.html",
+    "original_folder": "Neha Bhatia Design Consultancy",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/neha-bhatia-design-consultancy/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 65,
+    "name": "Hauz Khas Construction Consultants",
+    "slug": "hauz-khas-construction-consultants",
+    "location": "Rohini",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Urban Planning",
+      "Hospitality Design",
+      "Educational Spaces",
+      "Interior Architecture"
+    ],
+    "style": "Neo-Classical",
+    "experience": 16,
+    "website_path": "businesses/hauz-khas-construction-consultants/website/index.html",
+    "original_folder": "Hauz Khas Construction Consultants",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/hauz-khas-construction-consultants/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 66,
+    "name": "Defence Colony Design Workshop",
+    "slug": "defence-colony-design-workshop",
+    "location": "Shahdara",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Hospitality Design",
+      "Educational Spaces",
+      "Residential Design"
+    ],
+    "style": "Minimalist",
+    "experience": 12,
+    "website_path": "businesses/defence-colony-design-workshop/website/index.html",
+    "original_folder": "Defence Colony Design Workshop",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/defence-colony-design-workshop/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 67,
+    "name": "Connaught Place Architect & Associates",
+    "slug": "connaught-place-architect-and-associates",
+    "location": "Hauz Khas",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Educational Spaces",
+      "Healthcare Architecture",
+      "Hospitality Design"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 16,
+    "website_path": "businesses/connaught-place-architect-and-associates/website/index.html",
+    "original_folder": "Connaught Place Architect & Associates",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/connaught-place-architect-and-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 68,
+    "name": "Blueprint Architects",
+    "slug": "blueprint-architects",
+    "location": "Model Town",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Hospitality Design",
+      "Healthcare Architecture",
+      "Urban Planning",
+      "Residential Design"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 15,
+    "website_path": "businesses/blueprint-architects/website/index.html",
+    "original_folder": "Blueprint Architects",
+    "build_status": "built",
+    "thumbnail": "businesses/blueprint-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 69,
+    "name": "Premium Construction Consultants",
+    "slug": "premium-construction-consultants",
+    "location": "Malviya Nagar",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Landscape Architecture",
+      "Heritage Conservation",
+      "Interior Architecture",
+      "Educational Spaces"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 21,
+    "website_path": "businesses/premium-construction-consultants/website/index.html",
+    "original_folder": "Premium Construction Consultants",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/premium-construction-consultants/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 70,
+    "name": "Contemporary Planning Studio",
+    "slug": "contemporary-planning-studio",
+    "location": "Okhla",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Healthcare Architecture",
+      "Residential Design",
+      "Commercial Spaces"
+    ],
+    "style": "Neo-Classical",
+    "experience": 24,
+    "website_path": "businesses/contemporary-planning-studio/website/index.html",
+    "original_folder": "Contemporary Planning Studio",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/contemporary-planning-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 71,
+    "name": "Connaught Place Interior Architects",
+    "slug": "connaught-place-interior-architects",
+    "location": "Karol Bagh",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Commercial Spaces",
+      "Heritage Conservation",
+      "Educational Spaces",
+      "Urban Planning"
+    ],
+    "style": "Industrial Chic",
+    "experience": 15,
+    "website_path": "businesses/connaught-place-interior-architects/website/index.html",
+    "original_folder": "Connaught Place Interior Architects",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/connaught-place-interior-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 72,
+    "name": "Sunita Verma Design & Build",
+    "slug": "sunita-verma-design-and-build",
+    "location": "Vasant Kunj",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Educational Spaces",
+      "Landscape Architecture",
+      "Hospitality Design",
+      "Urban Planning"
+    ],
+    "style": "Industrial Chic",
+    "experience": 13,
+    "website_path": "businesses/sunita-verma-design-and-build/website/index.html",
+    "original_folder": "Sunita Verma Design & Build",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/sunita-verma-design-and-build/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 73,
+    "name": "Vasant Kunj Architects",
+    "slug": "vasant-kunj-architects",
+    "location": "Defence Colony",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Educational Spaces",
+      "Urban Planning",
+      "Residential Design"
+    ],
+    "style": "Neo-Classical",
+    "experience": 22,
+    "website_path": "businesses/vasant-kunj-architects/website/index.html",
+    "original_folder": "Vasant Kunj Architects",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/vasant-kunj-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 74,
+    "name": "Greater Kailash Architectural Services",
+    "slug": "greater-kailash-architectural-services",
+    "location": "Defence Colony",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Commercial Spaces",
+      "Landscape Architecture"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 8,
+    "website_path": "businesses/greater-kailash-architectural-services/website/index.html",
+    "original_folder": "Greater Kailash Architectural Services",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/greater-kailash-architectural-services/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 75,
+    "name": "Shweta Jain Architect & Associates",
+    "slug": "shweta-jain-architect-and-associates",
+    "location": "Rajouri Garden",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Landscape Architecture",
+      "Heritage Conservation",
+      "Interior Architecture"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 11,
+    "website_path": "businesses/shweta-jain-architect-and-associates/website/index.html",
+    "original_folder": "Shweta Jain Architect & Associates",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/shweta-jain-architect-and-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 76,
+    "name": "Rohit Patel Design Consultancy",
+    "slug": "rohit-patel-design-consultancy",
+    "location": "Karol Bagh",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Educational Spaces",
+      "Landscape Architecture",
+      "Heritage Conservation"
+    ],
+    "style": "Industrial Chic",
+    "experience": 19,
+    "website_path": "businesses/rohit-patel-design-consultancy/website/index.html",
+    "original_folder": "Rohit Patel Design Consultancy",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/rohit-patel-design-consultancy/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 77,
+    "name": "Innovative Design Workshop",
+    "slug": "innovative-design-workshop",
+    "location": "Hauz Khas",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Landscape Architecture",
+      "Urban Planning",
+      "Sustainable Architecture",
+      "Commercial Spaces"
+    ],
+    "style": "Neo-Classical",
+    "experience": 10,
+    "website_path": "businesses/innovative-design-workshop/website/index.html",
+    "original_folder": "Innovative Design Workshop",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/innovative-design-workshop/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 78,
+    "name": "Skyline Design Studio",
+    "slug": "skyline-design-studio",
+    "location": "Punjabi Bagh",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Hospitality Design",
+      "Landscape Architecture",
+      "Commercial Spaces",
+      "Sustainable Architecture"
+    ],
+    "style": "Industrial Chic",
+    "experience": 21,
+    "website_path": "businesses/skyline-design-studio/website/index.html",
+    "original_folder": "Skyline Design Studio",
+    "build_status": "built",
+    "thumbnail": "businesses/skyline-design-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 79,
+    "name": "Matrix Architects",
+    "slug": "matrix-architects",
+    "location": "Rajouri Garden",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Urban Planning",
+      "Interior Architecture"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 25,
+    "website_path": "businesses/matrix-architects/website/index.html",
+    "original_folder": "Matrix Architects",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/matrix-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 80,
+    "name": "Vaastu Architects",
+    "slug": "vaastu-architects",
+    "location": "Preet Vihar",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Healthcare Architecture",
+      "Heritage Conservation",
+      "Commercial Spaces",
+      "Sustainable Architecture"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 10,
+    "website_path": "businesses/vaastu-architects/website/index.html",
+    "original_folder": "Vaastu Architects",
+    "build_status": "built",
+    "thumbnail": "businesses/vaastu-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 81,
+    "name": "Vaastu Associates",
+    "slug": "vaastu-associates",
+    "location": "Rajouri Garden",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Sustainable Architecture",
+      "Residential Design",
+      "Urban Planning",
+      "Interior Architecture"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 16,
+    "website_path": "businesses/vaastu-associates/website/index.html",
+    "original_folder": "Vaastu Associates",
+    "build_status": "built",
+    "thumbnail": "businesses/vaastu-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 82,
+    "name": "Greater Kailash Design Workshop",
+    "slug": "greater-kailash-design-workshop",
+    "location": "Defence Colony",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Landscape Architecture",
+      "Healthcare Architecture",
+      "Residential Design"
+    ],
+    "style": "Neo-Classical",
+    "experience": 16,
+    "website_path": "businesses/greater-kailash-design-workshop/website/index.html",
+    "original_folder": "Greater Kailash Design Workshop",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/greater-kailash-design-workshop/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 83,
+    "name": "Shweta Reddy Urban Designers",
+    "slug": "shweta-reddy-urban-designers",
+    "location": "Rajouri Garden",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Landscape Architecture",
+      "Urban Planning",
+      "Commercial Spaces",
+      "Educational Spaces"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 25,
+    "website_path": "businesses/shweta-reddy-urban-designers/website/index.html",
+    "original_folder": "Shweta Reddy Urban Designers",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/shweta-reddy-urban-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 84,
+    "name": "Skyline Associates",
+    "slug": "skyline-associates",
+    "location": "Defence Colony",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Urban Planning",
+      "Residential Design",
+      "Heritage Conservation",
+      "Commercial Spaces"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 18,
+    "website_path": "businesses/skyline-associates/website/index.html",
+    "original_folder": "Skyline Associates",
+    "build_status": "built",
+    "thumbnail": "businesses/skyline-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 85,
+    "name": "Urban Urban Designers",
+    "slug": "urban-urban-designers",
+    "location": "Greater Kailash",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Landscape Architecture",
+      "Heritage Conservation",
+      "Commercial Spaces"
+    ],
+    "style": "Minimalist",
+    "experience": 25,
+    "website_path": "businesses/urban-urban-designers/website/index.html",
+    "original_folder": "Urban Urban Designers",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/urban-urban-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 86,
+    "name": "Premium Design Consultancy",
+    "slug": "premium-design-consultancy",
+    "location": "Vasant Vihar",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Educational Spaces",
+      "Commercial Spaces",
+      "Healthcare Architecture",
+      "Heritage Conservation"
+    ],
+    "style": "Minimalist",
+    "experience": 19,
+    "website_path": "businesses/premium-design-consultancy/website/index.html",
+    "original_folder": "Premium Design Consultancy",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/premium-design-consultancy/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 87,
+    "name": "Vaastu Design Studio",
+    "slug": "vaastu-design-studio",
+    "location": "Nehru Place",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Educational Spaces",
+      "Commercial Spaces",
+      "Interior Architecture",
+      "Hospitality Design"
+    ],
+    "style": "Industrial Chic",
+    "experience": 23,
+    "website_path": "businesses/vaastu-design-studio/website/index.html",
+    "original_folder": "Vaastu Design Studio",
+    "build_status": "built",
+    "thumbnail": "businesses/vaastu-design-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 88,
+    "name": "Matrix Architects",
+    "slug": "matrix-architects",
+    "location": "Paschim Vihar",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Hospitality Design",
+      "Educational Spaces"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 18,
+    "website_path": "businesses/matrix-architects/website/index.html",
+    "original_folder": "Matrix Architects",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/matrix-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 89,
+    "name": "Elite Planning Studio",
+    "slug": "elite-planning-studio",
+    "location": "Connaught Place",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Commercial Spaces",
+      "Sustainable Architecture",
+      "Hospitality Design"
+    ],
+    "style": "Neo-Classical",
+    "experience": 21,
+    "website_path": "businesses/elite-planning-studio/website/index.html",
+    "original_folder": "Elite Planning Studio",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/elite-planning-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 90,
+    "name": "Contemporary Architect & Associates",
+    "slug": "contemporary-architect-and-associates",
+    "location": "Dilshad Garden",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Sustainable Architecture",
+      "Urban Planning",
+      "Educational Spaces",
+      "Healthcare Architecture"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 14,
+    "website_path": "businesses/contemporary-architect-and-associates/website/index.html",
+    "original_folder": "Contemporary Architect & Associates",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/contemporary-architect-and-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 91,
+    "name": "Nikhil Malhotra Urban Designers",
+    "slug": "nikhil-malhotra-urban-designers",
+    "location": "Green Park",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Hospitality Design",
+      "Heritage Conservation"
+    ],
+    "style": "Industrial Chic",
+    "experience": 15,
+    "website_path": "businesses/nikhil-malhotra-urban-designers/website/index.html",
+    "original_folder": "Nikhil Malhotra Urban Designers",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/nikhil-malhotra-urban-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 92,
+    "name": "Vaastu Design Studio",
+    "slug": "vaastu-design-studio",
+    "location": "Hauz Khas",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Hospitality Design",
+      "Commercial Spaces",
+      "Residential Design",
+      "Interior Architecture"
+    ],
+    "style": "Minimalist",
+    "experience": 25,
+    "website_path": "businesses/vaastu-design-studio/website/index.html",
+    "original_folder": "Vaastu Design Studio",
+    "build_status": "built",
+    "thumbnail": "businesses/vaastu-design-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 93,
+    "name": "Canvas Associates",
+    "slug": "canvas-associates",
+    "location": "Pitampura",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Residential Design",
+      "Sustainable Architecture",
+      "Hospitality Design",
+      "Urban Planning"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 22,
+    "website_path": "businesses/canvas-associates/website/index.html",
+    "original_folder": "Canvas Associates",
+    "build_status": "built",
+    "thumbnail": "businesses/canvas-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 94,
+    "name": "Pooja Arora Planning Studio",
+    "slug": "pooja-arora-planning-studio",
+    "location": "Chanakyapuri",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Heritage Conservation",
+      "Hospitality Design",
+      "Healthcare Architecture"
+    ],
+    "style": "Industrial Chic",
+    "experience": 25,
+    "website_path": "businesses/pooja-arora-planning-studio/website/index.html",
+    "original_folder": "Pooja Arora Planning Studio",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/pooja-arora-planning-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 95,
+    "name": "Matrix Architects",
+    "slug": "matrix-architects",
+    "location": "Rohini",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Landscape Architecture",
+      "Heritage Conservation",
+      "Residential Design",
+      "Urban Planning"
+    ],
+    "style": "Minimalist",
+    "experience": 14,
+    "website_path": "businesses/matrix-architects/website/index.html",
+    "original_folder": "Matrix Architects",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/matrix-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 96,
+    "name": "Creative Design & Build",
+    "slug": "creative-design-and-build",
+    "location": "Defence Colony",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Hospitality Design",
+      "Urban Planning",
+      "Landscape Architecture"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 17,
+    "website_path": "businesses/creative-design-and-build/website/index.html",
+    "original_folder": "Creative Design & Build",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/creative-design-and-build/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 97,
+    "name": "Raj Verma Space Designers",
+    "slug": "raj-verma-space-designers",
+    "location": "Paschim Vihar",
+    "founder": "Raj Verma",
+    "specialization": [
+      "Commercial Spaces",
+      "Heritage Conservation",
+      "Sustainable Architecture",
+      "Urban Planning"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 15,
+    "website_path": "businesses/raj-verma-space-designers/website/index.html",
+    "original_folder": "Raj Verma Space Designers",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/raj-verma-space-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 98,
+    "name": "Canvas Architects",
+    "slug": "canvas-architects",
+    "location": "Karol Bagh",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Sustainable Architecture",
+      "Educational Spaces"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 24,
+    "website_path": "businesses/canvas-architects/website/index.html",
+    "original_folder": "Canvas Architects",
+    "build_status": "built",
+    "thumbnail": "businesses/canvas-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 99,
+    "name": "Karan Verma Building Designers",
+    "slug": "karan-verma-building-designers",
+    "location": "Shahdara",
+    "founder": "Karan Verma",
+    "specialization": [
+      "Healthcare Architecture",
+      "Urban Planning"
+    ],
+    "style": "Minimalist",
+    "experience": 9,
+    "website_path": "businesses/karan-verma-building-designers/website/index.html",
+    "original_folder": "Karan Verma Building Designers",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/karan-verma-building-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 100,
+    "name": "Vikram Arora Architects",
+    "slug": "vikram-arora-architects",
+    "location": "Paschim Vihar",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Hospitality Design",
+      "Educational Spaces",
+      "Sustainable Architecture",
+      "Healthcare Architecture"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 18,
+    "website_path": "businesses/vikram-arora-architects/website/index.html",
+    "original_folder": "Vikram Arora Architects",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/vikram-arora-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 101,
+    "name": "Green Park Urban Designers",
+    "slug": "green-park-urban-designers",
+    "location": "Mayur Vihar",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Urban Planning",
+      "Educational Spaces",
+      "Interior Architecture",
+      "Hospitality Design"
+    ],
+    "style": "Minimalist",
+    "experience": 13,
+    "website_path": "businesses/green-park-urban-designers/website/index.html",
+    "original_folder": "Green Park Urban Designers",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/green-park-urban-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 102,
+    "name": "Urban Architecture Studio",
+    "slug": "urban-architecture-studio",
+    "location": "Greater Kailash",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Landscape Architecture",
+      "Urban Planning"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 10,
+    "website_path": "businesses/urban-architecture-studio/website/index.html",
+    "original_folder": "Urban Architecture Studio",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/urban-architecture-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 103,
+    "name": "Innovative Architect & Associates",
+    "slug": "innovative-architect-and-associates",
+    "location": "Shahdara",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Educational Spaces",
+      "Interior Architecture",
+      "Hospitality Design"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 10,
+    "website_path": "businesses/innovative-architect-and-associates/website/index.html",
+    "original_folder": "Innovative Architect & Associates",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/innovative-architect-and-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 104,
+    "name": "Creative Construction Consultants",
+    "slug": "creative-construction-consultants",
+    "location": "Defence Colony",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Urban Planning",
+      "Educational Spaces",
+      "Heritage Conservation",
+      "Landscape Architecture"
+    ],
+    "style": "Industrial Chic",
+    "experience": 22,
+    "website_path": "businesses/creative-construction-consultants/website/index.html",
+    "original_folder": "Creative Construction Consultants",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/creative-construction-consultants/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 105,
+    "name": "Vasant Kunj Planning Consultants",
+    "slug": "vasant-kunj-planning-consultants",
+    "location": "Greater Kailash",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Commercial Spaces",
+      "Hospitality Design",
+      "Educational Spaces",
+      "Heritage Conservation"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 25,
+    "website_path": "businesses/vasant-kunj-planning-consultants/website/index.html",
+    "original_folder": "Vasant Kunj Planning Consultants",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/vasant-kunj-planning-consultants/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 106,
+    "name": "Matrix Associates",
+    "slug": "matrix-associates",
+    "location": "Connaught Place",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Interior Architecture",
+      "Heritage Conservation",
+      "Residential Design"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 24,
+    "website_path": "businesses/matrix-associates/website/index.html",
+    "original_folder": "Matrix Associates",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/matrix-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 107,
+    "name": "Modern Design Associates",
+    "slug": "modern-design-associates",
+    "location": "Malviya Nagar",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Sustainable Architecture",
+      "Urban Planning"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 18,
+    "website_path": "businesses/modern-design-associates/website/index.html",
+    "original_folder": "Modern Design Associates",
+    "build_status": "built",
+    "thumbnail": "businesses/modern-design-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 108,
+    "name": "Dwarka Interior Architects",
+    "slug": "dwarka-interior-architects",
+    "location": "Mayur Vihar",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Interior Architecture",
+      "Sustainable Architecture",
+      "Urban Planning"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 9,
+    "website_path": "businesses/dwarka-interior-architects/website/index.html",
+    "original_folder": "Dwarka Interior Architects",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/dwarka-interior-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 109,
+    "name": "Premium Interior Architects",
+    "slug": "premium-interior-architects",
+    "location": "Karol Bagh",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Landscape Architecture",
+      "Residential Design"
+    ],
+    "style": "Industrial Chic",
+    "experience": 9,
+    "website_path": "businesses/premium-interior-architects/website/index.html",
+    "original_folder": "Premium Interior Architects",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/premium-interior-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 110,
+    "name": "Canvas Design Studio",
+    "slug": "canvas-design-studio",
+    "location": "Dwarka",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Hospitality Design",
+      "Heritage Conservation"
+    ],
+    "style": "Neo-Classical",
+    "experience": 15,
+    "website_path": "businesses/canvas-design-studio/website/index.html",
+    "original_folder": "Canvas Design Studio",
+    "build_status": "built",
+    "thumbnail": "businesses/canvas-design-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 111,
+    "name": "Neha Verma Architecture Studio",
+    "slug": "neha-verma-architecture-studio",
+    "location": "Connaught Place",
+    "founder": "Neha Verma",
+    "specialization": [
+      "Landscape Architecture",
+      "Educational Spaces"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 13,
+    "website_path": "businesses/neha-verma-architecture-studio/website/index.html",
+    "original_folder": "Neha Verma Architecture Studio",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/neha-verma-architecture-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 112,
+    "name": "Priya Kapoor Architect & Associates",
+    "slug": "priya-kapoor-architect-and-associates",
+    "location": "Saket",
+    "founder": "Priya Kapoor",
+    "specialization": [
+      "Commercial Spaces",
+      "Residential Design"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 19,
+    "website_path": "businesses/priya-kapoor-architect-and-associates/website/index.html",
+    "original_folder": "Priya Kapoor Architect & Associates",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/priya-kapoor-architect-and-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 113,
+    "name": "Arjun Malhotra Planning Consultants",
+    "slug": "arjun-malhotra-planning-consultants",
+    "location": "Civil Lines",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Urban Planning",
+      "Healthcare Architecture"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 13,
+    "website_path": "businesses/arjun-malhotra-planning-consultants/website/index.html",
+    "original_folder": "Arjun Malhotra Planning Consultants",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/arjun-malhotra-planning-consultants/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 114,
+    "name": "Vikram Mehta Space Designers",
+    "slug": "vikram-mehta-space-designers",
+    "location": "Vasant Vihar",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Interior Architecture",
+      "Residential Design"
+    ],
+    "style": "Minimalist",
+    "experience": 10,
+    "website_path": "businesses/vikram-mehta-space-designers/website/index.html",
+    "original_folder": "Vikram Mehta Space Designers",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/vikram-mehta-space-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 115,
+    "name": "Hauz Khas Design Associates",
+    "slug": "hauz-khas-design-associates",
+    "location": "Model Town",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Residential Design",
+      "Urban Planning",
+      "Sustainable Architecture",
+      "Educational Spaces"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 20,
+    "website_path": "businesses/hauz-khas-design-associates/website/index.html",
+    "original_folder": "Hauz Khas Design Associates",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/hauz-khas-design-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 116,
+    "name": "Vasant Kunj Planning Studio",
+    "slug": "vasant-kunj-planning-studio",
+    "location": "Lajpat Nagar",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Hospitality Design",
+      "Residential Design"
+    ],
+    "style": "Neo-Classical",
+    "experience": 25,
+    "website_path": "businesses/vasant-kunj-planning-studio/website/index.html",
+    "original_folder": "Vasant Kunj Planning Studio",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/vasant-kunj-planning-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 117,
+    "name": "Hauz Khas Design & Build",
+    "slug": "hauz-khas-design-and-build",
+    "location": "Noida Sector 18",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Urban Planning",
+      "Sustainable Architecture",
+      "Residential Design",
+      "Heritage Conservation"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 15,
+    "website_path": "businesses/hauz-khas-design-and-build/website/index.html",
+    "original_folder": "Hauz Khas Design & Build",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/hauz-khas-design-and-build/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 118,
+    "name": "Blueprint Architects",
+    "slug": "blueprint-architects",
+    "location": "Greater Kailash",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Landscape Architecture",
+      "Hospitality Design"
+    ],
+    "style": "Minimalist",
+    "experience": 23,
+    "website_path": "businesses/blueprint-architects/website/index.html",
+    "original_folder": "Blueprint Architects",
+    "build_status": "built",
+    "thumbnail": "businesses/blueprint-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 119,
+    "name": "Anita Menon Design Workshop",
+    "slug": "anita-menon-design-workshop",
+    "location": "Preet Vihar",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Sustainable Architecture",
+      "Interior Architecture",
+      "Urban Planning"
+    ],
+    "style": "Industrial Chic",
+    "experience": 23,
+    "website_path": "businesses/anita-menon-design-workshop/website/index.html",
+    "original_folder": "Anita Menon Design Workshop",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/anita-menon-design-workshop/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 120,
+    "name": "Deepa Menon Planning Consultants",
+    "slug": "deepa-menon-planning-consultants",
+    "location": "Punjabi Bagh",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Healthcare Architecture",
+      "Sustainable Architecture"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 20,
+    "website_path": "businesses/deepa-menon-planning-consultants/website/index.html",
+    "original_folder": "Deepa Menon Planning Consultants",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/deepa-menon-planning-consultants/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 121,
+    "name": "Vikram Khanna Architecture Studio",
+    "slug": "vikram-khanna-architecture-studio",
+    "location": "Paschim Vihar",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Educational Spaces",
+      "Healthcare Architecture"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 18,
+    "website_path": "businesses/vikram-khanna-architecture-studio/website/index.html",
+    "original_folder": "Vikram Khanna Architecture Studio",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/vikram-khanna-architecture-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 122,
+    "name": "Premium Construction Consultants",
+    "slug": "premium-construction-consultants",
+    "location": "Hauz Khas",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Interior Architecture",
+      "Landscape Architecture"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 21,
+    "website_path": "businesses/premium-construction-consultants/website/index.html",
+    "original_folder": "Premium Construction Consultants",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/premium-construction-consultants/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 123,
+    "name": "Matrix Associates",
+    "slug": "matrix-associates",
+    "location": "Greater Kailash",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Interior Architecture",
+      "Hospitality Design"
+    ],
+    "style": "Minimalist",
+    "experience": 23,
+    "website_path": "businesses/matrix-associates/website/index.html",
+    "original_folder": "Matrix Associates",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/matrix-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 124,
+    "name": "Meera Arora Design & Build",
+    "slug": "meera-arora-design-and-build",
+    "location": "Defence Colony",
+    "founder": "Meera Arora",
+    "specialization": [
+      "Educational Spaces",
+      "Interior Architecture",
+      "Residential Design",
+      "Hospitality Design"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 25,
+    "website_path": "businesses/meera-arora-design-and-build/website/index.html",
+    "original_folder": "Meera Arora Design & Build",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/meera-arora-design-and-build/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 125,
+    "name": "Sanjay Verma Architectural Services",
+    "slug": "sanjay-verma-architectural-services",
+    "location": "Mayur Vihar",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Heritage Conservation",
+      "Residential Design",
+      "Commercial Spaces"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 24,
+    "website_path": "businesses/sanjay-verma-architectural-services/website/index.html",
+    "original_folder": "Sanjay Verma Architectural Services",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/sanjay-verma-architectural-services/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 126,
+    "name": "Nexus Design Studio",
+    "slug": "nexus-design-studio",
+    "location": "Gurugram DLF Phase 1",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Urban Planning",
+      "Educational Spaces",
+      "Hospitality Design",
+      "Heritage Conservation"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 20,
+    "website_path": "businesses/nexus-design-studio/website/index.html",
+    "original_folder": "Nexus Design Studio",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/nexus-design-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 127,
+    "name": "Karan Reddy Design Consultancy",
+    "slug": "karan-reddy-design-consultancy",
+    "location": "Punjabi Bagh",
+    "founder": "Karan Reddy",
+    "specialization": [
+      "Healthcare Architecture",
+      "Urban Planning",
+      "Landscape Architecture",
+      "Interior Architecture"
+    ],
+    "style": "Neo-Classical",
+    "experience": 16,
+    "website_path": "businesses/karan-reddy-design-consultancy/website/index.html",
+    "original_folder": "Karan Reddy Design Consultancy",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/karan-reddy-design-consultancy/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 128,
+    "name": "Creative Architect & Associates",
+    "slug": "creative-architect-and-associates",
+    "location": "Green Park",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Residential Design",
+      "Educational Spaces",
+      "Heritage Conservation",
+      "Healthcare Architecture"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 13,
+    "website_path": "businesses/creative-architect-and-associates/website/index.html",
+    "original_folder": "Creative Architect & Associates",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/creative-architect-and-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 129,
+    "name": "Canvas Associates",
+    "slug": "canvas-associates",
+    "location": "Vasant Vihar",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Heritage Conservation",
+      "Sustainable Architecture"
+    ],
+    "style": "Neo-Classical",
+    "experience": 17,
+    "website_path": "businesses/canvas-associates/website/index.html",
+    "original_folder": "Canvas Associates",
+    "build_status": "built",
+    "thumbnail": "businesses/canvas-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 130,
+    "name": "Pooja Verma Design & Build",
+    "slug": "pooja-verma-design-and-build",
+    "location": "Karol Bagh",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Landscape Architecture",
+      "Hospitality Design"
+    ],
+    "style": "Industrial Chic",
+    "experience": 23,
+    "website_path": "businesses/pooja-verma-design-and-build/website/index.html",
+    "original_folder": "Pooja Verma Design & Build",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/pooja-verma-design-and-build/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 131,
+    "name": "Modern Design Associates",
+    "slug": "modern-design-associates",
+    "location": "Green Park",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Educational Spaces",
+      "Sustainable Architecture"
+    ],
+    "style": "Industrial Chic",
+    "experience": 24,
+    "website_path": "businesses/modern-design-associates/website/index.html",
+    "original_folder": "Modern Design Associates",
+    "build_status": "built",
+    "thumbnail": "businesses/modern-design-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 132,
+    "name": "Green Park Architect & Associates",
+    "slug": "green-park-architect-and-associates",
+    "location": "Pitampura",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Heritage Conservation",
+      "Residential Design",
+      "Healthcare Architecture",
+      "Educational Spaces"
+    ],
+    "style": "Industrial Chic",
+    "experience": 17,
+    "website_path": "businesses/green-park-architect-and-associates/website/index.html",
+    "original_folder": "Green Park Architect & Associates",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/green-park-architect-and-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 133,
+    "name": "Sanjay Malhotra Urban Designers",
+    "slug": "sanjay-malhotra-urban-designers",
+    "location": "Malviya Nagar",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Urban Planning",
+      "Residential Design",
+      "Healthcare Architecture"
+    ],
+    "style": "Industrial Chic",
+    "experience": 23,
+    "website_path": "businesses/sanjay-malhotra-urban-designers/website/index.html",
+    "original_folder": "Sanjay Malhotra Urban Designers",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/sanjay-malhotra-urban-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 134,
+    "name": "Gaurav Menon Building Designers",
+    "slug": "gaurav-menon-building-designers",
+    "location": "Saket",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Hospitality Design",
+      "Urban Planning",
+      "Landscape Architecture"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 20,
+    "website_path": "businesses/gaurav-menon-building-designers/website/index.html",
+    "original_folder": "Gaurav Menon Building Designers",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/gaurav-menon-building-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 135,
+    "name": "Modern Space Designers",
+    "slug": "modern-space-designers",
+    "location": "Defence Colony",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Residential Design",
+      "Educational Spaces"
+    ],
+    "style": "Industrial Chic",
+    "experience": 23,
+    "website_path": "businesses/modern-space-designers/website/index.html",
+    "original_folder": "Modern Space Designers",
+    "build_status": "built",
+    "thumbnail": "businesses/modern-space-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 136,
+    "name": "Shweta Rao Architecture Studio",
+    "slug": "shweta-rao-architecture-studio",
+    "location": "Malviya Nagar",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Heritage Conservation",
+      "Landscape Architecture"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 16,
+    "website_path": "businesses/shweta-rao-architecture-studio/website/index.html",
+    "original_folder": "Shweta Rao Architecture Studio",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/shweta-rao-architecture-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 137,
+    "name": "Contemporary Construction Consultants",
+    "slug": "contemporary-construction-consultants",
+    "location": "Chanakyapuri",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Residential Design",
+      "Educational Spaces",
+      "Landscape Architecture"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 13,
+    "website_path": "businesses/contemporary-construction-consultants/website/index.html",
+    "original_folder": "Contemporary Construction Consultants",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/contemporary-construction-consultants/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 138,
+    "name": "Neha Agarwal Design & Build",
+    "slug": "neha-agarwal-design-and-build",
+    "location": "Model Town",
+    "founder": "Neha Agarwal",
+    "specialization": [
+      "Interior Architecture",
+      "Heritage Conservation",
+      "Hospitality Design",
+      "Commercial Spaces"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 20,
+    "website_path": "businesses/neha-agarwal-design-and-build/website/index.html",
+    "original_folder": "Neha Agarwal Design & Build",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/neha-agarwal-design-and-build/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 139,
+    "name": "Deepa Malhotra Urban Designers",
+    "slug": "deepa-malhotra-urban-designers",
+    "location": "Karol Bagh",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Commercial Spaces",
+      "Residential Design",
+      "Hospitality Design",
+      "Landscape Architecture"
+    ],
+    "style": "Industrial Chic",
+    "experience": 10,
+    "website_path": "businesses/deepa-malhotra-urban-designers/website/index.html",
+    "original_folder": "Deepa Malhotra Urban Designers",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/deepa-malhotra-urban-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 140,
+    "name": "Pooja Khanna Design Workshop",
+    "slug": "pooja-khanna-design-workshop",
+    "location": "Rajouri Garden",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Hospitality Design",
+      "Landscape Architecture"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 15,
+    "website_path": "businesses/pooja-khanna-design-workshop/website/index.html",
+    "original_folder": "Pooja Khanna Design Workshop",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/pooja-khanna-design-workshop/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 141,
+    "name": "Canvas Architects",
+    "slug": "canvas-architects",
+    "location": "Dilshad Garden",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Sustainable Architecture",
+      "Commercial Spaces",
+      "Heritage Conservation",
+      "Hospitality Design"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 25,
+    "website_path": "businesses/canvas-architects/website/index.html",
+    "original_folder": "Canvas Architects",
+    "build_status": "built",
+    "thumbnail": "businesses/canvas-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 142,
+    "name": "Canvas Design Studio",
+    "slug": "canvas-design-studio",
+    "location": "Connaught Place",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Heritage Conservation",
+      "Interior Architecture",
+      "Landscape Architecture"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 22,
+    "website_path": "businesses/canvas-design-studio/website/index.html",
+    "original_folder": "Canvas Design Studio",
+    "build_status": "built",
+    "thumbnail": "businesses/canvas-design-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 143,
+    "name": "Canvas Design Studio",
+    "slug": "canvas-design-studio",
+    "location": "South Extension",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Urban Planning",
+      "Sustainable Architecture"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 11,
+    "website_path": "businesses/canvas-design-studio/website/index.html",
+    "original_folder": "Canvas Design Studio",
+    "build_status": "built",
+    "thumbnail": "businesses/canvas-design-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 144,
+    "name": "Defence Colony Planning Studio",
+    "slug": "defence-colony-planning-studio",
+    "location": "Punjabi Bagh",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Interior Architecture",
+      "Landscape Architecture",
+      "Heritage Conservation"
+    ],
+    "style": "Neo-Classical",
+    "experience": 15,
+    "website_path": "businesses/defence-colony-planning-studio/website/index.html",
+    "original_folder": "Defence Colony Planning Studio",
+    "build_status": "built",
+    "thumbnail": "businesses/defence-colony-planning-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 145,
+    "name": "Saket Design Associates",
+    "slug": "saket-design-associates",
+    "location": "Mayur Vihar",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Residential Design",
+      "Urban Planning",
+      "Commercial Spaces"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 23,
+    "website_path": "businesses/saket-design-associates/website/index.html",
+    "original_folder": "Saket Design Associates",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/saket-design-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 146,
+    "name": "Urban Design Associates",
+    "slug": "urban-design-associates",
+    "location": "Defence Colony",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Urban Planning",
+      "Educational Spaces",
+      "Residential Design",
+      "Commercial Spaces"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 9,
+    "website_path": "businesses/urban-design-associates/website/index.html",
+    "original_folder": "Urban Design Associates",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/urban-design-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 147,
+    "name": "Modern Architectural Services",
+    "slug": "modern-architectural-services",
+    "location": "Model Town",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Commercial Spaces",
+      "Healthcare Architecture",
+      "Sustainable Architecture"
+    ],
+    "style": "Industrial Chic",
+    "experience": 12,
+    "website_path": "businesses/modern-architectural-services/website/index.html",
+    "original_folder": "Modern Architectural Services",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/modern-architectural-services/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 148,
+    "name": "Nehru Place Architects",
+    "slug": "nehru-place-architects",
+    "location": "Vasant Vihar",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Educational Spaces",
+      "Hospitality Design",
+      "Residential Design",
+      "Interior Architecture"
+    ],
+    "style": "Industrial Chic",
+    "experience": 25,
+    "website_path": "businesses/nehru-place-architects/website/index.html",
+    "original_folder": "Nehru Place Architects",
+    "build_status": "built",
+    "thumbnail": "businesses/nehru-place-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 149,
+    "name": "Silhouette Associates",
+    "slug": "silhouette-associates",
+    "location": "Defence Colony",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Healthcare Architecture",
+      "Heritage Conservation",
+      "Commercial Spaces"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 10,
+    "website_path": "businesses/silhouette-associates/website/index.html",
+    "original_folder": "Silhouette Associates",
+    "build_status": "built",
+    "thumbnail": "businesses/silhouette-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 150,
+    "name": "Nehru Place Interior Architects",
+    "slug": "nehru-place-interior-architects",
+    "location": "Kalkaji",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Urban Planning",
+      "Healthcare Architecture",
+      "Hospitality Design",
+      "Educational Spaces"
+    ],
+    "style": "Neo-Classical",
+    "experience": 20,
+    "website_path": "businesses/nehru-place-interior-architects/website/index.html",
+    "original_folder": "Nehru Place Interior Architects",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/nehru-place-interior-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 151,
+    "name": "Vasant Kunj Design Workshop",
+    "slug": "vasant-kunj-design-workshop",
+    "location": "Vasant Kunj",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Healthcare Architecture",
+      "Hospitality Design"
+    ],
+    "style": "Industrial Chic",
+    "experience": 18,
+    "website_path": "businesses/vasant-kunj-design-workshop/website/index.html",
+    "original_folder": "Vasant Kunj Design Workshop",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/vasant-kunj-design-workshop/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 152,
+    "name": "Vikram Jain Architecture Studio",
+    "slug": "vikram-jain-architecture-studio",
+    "location": "Mayur Vihar",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Residential Design",
+      "Healthcare Architecture",
+      "Interior Architecture"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 23,
+    "website_path": "businesses/vikram-jain-architecture-studio/website/index.html",
+    "original_folder": "Vikram Jain Architecture Studio",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/vikram-jain-architecture-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 153,
+    "name": "Ritu Gupta Design Workshop",
+    "slug": "ritu-gupta-design-workshop",
+    "location": "Rajouri Garden",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Residential Design",
+      "Hospitality Design",
+      "Landscape Architecture",
+      "Sustainable Architecture"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 19,
+    "website_path": "businesses/ritu-gupta-design-workshop/website/index.html",
+    "original_folder": "Ritu Gupta Design Workshop",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/ritu-gupta-design-workshop/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 154,
+    "name": "Skyline Design Studio",
+    "slug": "skyline-design-studio",
+    "location": "Green Park",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Landscape Architecture",
+      "Interior Architecture"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 14,
+    "website_path": "businesses/skyline-design-studio/website/index.html",
+    "original_folder": "Skyline Design Studio",
+    "build_status": "built",
+    "thumbnail": "businesses/skyline-design-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 155,
+    "name": "Matrix Design Studio",
+    "slug": "matrix-design-studio",
+    "location": "South Extension",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Hospitality Design",
+      "Heritage Conservation"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 16,
+    "website_path": "businesses/matrix-design-studio/website/index.html",
+    "original_folder": "Matrix Design Studio",
+    "build_status": "built",
+    "thumbnail": "businesses/matrix-design-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 156,
+    "name": "Meera Bhatia Planning Studio",
+    "slug": "meera-bhatia-planning-studio",
+    "location": "Malviya Nagar",
+    "founder": "Meera Bhatia",
+    "specialization": [
+      "Sustainable Architecture",
+      "Commercial Spaces",
+      "Healthcare Architecture"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 17,
+    "website_path": "businesses/meera-bhatia-planning-studio/website/index.html",
+    "original_folder": "Meera Bhatia Planning Studio",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/meera-bhatia-planning-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 157,
+    "name": "Neha Menon Design & Build",
+    "slug": "neha-menon-design-and-build",
+    "location": "Pitampura",
+    "founder": "Neha Menon",
+    "specialization": [
+      "Interior Architecture",
+      "Sustainable Architecture",
+      "Heritage Conservation"
+    ],
+    "style": "Industrial Chic",
+    "experience": 9,
+    "website_path": "businesses/neha-menon-design-and-build/website/index.html",
+    "original_folder": "Neha Menon Design & Build",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/neha-menon-design-and-build/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 158,
+    "name": "Manish Reddy Planning Consultants",
+    "slug": "manish-reddy-planning-consultants",
+    "location": "Greater Kailash",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Hospitality Design",
+      "Healthcare Architecture",
+      "Educational Spaces"
+    ],
+    "style": "Industrial Chic",
+    "experience": 25,
+    "website_path": "businesses/manish-reddy-planning-consultants/website/index.html",
+    "original_folder": "Manish Reddy Planning Consultants",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/manish-reddy-planning-consultants/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 159,
+    "name": "Blueprint Architects",
+    "slug": "blueprint-architects",
+    "location": "Paschim Vihar",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Healthcare Architecture",
+      "Educational Spaces",
+      "Residential Design",
+      "Urban Planning"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 12,
+    "website_path": "businesses/blueprint-architects/website/index.html",
+    "original_folder": "Blueprint Architects",
+    "build_status": "built",
+    "thumbnail": "businesses/blueprint-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 160,
+    "name": "Innovative Space Designers",
+    "slug": "innovative-space-designers",
+    "location": "Connaught Place",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Landscape Architecture",
+      "Healthcare Architecture",
+      "Urban Planning"
+    ],
+    "style": "Industrial Chic",
+    "experience": 9,
+    "website_path": "businesses/innovative-space-designers/website/index.html",
+    "original_folder": "Innovative Space Designers",
+    "build_status": "built",
+    "thumbnail": "businesses/innovative-space-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 161,
+    "name": "Skyline Design Studio",
+    "slug": "skyline-design-studio",
+    "location": "Nehru Place",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Landscape Architecture",
+      "Heritage Conservation"
+    ],
+    "style": "Minimalist",
+    "experience": 22,
+    "website_path": "businesses/skyline-design-studio/website/index.html",
+    "original_folder": "Skyline Design Studio",
+    "build_status": "built",
+    "thumbnail": "businesses/skyline-design-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 162,
+    "name": "Deepa Menon Space Designers",
+    "slug": "deepa-menon-space-designers",
+    "location": "Noida Sector 18",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Landscape Architecture",
+      "Commercial Spaces",
+      "Hospitality Design"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 9,
+    "website_path": "businesses/deepa-menon-space-designers/website/index.html",
+    "original_folder": "Deepa Menon Space Designers",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/deepa-menon-space-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 163,
+    "name": "Vaastu Architects",
+    "slug": "vaastu-architects",
+    "location": "Paschim Vihar",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Hospitality Design",
+      "Healthcare Architecture"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 15,
+    "website_path": "businesses/vaastu-architects/website/index.html",
+    "original_folder": "Vaastu Architects",
+    "build_status": "built",
+    "thumbnail": "businesses/vaastu-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 164,
+    "name": "Elite Interior Architects",
+    "slug": "elite-interior-architects",
+    "location": "Punjabi Bagh",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Residential Design",
+      "Educational Spaces",
+      "Healthcare Architecture",
+      "Heritage Conservation"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 19,
+    "website_path": "businesses/elite-interior-architects/website/index.html",
+    "original_folder": "Elite Interior Architects",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/elite-interior-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 165,
+    "name": "Vasant Vihar Architects",
+    "slug": "vasant-vihar-architects",
+    "location": "Rohini",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Commercial Spaces",
+      "Healthcare Architecture"
+    ],
+    "style": "Neo-Classical",
+    "experience": 10,
+    "website_path": "businesses/vasant-vihar-architects/website/index.html",
+    "original_folder": "Vasant Vihar Architects",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/vasant-vihar-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 166,
+    "name": "Arjun Pillai Architectural Services",
+    "slug": "arjun-pillai-architectural-services",
+    "location": "Janakpuri",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Healthcare Architecture",
+      "Urban Planning",
+      "Educational Spaces",
+      "Sustainable Architecture"
+    ],
+    "style": "Minimalist",
+    "experience": 9,
+    "website_path": "businesses/arjun-pillai-architectural-services/website/index.html",
+    "original_folder": "Arjun Pillai Architectural Services",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/arjun-pillai-architectural-services/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 167,
+    "name": "Blueprint Architects",
+    "slug": "blueprint-architects",
+    "location": "Dwarka",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Educational Spaces",
+      "Healthcare Architecture"
+    ],
+    "style": "Neo-Classical",
+    "experience": 18,
+    "website_path": "businesses/blueprint-architects/website/index.html",
+    "original_folder": "Blueprint Architects",
+    "build_status": "built",
+    "thumbnail": "businesses/blueprint-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 168,
+    "name": "Sanjay Rao Design Associates",
+    "slug": "sanjay-rao-design-associates",
+    "location": "Karol Bagh",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Landscape Architecture",
+      "Interior Architecture",
+      "Educational Spaces"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 15,
+    "website_path": "businesses/sanjay-rao-design-associates/website/index.html",
+    "original_folder": "Sanjay Rao Design Associates",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/sanjay-rao-design-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 169,
+    "name": "Silhouette Design Studio",
+    "slug": "silhouette-design-studio",
+    "location": "Dwarka",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Heritage Conservation",
+      "Sustainable Architecture",
+      "Healthcare Architecture",
+      "Hospitality Design"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 18,
+    "website_path": "businesses/silhouette-design-studio/website/index.html",
+    "original_folder": "Silhouette Design Studio",
+    "build_status": "built",
+    "thumbnail": "businesses/silhouette-design-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 170,
+    "name": "Connaught Place Architecture Studio",
+    "slug": "connaught-place-architecture-studio",
+    "location": "Malviya Nagar",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Educational Spaces",
+      "Heritage Conservation",
+      "Urban Planning"
+    ],
+    "style": "Neo-Classical",
+    "experience": 23,
+    "website_path": "businesses/connaught-place-architecture-studio/website/index.html",
+    "original_folder": "Connaught Place Architecture Studio",
+    "build_status": "built",
+    "thumbnail": "businesses/connaught-place-architecture-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 171,
+    "name": "Hauz Khas Urban Designers",
+    "slug": "hauz-khas-urban-designers",
+    "location": "Defence Colony",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Residential Design",
+      "Landscape Architecture",
+      "Educational Spaces"
+    ],
+    "style": "Industrial Chic",
+    "experience": 22,
+    "website_path": "businesses/hauz-khas-urban-designers/website/index.html",
+    "original_folder": "Hauz Khas Urban Designers",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/hauz-khas-urban-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 172,
+    "name": "Nexus Associates",
+    "slug": "nexus-associates",
+    "location": "Shahdara",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Landscape Architecture",
+      "Urban Planning",
+      "Heritage Conservation",
+      "Healthcare Architecture"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 14,
+    "website_path": "businesses/nexus-associates/website/index.html",
+    "original_folder": "Nexus Associates",
+    "build_status": "built",
+    "thumbnail": "businesses/nexus-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 173,
+    "name": "Nehru Place Architects",
+    "slug": "nehru-place-architects",
+    "location": "Preet Vihar",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Educational Spaces",
+      "Heritage Conservation",
+      "Hospitality Design",
+      "Interior Architecture"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 15,
+    "website_path": "businesses/nehru-place-architects/website/index.html",
+    "original_folder": "Nehru Place Architects",
+    "build_status": "built",
+    "thumbnail": "businesses/nehru-place-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 174,
+    "name": "Canvas Design Studio",
+    "slug": "canvas-design-studio",
+    "location": "Noida Sector 18",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Landscape Architecture",
+      "Sustainable Architecture"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 11,
+    "website_path": "businesses/canvas-design-studio/website/index.html",
+    "original_folder": "Canvas Design Studio",
+    "build_status": "built",
+    "thumbnail": "businesses/canvas-design-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 175,
+    "name": "Amit Agarwal Building Designers",
+    "slug": "amit-agarwal-building-designers",
+    "location": "Nehru Place",
+    "founder": "Amit Agarwal",
+    "specialization": [
+      "Hospitality Design",
+      "Sustainable Architecture"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 15,
+    "website_path": "businesses/amit-agarwal-building-designers/website/index.html",
+    "original_folder": "Amit Agarwal Building Designers",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/amit-agarwal-building-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 176,
+    "name": "Deepa Agarwal Construction Consultants",
+    "slug": "deepa-agarwal-construction-consultants",
+    "location": "Model Town",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Heritage Conservation",
+      "Educational Spaces",
+      "Interior Architecture"
+    ],
+    "style": "Industrial Chic",
+    "experience": 12,
+    "website_path": "businesses/deepa-agarwal-construction-consultants/website/index.html",
+    "original_folder": "Deepa Agarwal Construction Consultants",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/deepa-agarwal-construction-consultants/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 177,
+    "name": "Skyline Associates",
+    "slug": "skyline-associates",
+    "location": "Pitampura",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Healthcare Architecture",
+      "Interior Architecture",
+      "Landscape Architecture"
+    ],
+    "style": "Minimalist",
+    "experience": 11,
+    "website_path": "businesses/skyline-associates/website/index.html",
+    "original_folder": "Skyline Associates",
+    "build_status": "built",
+    "thumbnail": "businesses/skyline-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 178,
+    "name": "Creative Architecture Studio",
+    "slug": "creative-architecture-studio",
+    "location": "Preet Vihar",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Hospitality Design",
+      "Educational Spaces",
+      "Healthcare Architecture"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 11,
+    "website_path": "businesses/creative-architecture-studio/website/index.html",
+    "original_folder": "Creative Architecture Studio",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/creative-architecture-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 179,
+    "name": "Vaastu Design Studio",
+    "slug": "vaastu-design-studio",
+    "location": "Okhla",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Heritage Conservation",
+      "Hospitality Design",
+      "Residential Design"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 25,
+    "website_path": "businesses/vaastu-design-studio/website/index.html",
+    "original_folder": "Vaastu Design Studio",
+    "build_status": "built",
+    "thumbnail": "businesses/vaastu-design-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 180,
+    "name": "Premium Design Workshop",
+    "slug": "premium-design-workshop",
+    "location": "Vasant Vihar",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Sustainable Architecture",
+      "Commercial Spaces",
+      "Urban Planning",
+      "Heritage Conservation"
+    ],
+    "style": "Industrial Chic",
+    "experience": 20,
+    "website_path": "businesses/premium-design-workshop/website/index.html",
+    "original_folder": "Premium Design Workshop",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/premium-design-workshop/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 181,
+    "name": "Nexus Architects",
+    "slug": "nexus-architects",
+    "location": "Green Park",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Sustainable Architecture",
+      "Healthcare Architecture",
+      "Residential Design"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 19,
+    "website_path": "businesses/nexus-architects/website/index.html",
+    "original_folder": "Nexus Architects",
+    "build_status": "built",
+    "thumbnail": "businesses/nexus-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 182,
+    "name": "Creative Building Designers",
+    "slug": "creative-building-designers",
+    "location": "Noida Sector 18",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Healthcare Architecture",
+      "Landscape Architecture"
+    ],
+    "style": "Industrial Chic",
+    "experience": 8,
+    "website_path": "businesses/creative-building-designers/website/index.html",
+    "original_folder": "Creative Building Designers",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/creative-building-designers/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 183,
+    "name": "Vaastu Design Studio",
+    "slug": "vaastu-design-studio",
+    "location": "Dwarka",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Residential Design",
+      "Hospitality Design"
+    ],
+    "style": "Neo-Classical",
+    "experience": 21,
+    "website_path": "businesses/vaastu-design-studio/website/index.html",
+    "original_folder": "Vaastu Design Studio",
+    "build_status": "built",
+    "thumbnail": "businesses/vaastu-design-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 184,
+    "name": "Canvas Design Studio",
+    "slug": "canvas-design-studio",
+    "location": "Vasant Vihar",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Healthcare Architecture",
+      "Hospitality Design",
+      "Heritage Conservation",
+      "Residential Design"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 10,
+    "website_path": "businesses/canvas-design-studio/website/index.html",
+    "original_folder": "Canvas Design Studio",
+    "build_status": "built",
+    "thumbnail": "businesses/canvas-design-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 185,
+    "name": "Vasant Kunj Architectural Services",
+    "slug": "vasant-kunj-architectural-services",
+    "location": "Janakpuri",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Sustainable Architecture",
+      "Healthcare Architecture"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 19,
+    "website_path": "businesses/vasant-kunj-architectural-services/website/index.html",
+    "original_folder": "Vasant Kunj Architectural Services",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/vasant-kunj-architectural-services/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 186,
+    "name": "Contemporary Planning Consultants",
+    "slug": "contemporary-planning-consultants",
+    "location": "Mayur Vihar",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Sustainable Architecture",
+      "Hospitality Design"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 24,
+    "website_path": "businesses/contemporary-planning-consultants/website/index.html",
+    "original_folder": "Contemporary Planning Consultants",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/contemporary-planning-consultants/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 187,
+    "name": "Nexus Associates",
+    "slug": "nexus-associates",
+    "location": "Vasant Kunj",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Hospitality Design",
+      "Heritage Conservation",
+      "Landscape Architecture"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 16,
+    "website_path": "businesses/nexus-associates/website/index.html",
+    "original_folder": "Nexus Associates",
+    "build_status": "built",
+    "thumbnail": "businesses/nexus-associates/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 188,
+    "name": "Modern Architecture Studio",
+    "slug": "modern-architecture-studio",
+    "location": "Karol Bagh",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Urban Planning",
+      "Sustainable Architecture",
+      "Residential Design",
+      "Interior Architecture"
+    ],
+    "style": "Minimalist",
+    "experience": 16,
+    "website_path": "businesses/modern-architecture-studio/website/index.html",
+    "original_folder": "Modern Architecture Studio",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/modern-architecture-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 189,
+    "name": "Canvas Architects",
+    "slug": "canvas-architects",
+    "location": "Dwarka",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Sustainable Architecture",
+      "Landscape Architecture",
+      "Healthcare Architecture",
+      "Residential Design"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 11,
+    "website_path": "businesses/canvas-architects/website/index.html",
+    "original_folder": "Canvas Architects",
+    "build_status": "built",
+    "thumbnail": "businesses/canvas-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 190,
+    "name": "Silhouette Architects",
+    "slug": "silhouette-architects",
+    "location": "Nehru Place",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Commercial Spaces",
+      "Interior Architecture"
+    ],
+    "style": "Modern Contemporary",
+    "experience": 22,
+    "website_path": "businesses/silhouette-architects/website/index.html",
+    "original_folder": "Silhouette Architects",
+    "build_status": "built",
+    "thumbnail": "businesses/silhouette-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 191,
+    "name": "Premium Planning Studio",
+    "slug": "premium-planning-studio",
+    "location": "Vasant Kunj",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Interior Architecture",
+      "Commercial Spaces",
+      "Hospitality Design",
+      "Urban Planning"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 17,
+    "website_path": "businesses/premium-planning-studio/website/index.html",
+    "original_folder": "Premium Planning Studio",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/premium-planning-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 192,
+    "name": "Elite Design Consultancy",
+    "slug": "elite-design-consultancy",
+    "location": "Okhla",
+    "founder": "Ar. Gupta",
+    "specialization": [
+      "Heritage Conservation",
+      "Hospitality Design"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 23,
+    "website_path": "businesses/elite-design-consultancy/website/index.html",
+    "original_folder": "Elite Design Consultancy",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/elite-design-consultancy/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 193,
+    "name": "Blueprint Design Studio",
+    "slug": "blueprint-design-studio",
+    "location": "Vasant Vihar",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Healthcare Architecture",
+      "Educational Spaces"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 19,
+    "website_path": "businesses/blueprint-design-studio/website/index.html",
+    "original_folder": "Blueprint Design Studio",
+    "build_status": "built",
+    "thumbnail": "businesses/blueprint-design-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 194,
+    "name": "Nikhil Chopra Construction Consultants",
+    "slug": "nikhil-chopra-construction-consultants",
+    "location": "Noida Sector 18",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Sustainable Architecture",
+      "Hospitality Design",
+      "Landscape Architecture"
+    ],
+    "style": "Industrial Chic",
+    "experience": 13,
+    "website_path": "businesses/nikhil-chopra-construction-consultants/website/index.html",
+    "original_folder": "Nikhil Chopra Construction Consultants",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/nikhil-chopra-construction-consultants/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 195,
+    "name": "Vasant Vihar Architectural Services",
+    "slug": "vasant-vihar-architectural-services",
+    "location": "Janakpuri",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Commercial Spaces",
+      "Residential Design"
+    ],
+    "style": "Sustainable Green Architecture",
+    "experience": 18,
+    "website_path": "businesses/vasant-vihar-architectural-services/website/index.html",
+    "original_folder": "Vasant Vihar Architectural Services",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/vasant-vihar-architectural-services/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 196,
+    "name": "Anjali Singh Construction Consultants",
+    "slug": "anjali-singh-construction-consultants",
+    "location": "Okhla",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Hospitality Design",
+      "Landscape Architecture",
+      "Sustainable Architecture",
+      "Healthcare Architecture"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 15,
+    "website_path": "businesses/anjali-singh-construction-consultants/website/index.html",
+    "original_folder": "Anjali Singh Construction Consultants",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/anjali-singh-construction-consultants/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 197,
+    "name": "Arun Jain Architects",
+    "slug": "arun-jain-architects",
+    "location": "Okhla",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Landscape Architecture",
+      "Sustainable Architecture",
+      "Urban Planning"
+    ],
+    "style": "Industrial Chic",
+    "experience": 20,
+    "website_path": "businesses/arun-jain-architects/website/index.html",
+    "original_folder": "Arun Jain Architects",
+    "build_status": "enhanced",
+    "thumbnail": "businesses/arun-jain-architects/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 198,
+    "name": "Matrix Design Studio",
+    "slug": "matrix-design-studio",
+    "location": "Mayur Vihar",
+    "founder": "Ar. Sharma",
+    "specialization": [
+      "Hospitality Design",
+      "Sustainable Architecture",
+      "Residential Design"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 22,
+    "website_path": "businesses/matrix-design-studio/website/index.html",
+    "original_folder": "Matrix Design Studio",
+    "build_status": "built",
+    "thumbnail": "businesses/matrix-design-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 199,
+    "name": "Silhouette Design Studio",
+    "slug": "silhouette-design-studio",
+    "location": "Punjabi Bagh",
+    "founder": "Ar. Singh",
+    "specialization": [
+      "Heritage Conservation",
+      "Hospitality Design",
+      "Interior Architecture",
+      "Healthcare Architecture"
+    ],
+    "style": "Traditional with Modern Elements",
+    "experience": 19,
+    "website_path": "businesses/silhouette-design-studio/website/index.html",
+    "original_folder": "Silhouette Design Studio",
+    "build_status": "built",
+    "thumbnail": "businesses/silhouette-design-studio/website/assets/images/hero-bg.png"
+  },
+  {
+    "id": 200,
+    "name": "Vaastu Associates",
+    "slug": "vaastu-associates",
+    "location": "Pitampura",
+    "founder": "Ar. Kumar",
+    "specialization": [
+      "Hospitality Design",
+      "Interior Architecture",
+      "Healthcare Architecture"
+    ],
+    "style": "Industrial Chic",
+    "experience": 12,
+    "website_path": "businesses/vaastu-associates/website/index.html",
+    "original_folder": "Vaastu Associates",
+    "build_status": "built",
+    "thumbnail": "businesses/vaastu-associates/website/assets/images/hero-bg.png"
+  }
+]

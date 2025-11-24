@@ -1,0 +1,261 @@
+/* ArchHost Custom Styles */
+
+:root {
+  --transition-speed: 0.3s;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: oklch(var(--b2));
+}
+
+::-webkit-scrollbar-thumb {
+  background: oklch(var(--p));
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: oklch(var(--pf));
+}
+
+/* Page Transitions */
+.page-content {
+  animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Card Hover Effects */
+.architect-card {
+  transition: all var(--transition-speed) ease;
+  cursor: pointer;
+}
+
+.architect-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.architect-card img {
+  transition: transform var(--transition-speed) ease;
+}
+
+.architect-card:hover img {
+  transform: scale(1.05);
+}
+
+/* Badge Styles */
+.badge-enhanced {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  font-weight: 600;
+}
+
+.badge-built {
+  background: oklch(var(--s));
+}
+
+/* Sidebar Active State */
+.sidebar-item-active {
+  background: oklch(var(--p) / 0.2);
+  border-left: 3px solid oklch(var(--p));
+  font-weight: 600;
+}
+
+/* Loading Animation */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.skeleton {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  background: oklch(var(--b3));
+}
+
+/* Search Highlight */
+.search-highlight {
+  background-color: yellow;
+  color: black;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+/* Stats Counter Animation */
+@keyframes countUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.stat-value {
+  animation: countUp 0.6s ease-out;
+}
+
+/* Grid/List View Transitions */
+#architects-grid {
+  transition: all 0.3s ease;
+}
+
+#architects-grid.list-view {
+  grid-template-columns: 1fr;
+}
+
+#architects-grid.list-view .architect-card {
+  display: flex;
+  flex-direction: row;
+}
+
+#architects-grid.list-view .architect-card figure {
+  width: 200px;
+  flex-shrink: 0;
+}
+
+/* Mobile Optimizations */
+@media (max-width: 768px) {
+  .architect-card:hover {
+    transform: none;
+  }
+
+  #architects-grid.list-view .architect-card {
+    flex-direction: column;
+  }
+
+  #architects-grid.list-view .architect-card figure {
+    width: 100%;
+  }
+}
+
+/* Sidebar Letter Filter */
+.letter-filter-active {
+  background: oklch(var(--p));
+  color: oklch(var(--pc));
+}
+
+/* No Results Animation */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#no-results {
+  animation: slideUp 0.5s ease-out;
+}
+
+/* Tooltip Enhancement */
+.tooltip-custom {
+  position: relative;
+}
+
+.tooltip-custom::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: oklch(var(--n));
+  color: oklch(var(--nc));
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s;
+  margin-bottom: 5px;
+}
+
+.tooltip-custom:hover::after {
+  opacity: 1;
+}
+
+/* Enhanced Status Badge */
+.status-indicator {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 5px;
+}
+
+.status-enhanced {
+  background: #10b981;
+  box-shadow: 0 0 10px rgba(16, 185, 129, 0.5);
+}
+
+.status-built {
+  background: #3b82f6;
+  box-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+}
+
+.status-pending {
+  background: #6b7280;
+}
+
+/* Card Image Overlay on Hover */
+.card-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%);
+  opacity: 0;
+  transition: opacity var(--transition-speed);
+  display: flex;
+  align-items: flex-end;
+  padding: 1rem;
+  color: white;
+}
+
+.architect-card:hover .card-overlay {
+  opacity: 1;
+}
+
+/* Smooth Fade-in for Cards */
+.card-fade-in {
+  animation: fadeIn 0.5s ease-out forwards;
+  opacity: 0;
+}
+
+.card-fade-in:nth-child(1) { animation-delay: 0.05s; }
+.card-fade-in:nth-child(2) { animation-delay: 0.1s; }
+.card-fade-in:nth-child(3) { animation-delay: 0.15s; }
+.card-fade-in:nth-child(4) { animation-delay: 0.2s; }
+.card-fade-in:nth-child(5) { animation-delay: 0.25s; }
+.card-fade-in:nth-child(6) { animation-delay: 0.3s; }
+.card-fade-in:nth-child(n+7) { animation-delay: 0.35s; }
