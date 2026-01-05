@@ -1,0 +1,581 @@
+{
+  "original_data": {
+    "id": "5",
+    "name": "Elite Gym Rohini",
+    "locality": "Rohini",
+    "city": "Delhi",
+    "address": "First Floor, Shopping Center, Rohini, Delhi",
+    "phone": "+91-9697821869",
+    "email": "fitness933@gmail.com",
+    "has_email": "True",
+    "website": "",
+    "has_website": "False",
+    "website_score": "0",
+    "is_boring_website": "True",
+    "website_issues": "No website found",
+    "opportunity_score": "100",
+    "rating": "4.0",
+    "review_count": "354",
+    "services": "Cardio; Pilates; Diet Consultation; CrossFit; Body Transformation; Functional Training; Group Classes; Personal Training",
+    "timing": "24 Hours",
+    "source": "Direct Search",
+    "discovered_date": "2025-12-08"
+  },
+  "website_content": {
+    "gym_info": {
+      "name": "Elite Gym Rohini",
+      "locality": "Rohini",
+      "city": "Delhi",
+      "address": "First Floor, Shopping Center, Rohini, Delhi",
+      "phone": "+91-9697821869",
+      "email": "fitness933@gmail.com",
+      "timing": "24 Hours",
+      "established_year": 2016,
+      "area_sqft": 5000,
+      "member_count": 793
+    },
+    "hero_section": {
+      "tagline": "Your Journey to a Healthier You Starts Here",
+      "subtitle": "Your Premier Fitness Destination in Rohini, Delhi",
+      "cta_primary": "Start Your Journey",
+      "cta_secondary": "Book a Free Trial"
+    },
+    "about_section": {
+      "content": "At Elite Gym Rohini, we're more than just a gym—we're a fitness family dedicated to helping you become the best version of yourself. Located in the heart of Rohini, Delhi, our facility has become a trusted name in fitness and wellness.\n\nOur philosophy is simple: everyone deserves access to quality fitness training, regardless of their current fitness level. From our carefully curated equipment selection to our expert trainers, every aspect of Elite Gym Rohini is designed to support your unique fitness journey.\n\nWhat sets us apart is our commitment to personalized attention. Our certified fitness professionals work closely with each member to understand their goals, challenges, and preferences, creating customized workout plans that deliver real results.\n\nWith 5000 sq. ft. of dedicated workout space, modern amenities, and a vibrant community atmosphere, Elite Gym Rohini offers everything you need to achieve your health and fitness objectives. Join us and discover why we're Rohini's most trusted fitness destination.",
+      "mission": "To make quality fitness training accessible to everyone and inspire lasting lifestyle changes that promote health and well-being.",
+      "vision": "To build a fitness movement that inspires people to prioritize their health and achieve their full potential.",
+      "stats": {
+        "years_experience": 14,
+        "happy_members": 793,
+        "expert_trainers": 5,
+        "fitness_programs": 8
+      }
+    },
+    "services_section": {
+      "title": "Our Services",
+      "subtitle": "Comprehensive fitness solutions tailored to your goals",
+      "services": [
+        {
+          "title": "Cardio Training",
+          "description": "Improve your cardiovascular health and burn calories with our extensive cardio zone. Featuring the latest equipment, our cardio section helps you achieve your endurance and weight loss goals.",
+          "features": [
+            "Treadmills with incline settings",
+            "Elliptical cross-trainers",
+            "Stationary bikes",
+            "Rowing machines",
+            "Stair climbers",
+            "Personal entertainment screens"
+          ],
+          "benefits": [
+            "Improved heart health",
+            "Increased stamina and endurance",
+            "Effective calorie burning",
+            "Reduced stress and anxiety",
+            "Better sleep quality"
+          ]
+        },
+        {
+          "title": "Pilates",
+          "description": "Strengthen your core, improve flexibility, and enhance body awareness with our Pilates classes. Perfect for all fitness levels seeking controlled, precise movements.",
+          "features": [
+            "Mat Pilates classes",
+            "Core-focused exercises",
+            "Small class sizes",
+            "Certified Pilates instructors",
+            "Props and equipment provided"
+          ],
+          "benefits": [
+            "Core strength development",
+            "Improved posture",
+            "Increased flexibility",
+            "Mind-body awareness",
+            "Injury rehabilitation"
+          ]
+        },
+        {
+          "title": "Diet & Nutrition Consultation",
+          "description": "Achieve your fitness goals faster with expert nutrition guidance. Our certified nutritionists create personalized meal plans that complement your training.",
+          "features": [
+            "Initial diet assessment",
+            "Customized meal plans",
+            "Regular follow-ups",
+            "Supplement guidance",
+            "Flexible diet options"
+          ],
+          "benefits": [
+            "Optimized results",
+            "Sustainable eating habits",
+            "Better energy levels",
+            "Weight management",
+            "Improved overall health"
+          ]
+        },
+        {
+          "title": "CrossFit Training",
+          "description": "Experience high-intensity functional training that combines elements of weightlifting, cardio, and gymnastics. Our CrossFit program is designed to build overall fitness and prepare you for any physical challenge.",
+          "features": [
+            "Dedicated CrossFit zone",
+            "Olympic lifting platforms",
+            "Plyometric boxes",
+            "Battle ropes and kettlebells",
+            "Pull-up rigs",
+            "Medicine balls and wall balls"
+          ],
+          "benefits": [
+            "Total body conditioning",
+            "Improved functional strength",
+            "Enhanced athletic performance",
+            "Community-driven motivation",
+            "Varied and exciting workouts"
+          ]
+        },
+        {
+          "title": "Body Transformation Program",
+          "description": "Ready for a complete transformation? Our structured body transformation program combines training, nutrition, and accountability to help you achieve dramatic results.",
+          "features": [
+            "12-week structured program",
+            "Personal trainer assigned",
+            "Customized diet plan",
+            "Weekly progress tracking",
+            "Before/after documentation"
+          ],
+          "benefits": [
+            "Significant visible results",
+            "Complete lifestyle change",
+            "Expert support throughout",
+            "Sustainable habits",
+            "Confidence boost"
+          ]
+        },
+        {
+          "title": "Functional Training",
+          "description": "Train your body for real-life movements with our functional training program. Using various equipment and exercises, we help you build practical strength and mobility.",
+          "features": [
+            "TRX suspension trainers",
+            "Kettlebells and battle ropes",
+            "Medicine balls",
+            "Agility ladders",
+            "Balance equipment"
+          ],
+          "benefits": [
+            "Improved daily functionality",
+            "Better balance and stability",
+            "Injury prevention",
+            "Full body conditioning",
+            "Practical strength gains"
+          ]
+        },
+        {
+          "title": "Group Fitness Classes",
+          "description": "Join our energetic group fitness classes for a motivating workout experience. From high-intensity sessions to relaxation classes, we have something for everyone.",
+          "features": [
+            "Multiple class types daily",
+            "Certified group instructors",
+            "All levels welcome",
+            "Community atmosphere",
+            "Scheduled timetable"
+          ],
+          "benefits": [
+            "Social motivation",
+            "Structured workouts",
+            "Expert guidance",
+            "Variety in training",
+            "Fun and engaging"
+          ]
+        },
+        {
+          "title": "Personal Training",
+          "description": "Get one-on-one attention from our certified personal trainers who will create a customized workout plan tailored to your specific goals, fitness level, and preferences.",
+          "features": [
+            "Initial fitness assessment",
+            "Customized workout plans",
+            "Nutrition guidance",
+            "Progress tracking",
+            "Flexible scheduling",
+            "Goal-oriented programs"
+          ],
+          "benefits": [
+            "Faster results",
+            "Proper form and technique",
+            "Accountability and motivation",
+            "Injury prevention",
+            "Personalized attention"
+          ]
+        }
+      ]
+    },
+    "trainers_section": {
+      "title": "Meet Our Expert Trainers",
+      "subtitle": "Certified professionals dedicated to your success",
+      "trainers": [
+        {
+          "name": "Sanjay Chauhan",
+          "gender": "M",
+          "experience_years": 10,
+          "specializations": [
+            "Strength & Conditioning",
+            "Functional Training"
+          ],
+          "certifications": [
+            "Sports Nutrition Specialist",
+            "Yoga Alliance RYT 200",
+            "CPR & First Aid Certified",
+            "ACE Certified Personal Trainer"
+          ],
+          "bio": "Sanjay has been a certified fitness professional for 10 years. He believes in a holistic approach to fitness, focusing on strength & conditioning combined with proper nutrition.",
+          "clients_trained": 221
+        },
+        {
+          "name": "Rahul Joshi",
+          "gender": "M",
+          "experience_years": 4,
+          "specializations": [
+            "Yoga & Flexibility",
+            "Calisthenics",
+            "Functional Training",
+            "Zumba & Dance Fitness"
+          ],
+          "certifications": [
+            "BodyPower Certified Coach",
+            "Gold's Gym Certified Trainer",
+            "ISSA Certified Fitness Trainer"
+          ],
+          "bio": "Rahul has been a certified fitness professional for 4 years. He believes in a holistic approach to fitness, focusing on yoga & flexibility combined with proper nutrition.",
+          "clients_trained": 305
+        },
+        {
+          "name": "Shruti Nair",
+          "gender": "F",
+          "experience_years": 8,
+          "specializations": [
+            "Zumba & Dance Fitness",
+            "Calisthenics",
+            "Bodybuilding",
+            "CrossFit"
+          ],
+          "certifications": [
+            "REPs India Certified",
+            "CPR & First Aid Certified"
+          ],
+          "bio": "Shruti has been a certified fitness professional for 8 years. She believes in a holistic approach to fitness, focusing on zumba & dance fitness combined with proper nutrition.",
+          "clients_trained": 734
+        },
+        {
+          "name": "Vikram Verma",
+          "gender": "M",
+          "experience_years": 3,
+          "specializations": [
+            "Calisthenics",
+            "Nutrition & Diet"
+          ],
+          "certifications": [
+            "K11 Fitness Academy Certified",
+            "ACE Certified Personal Trainer",
+            "Yoga Alliance RYT 200",
+            "CPR & First Aid Certified"
+          ],
+          "bio": "Vikram brings 3 years of experience in fitness training. Specializing in Calisthenics and Nutrition & Diet, Vikram has helped hundreds of clients achieve their fitness goals.",
+          "clients_trained": 997
+        },
+        {
+          "name": "Amit Singh",
+          "gender": "M",
+          "experience_years": 12,
+          "specializations": [
+            "Calisthenics",
+            "Boxing & MMA",
+            "CrossFit"
+          ],
+          "certifications": [
+            "Yoga Alliance RYT 200",
+            "CPR & First Aid Certified",
+            "ISSA Certified Fitness Trainer",
+            "Zumba Certified Instructor"
+          ],
+          "bio": "Amit has been a certified fitness professional for 12 years. He believes in a holistic approach to fitness, focusing on calisthenics combined with proper nutrition.",
+          "clients_trained": 267
+        },
+        {
+          "name": "Sunita Kapoor",
+          "gender": "F",
+          "experience_years": 7,
+          "specializations": [
+            "Senior Fitness",
+            "Weight Loss",
+            "Sports Conditioning"
+          ],
+          "certifications": [
+            "REPs India Certified",
+            "ISSA Certified Fitness Trainer",
+            "Zumba Certified Instructor"
+          ],
+          "bio": "With 7 years in the fitness industry, Sunita Kapoor is passionate about helping people transform their lives through fitness. Her expertise lies in Senior Fitness and Weight Loss.",
+          "clients_trained": 622
+        },
+        {
+          "name": "Amit Singh",
+          "gender": "M",
+          "experience_years": 14,
+          "specializations": [
+            "Zumba & Dance Fitness",
+            "Bodybuilding"
+          ],
+          "certifications": [
+            "Gold's Gym Certified Trainer",
+            "CrossFit Level 1 Trainer",
+            "Yoga Alliance RYT 200",
+            "REPs India Certified"
+          ],
+          "bio": "Amit has been a certified fitness professional for 14 years. He believes in a holistic approach to fitness, focusing on zumba & dance fitness combined with proper nutrition.",
+          "clients_trained": 215
+        }
+      ]
+    },
+    "testimonials_section": {
+      "title": "What Our Members Say",
+      "subtitle": "Real stories from real transformations",
+      "testimonials": [
+        {
+          "name": "Nidhi Sharma",
+          "text": "Joining Elite Gym Rohini was the best decision I made for my health. In just 6 months, I lost 11kg and gained so much confidence. The trainers here are incredibly supportive and knowledgeable.",
+          "rating": 5,
+          "date": "7 months ago",
+          "type": "weight_loss"
+        },
+        {
+          "name": "Siddharth Khanna",
+          "text": "As a working professional, I needed a gym that offered flexible timings and quick results. Elite Gym Rohini delivered on both fronts. Their personal training program helped me achieve my goals in record time.",
+          "rating": 5,
+          "date": "8 months ago",
+          "type": "professional"
+        },
+        {
+          "name": "Neelam Gupta",
+          "text": "The transformation program at Elite Gym Rohini changed my life. Not just physically, but mentally too. I'm more confident, energetic, and positive. Thank you to the entire team!",
+          "rating": 5,
+          "date": "9 months ago",
+          "type": "transformation"
+        },
+        {
+          "name": "Manish Jain",
+          "text": "As a working professional, I needed a gym that offered flexible timings and quick results. Elite Gym Rohini delivered on both fronts. Their personal training program helped me achieve my goals in record time.",
+          "rating": 5,
+          "date": "2 months ago",
+          "type": "professional"
+        },
+        {
+          "name": "Swati Agarwal",
+          "text": "The yoga classes at Elite Gym Rohini are exceptional. The instructors are well-trained, and the peaceful atmosphere helps me de-stress after long work days. Highly recommended!",
+          "rating": 4,
+          "date": "10 months ago",
+          "type": "yoga"
+        },
+        {
+          "name": "Rohit Sharma",
+          "text": "I was skeptical about joining a gym at my age, but the trainers at Elite Gym Rohini designed a program perfect for me. I feel stronger and healthier than I did 10 years ago!",
+          "rating": 4,
+          "date": "4 months ago",
+          "type": "senior"
+        }
+      ]
+    },
+    "pricing_section": {
+      "title": "Membership Plans",
+      "subtitle": "Flexible plans to fit your lifestyle and budget",
+      "plans": [
+        {
+          "name": "Monthly",
+          "duration": "1 Month",
+          "price": 1737,
+          "features": [
+            "Full gym access",
+            "Group classes",
+            "Locker facility",
+            "Fitness assessment"
+          ]
+        },
+        {
+          "name": "Quarterly",
+          "duration": "3 Months",
+          "price": 5677,
+          "features": [
+            "Full gym access",
+            "All group classes",
+            "Locker facility",
+            "1 PT session/month",
+            "Diet consultation"
+          ],
+          "discount": "10% off"
+        },
+        {
+          "name": "Half Yearly",
+          "duration": "6 Months",
+          "price": 7736,
+          "features": [
+            "Full gym access",
+            "All group classes",
+            "Locker facility",
+            "2 PT sessions/month",
+            "Diet plan",
+            "Body composition analysis"
+          ],
+          "discount": "15% off"
+        },
+        {
+          "name": "Annual",
+          "duration": "12 Months",
+          "price": 16309,
+          "features": [
+            "Full gym access",
+            "Unlimited group classes",
+            "Premium locker",
+            "4 PT sessions/month",
+            "Quarterly diet plan",
+            "Priority booking",
+            "Guest passes"
+          ],
+          "discount": "25% off"
+        },
+        {
+          "name": "Personal Training",
+          "duration": "Per Session",
+          "price": 679,
+          "features": [
+            "One-on-one training",
+            "Customized workout",
+            "Progress tracking",
+            "Flexible timing"
+          ]
+        }
+      ]
+    },
+    "facilities_section": {
+      "title": "World-Class Facilities",
+      "subtitle": "Everything you need for an exceptional workout experience",
+      "facilities": [
+        {
+          "name": "Changing Rooms",
+          "icon": "🚿",
+          "description": "Clean changing rooms with shower facilities"
+        },
+        {
+          "name": "Juice Bar",
+          "icon": "🥤",
+          "description": "Fresh juice and protein shake bar"
+        },
+        {
+          "name": "CCTV Security",
+          "icon": "📹",
+          "description": "24/7 CCTV surveillance for safety"
+        },
+        {
+          "name": "Air Conditioned",
+          "icon": "❄️",
+          "description": "Fully air-conditioned workout spaces for comfortable training"
+        },
+        {
+          "name": "Towel Service",
+          "icon": "🧺",
+          "description": "Fresh towels available for members"
+        },
+        {
+          "name": "Parking",
+          "icon": "🅿️",
+          "description": "Ample parking space for members"
+        },
+        {
+          "name": "Lockers",
+          "icon": "🔐",
+          "description": "Secure lockers to store your belongings"
+        },
+        {
+          "name": "Drinking Water",
+          "icon": "💧",
+          "description": "RO purified drinking water stations"
+        },
+        {
+          "name": "Music System",
+          "icon": "🎵",
+          "description": "High-quality sound system with motivating playlists"
+        },
+        {
+          "name": "First Aid",
+          "icon": "🏥",
+          "description": "First aid facilities and trained staff"
+        },
+        {
+          "name": "WiFi",
+          "icon": "📶",
+          "description": "Free high-speed WiFi throughout the facility"
+        },
+        {
+          "name": "Supplement Store",
+          "icon": "💊",
+          "description": "In-house supplement and nutrition store"
+        }
+      ]
+    },
+    "faq_section": {
+      "title": "Frequently Asked Questions",
+      "faqs": [
+        {
+          "question": "What payment methods do you accept?",
+          "answer": "We accept cash, credit/debit cards, UPI payments, and bank transfers. EMI options are also available for annual memberships."
+        },
+        {
+          "question": "Is there a separate section for women?",
+          "answer": "Yes, we have a dedicated ladies-only section with female trainers for members who prefer a private workout environment."
+        },
+        {
+          "question": "Do you offer personal training?",
+          "answer": "Yes, we have certified personal trainers available for one-on-one sessions. Personal training can be added to any membership plan or purchased separately."
+        },
+        {
+          "question": "Can I freeze my membership?",
+          "answer": "Yes, membership freezing is available for valid reasons such as medical issues or travel. Terms and conditions apply based on your membership type."
+        },
+        {
+          "question": "What are your operating hours?",
+          "answer": "We are open 24 Hours. Our facility operates 7 days a week to accommodate your schedule."
+        },
+        {
+          "question": "Is there a trial session available?",
+          "answer": "Yes, we offer a complimentary trial session for first-time visitors. This allows you to experience our facility and services before committing to a membership."
+        },
+        {
+          "question": "Are group classes included in the membership?",
+          "answer": "Most group classes are included in our standard membership. Some specialized workshops or programs may have additional charges."
+        },
+        {
+          "question": "What should I bring for my workout?",
+          "answer": "We recommend bringing comfortable workout clothes, training shoes, a towel, and a water bottle. Lockers are available to store your belongings."
+        }
+      ]
+    },
+    "contact_section": {
+      "title": "Get In Touch",
+      "subtitle": "Ready to start your fitness journey? Contact us today!",
+      "address": "First Floor, Shopping Center, Rohini, Delhi",
+      "phone": "+91-9697821869",
+      "email": "fitness933@gmail.com",
+      "timing": "24 Hours",
+      "map_embed": "https://maps.google.com/?q=Rohini+Delhi+gym"
+    },
+    "seo_content": {
+      "meta_title": "Elite Gym Rohini - Best Gym in Rohini, Delhi | Fitness Center",
+      "meta_description": "Elite Gym Rohini is a premier fitness center in Rohini, Delhi offering Cardio, Pilates, Diet Consultation and more. Join 793+ happy members today!",
+      "keywords": [
+        "gym in Rohini",
+        "fitness center Rohini Delhi",
+        "best gym Rohini",
+        "personal training Delhi",
+        "weight loss gym Delhi",
+        "cardio Rohini",
+        "pilates Rohini",
+        "diet consultation Rohini",
+        "crossfit Rohini",
+        "body transformation Rohini"
+      ]
+    }
+  }
+}

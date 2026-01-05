@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Fira+Sans:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-charcoal: #1a1a1a;
+    --color-coral: #ff4d67;
+    --color-coral-light: #ff7589;
+    --color-coral-dark: #e6003d;
+  }
+
+  * {
+    @apply border-charcoal-200;
+  }
+
+  body {
+    @apply bg-charcoal-950 text-charcoal-50 font-fira antialiased;
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-cardo font-bold tracking-tight;
+  }
+
+  h1 {
+    @apply text-4xl md:text-5xl lg:text-6xl;
+    line-height: 1.1;
+  }
+
+  h2 {
+    @apply text-3xl md:text-4xl lg:text-5xl;
+    line-height: 1.2;
+  }
+
+  h3 {
+    @apply text-2xl md:text-3xl lg:text-4xl;
+    line-height: 1.2;
+  }
+
+  h4 {
+    @apply text-xl md:text-2xl lg:text-3xl;
+  }
+
+  p {
+    @apply text-base md:text-lg leading-relaxed;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-coral-500 hover:bg-coral-600 text-white px-8 py-4 rounded-none font-fira font-semibold text-base transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-coral-500/20;
+  }
+
+  .btn-secondary {
+    @apply border-2 border-coral-500 text-coral-500 hover:bg-coral-500 hover:text-white px-8 py-4 rounded-none font-fira font-semibold text-base transition-all duration-300;
+  }
+
+  .btn-outline {
+    @apply border-2 border-charcoal-50 text-charcoal-50 hover:bg-charcoal-50 hover:text-charcoal-950 px-8 py-4 rounded-none font-fira font-semibold text-base transition-all duration-300;
+  }
+
+  .section-padding {
+    @apply py-20 md:py-32 px-6 md:px-12 lg:px-24;
+  }
+
+  .container-custom {
+    @apply max-w-7xl mx-auto;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-coral-400 to-coral-600 bg-clip-text text-transparent;
+  }
+
+  .card {
+    @apply bg-charcoal-900 border border-charcoal-800 p-8 transition-all duration-300 hover:border-coral-500 hover:shadow-xl hover:shadow-coral-500/10;
+  }
+
+  .animated-grid {
+    background-size: 40px 40px;
+    @apply bg-grid-pattern animate-grid-fade;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+
+  .transform-3d {
+    transform-style: preserve-3d;
+  }
+
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-charcoal-950;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-coral-500 hover:bg-coral-600;
+}
+
+/* Selection Styling */
+::selection {
+  @apply bg-coral-500 text-white;
+}
+
+::-moz-selection {
+  @apply bg-coral-500 text-white;
+}
+
+/* Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Focus Styles */
+*:focus-visible {
+  @apply outline-none ring-2 ring-coral-500 ring-offset-2 ring-offset-charcoal-950;
+}

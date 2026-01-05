@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 150 30% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 150 30% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 150 30% 10%;
+
+    --primary: 150 54% 57%;
+    --primary-foreground: 150 30% 10%;
+
+    --secondary: 120 100% 76%;
+    --secondary-foreground: 150 30% 10%;
+
+    --muted: 150 10% 95%;
+    --muted-foreground: 150 10% 45%;
+
+    --accent: 150 54% 57%;
+    --accent-foreground: 150 30% 10%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 150 20% 90%;
+    --input: 150 20% 90%;
+    --ring: 150 54% 57%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 150 40% 6%;
+    --foreground: 120 100% 85%;
+
+    --card: 150 40% 6%;
+    --card-foreground: 120 100% 85%;
+
+    --popover: 150 40% 6%;
+    --popover-foreground: 120 100% 85%;
+
+    --primary: 120 100% 76%;
+    --primary-foreground: 150 30% 10%;
+
+    --secondary: 150 54% 57%;
+    --secondary-foreground: 120 100% 85%;
+
+    --muted: 150 30% 15%;
+    --muted-foreground: 120 100% 70%;
+
+    --accent: 150 54% 57%;
+    --accent-foreground: 120 100% 85%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 150 30% 20%;
+    --input: 150 30% 20%;
+    --ring: 120 100% 76%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

@@ -1,0 +1,30 @@
+# Public Assets Directory
+
+This directory contains static assets for the website.
+
+## Recommended Assets to Add:
+
+1. **Favicon**
+   - favicon.ico
+   - favicon-16x16.png
+   - favicon-32x32.png
+   - apple-touch-icon.png
+
+2. **Logo**
+   - logo.svg or logo.png
+   - logo-white.svg (for dark backgrounds)
+
+3. **Project Images**
+   - project-1.jpg
+   - project-2.jpg
+   - project-3.jpg
+   - project-4.jpg
+   - etc.
+
+4. **Other Assets**
+   - robots.txt
+   - sitemap.xml
+   - og-image.png (for social media sharing)
+
+Note: The current implementation uses Unsplash URLs for placeholder images.
+Replace these with actual project images for production.

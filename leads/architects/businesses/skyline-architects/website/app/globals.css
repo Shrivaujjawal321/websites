@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Karla:wght@300;400;500;600;700&family=Special+Elite&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 210 15% 22%;
+    --card: 0 0% 100%;
+    --card-foreground: 210 15% 22%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 15% 22%;
+    --primary: 210 15% 28%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 15% 38%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 210 15% 92%;
+    --muted-foreground: 210 15% 42%;
+    --accent: 210 15% 88%;
+    --accent-foreground: 210 15% 22%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 210 15% 85%;
+    --input: 210 15% 85%;
+    --ring: 210 15% 28%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 210 15% 12%;
+    --foreground: 0 0% 98%;
+    --card: 210 15% 12%;
+    --card-foreground: 0 0% 98%;
+    --popover: 210 15% 12%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 210 15% 38%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 15% 18%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 210 15% 18%;
+    --muted-foreground: 210 15% 62%;
+    --accent: 210 15% 22%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 210 15% 22%;
+    --input: 210 15% 22%;
+    --ring: 210 15% 48%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-typewriter;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-charcoal-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-charcoal-500 rounded-md;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-charcoal-600;
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection color */
+::selection {
+  @apply bg-charcoal-500 text-white;
+}

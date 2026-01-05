@@ -1,0 +1,460 @@
+{
+  "original_data": {
+    "id": "2",
+    "name": "Body & Soul Singh's",
+    "locality": "Rohini",
+    "city": "Delhi",
+    "address": "Plot No. 352, Rohini, Delhi",
+    "phone": "+91-8862033694",
+    "email": "contact@body&soulsinghs.in",
+    "has_email": "True",
+    "website": "https://www.body&soulsinghs.com",
+    "has_website": "True",
+    "website_score": "46",
+    "is_boring_website": "True",
+    "website_issues": "Limited service information; Basic design; Could improve mobile experience",
+    "opportunity_score": "100",
+    "rating": "4.0",
+    "review_count": "241",
+    "services": "Kickboxing; Steam/Sauna; Group Classes; Personal Training; Cardio",
+    "timing": "6:00 AM - 10:00 PM",
+    "source": "Direct Search",
+    "discovered_date": "2025-12-08"
+  },
+  "website_content": {
+    "gym_info": {
+      "name": "Body & Soul Singh's",
+      "locality": "Rohini",
+      "city": "Delhi",
+      "address": "Plot No. 352, Rohini, Delhi",
+      "phone": "+91-8862033694",
+      "email": "contact@body&soulsinghs.in",
+      "timing": "6:00 AM - 10:00 PM",
+      "established_year": 2022,
+      "area_sqft": 3000,
+      "member_count": 290
+    },
+    "hero_section": {
+      "tagline": "Build Strength. Build Confidence. Build You.",
+      "subtitle": "Your Premier Fitness Destination in Rohini, Delhi",
+      "cta_primary": "Start Your Journey",
+      "cta_secondary": "Book a Free Trial"
+    },
+    "about_section": {
+      "content": "Body & Soul Singh's was founded with a single mission: to create a fitness space where everyone feels welcome, motivated, and empowered to achieve their goals. What started as a small gym in Rohini has grown into a comprehensive fitness center serving hundreds of members.\n\nOur approach combines traditional training methods with modern fitness science to deliver programs that work. We understand that every individual is unique, which is why we focus on creating personalized fitness experiences that address your specific needs and goals.\n\nOur 3000 sq. ft. facility features top-of-the-line equipment from leading manufacturers, ensuring you have access to the best tools for your workout. But equipment is just the beginning—our real strength lies in our people. Our team of 14+ certified trainers brings expertise in various disciplines, from strength training to yoga, from HIIT to rehabilitation.\n\nAt Body & Soul Singh's, we celebrate every victory, big or small. Join our community and let us help you write your own fitness success story.",
+      "mission": "To empower individuals to achieve their fitness goals through expert guidance, world-class facilities, and a supportive community environment.",
+      "vision": "To set the standard for excellence in fitness training and become the preferred choice for health-conscious individuals in Delhi.",
+      "stats": {
+        "years_experience": 6,
+        "happy_members": 290,
+        "expert_trainers": 14,
+        "fitness_programs": 5
+      }
+    },
+    "services_section": {
+      "title": "Our Services",
+      "subtitle": "Comprehensive fitness solutions tailored to your goals",
+      "services": [
+        {
+          "title": "Kickboxing",
+          "description": "Combine martial arts techniques with fast-paced cardio for an exhilarating workout. Kickboxing builds strength, flexibility, and confidence.",
+          "features": [
+            "Professional training area",
+            "Protective equipment provided",
+            "Technique-focused training",
+            "Cardio kickboxing options",
+            "All levels welcome"
+          ],
+          "benefits": [
+            "Total body workout",
+            "Improved flexibility",
+            "Self-defense awareness",
+            "Stress relief",
+            "Increased confidence"
+          ]
+        },
+        {
+          "title": "Steam & Sauna",
+          "description": "Relax and recover in our steam room and sauna facilities. Perfect for post-workout recovery, our wellness amenities help soothe muscles and promote relaxation.",
+          "features": [
+            "Steam room",
+            "Dry sauna",
+            "Clean and hygienic",
+            "Separate facilities for men and women",
+            "Towel service available"
+          ],
+          "benefits": [
+            "Muscle relaxation",
+            "Improved circulation",
+            "Toxin elimination",
+            "Stress relief",
+            "Better skin health"
+          ]
+        },
+        {
+          "title": "Group Fitness Classes",
+          "description": "Join our energetic group fitness classes for a motivating workout experience. From high-intensity sessions to relaxation classes, we have something for everyone.",
+          "features": [
+            "Multiple class types daily",
+            "Certified group instructors",
+            "All levels welcome",
+            "Community atmosphere",
+            "Scheduled timetable"
+          ],
+          "benefits": [
+            "Social motivation",
+            "Structured workouts",
+            "Expert guidance",
+            "Variety in training",
+            "Fun and engaging"
+          ]
+        },
+        {
+          "title": "Personal Training",
+          "description": "Get one-on-one attention from our certified personal trainers who will create a customized workout plan tailored to your specific goals, fitness level, and preferences.",
+          "features": [
+            "Initial fitness assessment",
+            "Customized workout plans",
+            "Nutrition guidance",
+            "Progress tracking",
+            "Flexible scheduling",
+            "Goal-oriented programs"
+          ],
+          "benefits": [
+            "Faster results",
+            "Proper form and technique",
+            "Accountability and motivation",
+            "Injury prevention",
+            "Personalized attention"
+          ]
+        },
+        {
+          "title": "Cardio Training",
+          "description": "Improve your cardiovascular health and burn calories with our extensive cardio zone. Featuring the latest equipment, our cardio section helps you achieve your endurance and weight loss goals.",
+          "features": [
+            "Treadmills with incline settings",
+            "Elliptical cross-trainers",
+            "Stationary bikes",
+            "Rowing machines",
+            "Stair climbers",
+            "Personal entertainment screens"
+          ],
+          "benefits": [
+            "Improved heart health",
+            "Increased stamina and endurance",
+            "Effective calorie burning",
+            "Reduced stress and anxiety",
+            "Better sleep quality"
+          ]
+        }
+      ]
+    },
+    "trainers_section": {
+      "title": "Meet Our Expert Trainers",
+      "subtitle": "Certified professionals dedicated to your success",
+      "trainers": [
+        {
+          "name": "Kavita Reddy",
+          "gender": "F",
+          "experience_years": 15,
+          "specializations": [
+            "Bodybuilding",
+            "Zumba & Dance Fitness"
+          ],
+          "certifications": [
+            "BodyPower Certified Coach",
+            "Zumba Certified Instructor"
+          ],
+          "bio": "Kavita has been a certified fitness professional for 15 years. She believes in a holistic approach to fitness, focusing on bodybuilding combined with proper nutrition.",
+          "clients_trained": 563
+        },
+        {
+          "name": "Pooja Mehta",
+          "gender": "F",
+          "experience_years": 7,
+          "specializations": [
+            "CrossFit",
+            "Functional Training"
+          ],
+          "certifications": [
+            "ISSA Certified Fitness Trainer",
+            "REPs India Certified",
+            "Zumba Certified Instructor",
+            "Yoga Alliance RYT 200"
+          ],
+          "bio": "With 7 years in the fitness industry, Pooja Mehta is passionate about helping people transform their lives through fitness. Her expertise lies in CrossFit and Functional Training.",
+          "clients_trained": 687
+        },
+        {
+          "name": "Amit Singh",
+          "gender": "M",
+          "experience_years": 3,
+          "specializations": [
+            "Functional Training",
+            "CrossFit",
+            "Yoga & Flexibility"
+          ],
+          "certifications": [
+            "Sports Nutrition Specialist",
+            "BodyPower Certified Coach"
+          ],
+          "bio": "With 3 years in the fitness industry, Amit Singh is passionate about helping people transform their lives through fitness. His expertise lies in Functional Training and CrossFit.",
+          "clients_trained": 699
+        },
+        {
+          "name": "Amit Singh",
+          "gender": "M",
+          "experience_years": 5,
+          "specializations": [
+            "Strength & Conditioning",
+            "Bodybuilding",
+            "HIIT & Cardio",
+            "Senior Fitness"
+          ],
+          "certifications": [
+            "ISSA Certified Fitness Trainer",
+            "CPR & First Aid Certified"
+          ],
+          "bio": "Amit has been a certified fitness professional for 5 years. He believes in a holistic approach to fitness, focusing on strength & conditioning combined with proper nutrition.",
+          "clients_trained": 785
+        }
+      ]
+    },
+    "testimonials_section": {
+      "title": "What Our Members Say",
+      "subtitle": "Real stories from real transformations",
+      "testimonials": [
+        {
+          "name": "Anita Desai",
+          "text": "The yoga classes at Body & Soul Singh's are exceptional. The instructors are well-trained, and the peaceful atmosphere helps me de-stress after long work days. Highly recommended!",
+          "rating": 4,
+          "date": "6 months ago",
+          "type": "yoga"
+        },
+        {
+          "name": "Vikrant Kumar",
+          "text": "As a working professional, I needed a gym that offered flexible timings and quick results. Body & Soul Singh's delivered on both fronts. Their personal training program helped me achieve my goals in record time.",
+          "rating": 5,
+          "date": "4 months ago",
+          "type": "professional"
+        },
+        {
+          "name": "Nitin Bhatia",
+          "text": "The yoga classes at Body & Soul Singh's are exceptional. The instructors are well-trained, and the peaceful atmosphere helps me de-stress after long work days. Highly recommended!",
+          "rating": 5,
+          "date": "4 months ago",
+          "type": "yoga"
+        },
+        {
+          "name": "Divya Patel",
+          "text": "Being a woman, I always felt intimidated at gyms. But Body & Soul Singh's has such a welcoming environment. The ladies' section is great, and the female trainers are very encouraging.",
+          "rating": 4,
+          "date": "7 months ago",
+          "type": "women"
+        },
+        {
+          "name": "Priyanka Singh",
+          "text": "I've achieved my bodybuilding goals thanks to the expert guidance at Body & Soul Singh's. The equipment for serious lifters is excellent, and the trainers really know their stuff.",
+          "rating": 5,
+          "date": "11 months ago",
+          "type": "bodybuilding"
+        },
+        {
+          "name": "Meghna Iyer",
+          "text": "I was skeptical about joining a gym at my age, but the trainers at Body & Soul Singh's designed a program perfect for me. I feel stronger and healthier than I did 10 years ago!",
+          "rating": 4,
+          "date": "8 months ago",
+          "type": "senior"
+        }
+      ]
+    },
+    "pricing_section": {
+      "title": "Membership Plans",
+      "subtitle": "Flexible plans to fit your lifestyle and budget",
+      "plans": [
+        {
+          "name": "Monthly",
+          "duration": "1 Month",
+          "price": 3513,
+          "features": [
+            "Full gym access",
+            "Group classes",
+            "Locker facility",
+            "Fitness assessment"
+          ]
+        },
+        {
+          "name": "Quarterly",
+          "duration": "3 Months",
+          "price": 8874,
+          "features": [
+            "Full gym access",
+            "All group classes",
+            "Locker facility",
+            "1 PT session/month",
+            "Diet consultation"
+          ],
+          "discount": "10% off"
+        },
+        {
+          "name": "Half Yearly",
+          "duration": "6 Months",
+          "price": 16684,
+          "features": [
+            "Full gym access",
+            "All group classes",
+            "Locker facility",
+            "2 PT sessions/month",
+            "Diet plan",
+            "Body composition analysis"
+          ],
+          "discount": "15% off"
+        },
+        {
+          "name": "Annual",
+          "duration": "12 Months",
+          "price": 27060,
+          "features": [
+            "Full gym access",
+            "Unlimited group classes",
+            "Premium locker",
+            "4 PT sessions/month",
+            "Quarterly diet plan",
+            "Priority booking",
+            "Guest passes"
+          ],
+          "discount": "25% off"
+        },
+        {
+          "name": "Personal Training",
+          "duration": "Per Session",
+          "price": 1271,
+          "features": [
+            "One-on-one training",
+            "Customized workout",
+            "Progress tracking",
+            "Flexible timing"
+          ]
+        }
+      ]
+    },
+    "facilities_section": {
+      "title": "World-Class Facilities",
+      "subtitle": "Everything you need for an exceptional workout experience",
+      "facilities": [
+        {
+          "name": "First Aid",
+          "icon": "🏥",
+          "description": "First aid facilities and trained staff"
+        },
+        {
+          "name": "Air Conditioned",
+          "icon": "❄️",
+          "description": "Fully air-conditioned workout spaces for comfortable training"
+        },
+        {
+          "name": "Juice Bar",
+          "icon": "🥤",
+          "description": "Fresh juice and protein shake bar"
+        },
+        {
+          "name": "Supplement Store",
+          "icon": "💊",
+          "description": "In-house supplement and nutrition store"
+        },
+        {
+          "name": "Parking",
+          "icon": "🅿️",
+          "description": "Ample parking space for members"
+        },
+        {
+          "name": "Drinking Water",
+          "icon": "💧",
+          "description": "RO purified drinking water stations"
+        },
+        {
+          "name": "Music System",
+          "icon": "🎵",
+          "description": "High-quality sound system with motivating playlists"
+        },
+        {
+          "name": "Lockers",
+          "icon": "🔐",
+          "description": "Secure lockers to store your belongings"
+        },
+        {
+          "name": "Towel Service",
+          "icon": "🧺",
+          "description": "Fresh towels available for members"
+        },
+        {
+          "name": "WiFi",
+          "icon": "📶",
+          "description": "Free high-speed WiFi throughout the facility"
+        }
+      ]
+    },
+    "faq_section": {
+      "title": "Frequently Asked Questions",
+      "faqs": [
+        {
+          "question": "Do you provide diet plans?",
+          "answer": "Yes, our certified nutritionists can create personalized diet plans to complement your fitness goals. Diet consultation is included in premium memberships."
+        },
+        {
+          "question": "Do I need prior experience to join?",
+          "answer": "Absolutely not! We welcome members of all fitness levels. Our trainers will guide you through proper techniques and create a program suited to your current fitness level."
+        },
+        {
+          "question": "Are group classes included in the membership?",
+          "answer": "Most group classes are included in our standard membership. Some specialized workshops or programs may have additional charges."
+        },
+        {
+          "question": "What should I bring for my workout?",
+          "answer": "We recommend bringing comfortable workout clothes, training shoes, a towel, and a water bottle. Lockers are available to store your belongings."
+        },
+        {
+          "question": "Is there a separate section for women?",
+          "answer": "Yes, we have a dedicated ladies-only section with female trainers for members who prefer a private workout environment."
+        },
+        {
+          "question": "Do you offer personal training?",
+          "answer": "Yes, we have certified personal trainers available for one-on-one sessions. Personal training can be added to any membership plan or purchased separately."
+        },
+        {
+          "question": "What are your operating hours?",
+          "answer": "We are open 6:00 AM - 10:00 PM. Our facility operates 7 days a week to accommodate your schedule."
+        },
+        {
+          "question": "Is there a trial session available?",
+          "answer": "Yes, we offer a complimentary trial session for first-time visitors. This allows you to experience our facility and services before committing to a membership."
+        }
+      ]
+    },
+    "contact_section": {
+      "title": "Get In Touch",
+      "subtitle": "Ready to start your fitness journey? Contact us today!",
+      "address": "Plot No. 352, Rohini, Delhi",
+      "phone": "+91-8862033694",
+      "email": "contact@body&soulsinghs.in",
+      "timing": "6:00 AM - 10:00 PM",
+      "map_embed": "https://maps.google.com/?q=Rohini+Delhi+gym"
+    },
+    "seo_content": {
+      "meta_title": "Body & Soul Singh's - Best Gym in Rohini, Delhi | Fitness Center",
+      "meta_description": "Body & Soul Singh's is a premier fitness center in Rohini, Delhi offering Kickboxing, Steam/Sauna, Group Classes and more. Join 290+ happy members today!",
+      "keywords": [
+        "gym in Rohini",
+        "fitness center Rohini Delhi",
+        "best gym Rohini",
+        "personal training Delhi",
+        "weight loss gym Delhi",
+        "kickboxing Rohini",
+        "steam/sauna Rohini",
+        "group classes Rohini",
+        "personal training Rohini",
+        "cardio Rohini"
+      ]
+    }
+  }
+}

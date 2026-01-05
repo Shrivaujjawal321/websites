@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Lato:wght@300;400;700;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Burnt Umber Theme */
+    --background: 30 20% 96%;
+    --foreground: 25 50% 10%;
+
+    --card: 30 20% 98%;
+    --card-foreground: 25 50% 10%;
+
+    --popover: 30 20% 98%;
+    --popover-foreground: 25 50% 10%;
+
+    /* Burnt Umber Primary - #8B4513 */
+    --primary: 25 65% 31%;
+    --primary-foreground: 30 20% 98%;
+
+    /* Light Burnt Umber Secondary - #D2A679 */
+    --secondary: 33 48% 64%;
+    --secondary-foreground: 25 50% 10%;
+
+    --muted: 33 20% 90%;
+    --muted-foreground: 25 30% 40%;
+
+    --accent: 33 48% 64%;
+    --accent-foreground: 25 50% 10%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 30 20% 98%;
+
+    --border: 33 20% 85%;
+    --input: 33 20% 85%;
+    --ring: 25 65% 31%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    /* Dark Burnt Umber - #5C2E0A */
+    --background: 25 75% 10%;
+    --foreground: 30 20% 96%;
+
+    --card: 25 70% 12%;
+    --card-foreground: 30 20% 96%;
+
+    --popover: 25 70% 12%;
+    --popover-foreground: 30 20% 96%;
+
+    --primary: 25 65% 31%;
+    --primary-foreground: 30 20% 98%;
+
+    --secondary: 33 48% 64%;
+    --secondary-foreground: 25 75% 10%;
+
+    --muted: 25 50% 20%;
+    --muted-foreground: 33 30% 70%;
+
+    --accent: 25 65% 31%;
+    --accent-foreground: 30 20% 96%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 30 20% 96%;
+
+    --border: 25 50% 20%;
+    --input: 25 50% 20%;
+    --ring: 33 48% 64%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-lato;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-cinzel;
+  }
+}

@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 26 21 8;
+    --foreground: 250 249 247;
+  }
+
+  body {
+    @apply bg-dark text-neutral-100;
+  }
+}

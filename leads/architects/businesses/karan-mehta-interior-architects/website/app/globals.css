@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-heading: 'Bree Serif', Georgia, serif;
+    --font-body: 'Muli', system-ui, sans-serif;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-white text-dark-900 dark:bg-dark-950 dark:text-sky-50;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading;
+  }
+
+  p,
+  a,
+  span,
+  li {
+    @apply font-body;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .bg-gradient-azure {
+    @apply bg-gradient-to-r from-azure to-sky;
+  }
+
+  .text-gradient-azure {
+    @apply bg-gradient-to-r from-azure to-sky bg-clip-text text-transparent;
+  }
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-dark-100 dark:bg-dark-900;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-azure rounded-md hover:bg-sky transition-colors;
+}
+
+/* Selection */
+::selection {
+  @apply bg-azure text-white;
+}
+
+::-moz-selection {
+  @apply bg-azure text-white;
+}
+
+/* Focus visible */
+:focus-visible {
+  @apply outline-2 outline-offset-2 outline-azure;
+}

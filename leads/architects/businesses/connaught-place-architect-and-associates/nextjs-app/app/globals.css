@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #faf6f3;
+  --foreground: #321f19;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+}
+
+@layer base {
+  * {
+    @apply border-clay-300;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-spectral;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .bg-cream-50 {
+    background-color: #faf6f3;
+  }
+
+  .text-cream-50 {
+    color: #faf6f3;
+  }
+
+  .text-cream-200 {
+    color: #f3ebe4;
+  }
+
+  .text-cream-300 {
+    color: #e6d4c7;
+  }
+}

@@ -1,0 +1,2 @@
+This folder is for public assets.
+Images will be served from Unsplash URLs in the application.

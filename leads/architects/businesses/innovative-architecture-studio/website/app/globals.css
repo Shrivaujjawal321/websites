@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-sand: 194 178 128;
+    --color-sand-light: 250 248 245;
+    --color-sand-dark: 168 153 104;
+    --color-taupe: 72 60 50;
+    --color-taupe-light: 107 93 82;
+    --color-taupe-dark: 45 36 29;
+  }
+
+  * {
+    @apply border-taupe/20;
+  }
+
+  body {
+    @apply bg-sand-light text-taupe;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

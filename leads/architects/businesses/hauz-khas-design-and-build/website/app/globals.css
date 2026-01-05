@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-primary: #008080;
+    --color-dark-cyan: #006666;
+    --color-light-teal: #f0f9f9;
+    --slate-600: rgb(71, 85, 105);
+    --slate-800: rgb(30, 41, 59);
+    --slate-950: rgb(2, 6, 23);
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

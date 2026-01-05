@@ -1,0 +1,12 @@
+Project Images Placeholder
+
+Add your project images here with the following names:
+- project-1.jpg (Heritage Villa Restoration)
+- project-2.jpg (Modern Learning Center)
+- project-3.jpg (Urban Residential Complex)
+- project-4.jpg (Corporate Office Interiors)
+- project-5.jpg (Heritage School Building)
+- project-6.jpg (Boutique Hotel Design)
+
+Recommended size: 1200x800px
+Format: JPG or PNG

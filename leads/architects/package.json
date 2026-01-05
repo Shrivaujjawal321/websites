@@ -1,14 +1,25 @@
 {
   "name": "archhost",
   "version": "1.0.0",
+  "private": true,
   "description": "Premium Architecture Directory - 200 Delhi Architects",
   "main": "index.html",
+  "workspaces": [
+    "businesses/*/website",
+    "businesses/*/nextjs-app",
+    "businesses/*/nextjs-website",
+    "businesses/*/website-nextjs",
+    "businesses/*/nextjs-site"
+  ],
   "scripts": {
     "start": "npx serve .",
     "dev": "npx serve . -l 3000",
     "prepare": "node scripts/prepare-archhost.js",
-    "build": "echo 'Static site - no build needed'",
-    "deploy": "echo 'Deploying to hosting platform...'"
+    "build": "npm run build --workspaces --if-present",
+    "build:all": "npm run build --workspaces --if-present",
+    "deploy": "echo 'Deploying to hosting platform...'",
+    "clean:modules": "node scripts/clean-node-modules.js",
+    "dev:workspace": "echo 'Usage: npm run dev -w <business-name>'"
   },
   "keywords": [
     "architecture",
@@ -16,7 +27,9 @@
     "delhi",
     "architects",
     "portfolio",
-    "premium"
+    "premium",
+    "nextjs",
+    "monorepo"
   ],
   "author": "Web Building Agency",
   "license": "MIT",
@@ -25,9 +38,10 @@
     "url": "https://github.com/yourusername/archhost.git"
   },
   "engines": {
-    "node": ">=14.0.0"
+    "node": ">=18.0.0"
   },
   "devDependencies": {
-    "serve": "^14.2.0"
+    "serve": "^14.2.0",
+    "rimraf": "^5.0.0"
   }
 }

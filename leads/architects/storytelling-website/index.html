@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step Into The Future | 3D World</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Video Background -->
+    <div class="video-world" id="videoWorld">
+        <video id="mainVideo" muted playsinline>
+            <source src="assets/video-bg.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <!-- Atmospheric Effects -->
+    <div class="atmosphere">
+        <div class="vignette"></div>
+        <div class="scanlines"></div>
+    </div>
+
+    <!-- Story Sections -->
+    <div class="story-container" id="storyContainer">
+
+        <!-- Section 0: Hero / Home -->
+        <section class="story-section active" id="section0" data-video-time="0">
+            <div class="section-content">
+                <div class="title-3d">
+                    <span class="subtitle">WELCOME TO</span>
+                    <h1 class="main-title">
+                        <span class="word">THE</span>
+                        <span class="word highlight">FUTURE</span>
+                    </h1>
+                </div>
+                <p class="description-3d">
+                    Scroll down to begin your journey<br>
+                    through the city of tomorrow
+                </p>
+                <div class="scroll-indicator">
+                    <div class="scroll-arrow"></div>
+                    <span>SCROLL TO EXPLORE</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 1: The Vision -->
+        <section class="story-section" id="section1" data-video-time="2">
+            <div class="section-content">
+                <div class="story-card left">
+                    <span class="card-number">01</span>
+                    <h2 class="card-title">THE VISION</h2>
+                    <p class="card-text">
+                        In the heart of tomorrow's metropolis,
+                        architecture transcends mere structure.
+                        Every building tells a story of innovation,
+                        sustainability, and human ambition.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Innovation -->
+        <section class="story-section" id="section2" data-video-time="4">
+            <div class="section-content">
+                <div class="story-card right">
+                    <span class="card-number">02</span>
+                    <h2 class="card-title">INNOVATION</h2>
+                    <p class="card-text">
+                        Smart materials respond to environmental changes.
+                        Living facades breathe and adapt.
+                        The line between nature and technology
+                        dissolves into seamless harmony.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Connection -->
+        <section class="story-section" id="section3" data-video-time="6">
+            <div class="section-content">
+                <div class="story-card left">
+                    <span class="card-number">03</span>
+                    <h2 class="card-title">CONNECTION</h2>
+                    <p class="card-text">
+                        Sky bridges link towers in a web of possibility.
+                        Elevated gardens cascade between levels.
+                        Communities thrive in vertical neighborhoods
+                        that touch the clouds.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Sustainability -->
+        <section class="story-section" id="section4" data-video-time="8">
+            <div class="section-content">
+                <div class="story-card right">
+                    <span class="card-number">04</span>
+                    <h2 class="card-title">SUSTAINABILITY</h2>
+                    <p class="card-text">
+                        Solar skins harvest daylight.
+                        Wind corridors power entire districts.
+                        Water flows in closed loops through
+                        buildings that give back more than they take.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: The Future -->
+        <section class="story-section" id="section5" data-video-time="10">
+            <div class="section-content">
+                <div class="story-card center">
+                    <span class="card-number">05</span>
+                    <h2 class="card-title">BUILD THE FUTURE</h2>
+                    <p class="card-text">
+                        This is not a distant dream.
+                        This is the world we're creating today.
+                        Join us in shaping tomorrow.
+                    </p>
+                    <a href="#" class="cta-button">
+                        <span>START YOUR PROJECT</span>
+                        <div class="button-glow"></div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Progress Indicator -->
+    <div class="progress-bar" id="progressBar">
+        <div class="progress-fill" id="progressFill"></div>
+        <div class="progress-dots">
+            <div class="dot active" data-section="0"></div>
+            <div class="dot" data-section="1"></div>
+            <div class="dot" data-section="2"></div>
+            <div class="dot" data-section="3"></div>
+            <div class="dot" data-section="4"></div>
+            <div class="dot" data-section="5"></div>
+        </div>
+    </div>
+
+    <!-- Section Labels -->
+    <div class="section-label" id="sectionLabel">
+        <span class="label-text">HOME</span>
+    </div>
+
+    <!-- Loading -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader-3d">
+            <div class="cube">
+                <div class="face front"></div>
+                <div class="face back"></div>
+                <div class="face left"></div>
+                <div class="face right"></div>
+                <div class="face top"></div>
+                <div class="face bottom"></div>
+            </div>
+        </div>
+        <div class="loading-text">LOADING EXPERIENCE</div>
+        <div class="loading-bar">
+            <div class="loading-fill" id="loadingFill"></div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --prussian: #003153;
+  --ocean: #1a5276;
+  --light: #e8f4f8;
+  --slate-800: #1e293b;
+  --slate-600: #475569;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  @apply bg-light text-prussian;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

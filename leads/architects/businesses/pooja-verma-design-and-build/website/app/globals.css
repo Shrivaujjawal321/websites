@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --sepia-50: 35 29% 97%;
+    --sepia-100: 36 38% 93%;
+    --sepia-200: 33 38% 85%;
+    --sepia-300: 31 33% 76%;
+    --sepia-400: 30 32% 65%;
+    --sepia-500: 29 34% 54%;
+    --sepia-600: 29 70% 26%;
+    --sepia-700: 29 68% 21%;
+    --sepia-800: 28 68% 17%;
+    --sepia-900: 28 66% 13%;
+    --sepia-950: 28 63% 10%;
+  }
+
+  * {
+    @apply border-sepia-300;
+  }
+
+  body {
+    @apply bg-sepia-50 text-sepia-900 antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading;
+  }
+
+  p,
+  span,
+  a,
+  button {
+    @apply font-body;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .bg-sepia-gradient {
+    background: linear-gradient(135deg, #704214 0%, #4a2c0d 100%);
+  }
+
+  .bg-sepia-gradient-light {
+    background: linear-gradient(135deg, #b8865a 0%, #704214 100%);
+  }
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fdf8f4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #704214;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4a2c0d;
+}
+
+/* Selection */
+::selection {
+  background-color: #b8865a;
+  color: #fdf8f4;
+}
+
+/* Focus styles */
+:focus-visible {
+  outline: 2px solid #704214;
+  outline-offset: 2px;
+}

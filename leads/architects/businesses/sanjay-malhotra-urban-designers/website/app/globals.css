@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --palatinate: #273BE2;
+    --palatinate-dark: #1A2899;
+    --palatinate-light: #5C6EF0;
+  }
+
+  body {
+    @apply font-exo text-gray-900;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-philosopher;
+  }
+}
+
+@layer utilities {
+  .font-philosopher {
+    font-family: var(--font-philosopher), sans-serif;
+  }
+
+  .font-exo {
+    font-family: var(--font-exo), sans-serif;
+  }
+}

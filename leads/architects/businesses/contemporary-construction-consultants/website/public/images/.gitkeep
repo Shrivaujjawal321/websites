@@ -1,0 +1,32 @@
+# Placeholder for images directory
+
+## Required Images:
+
+### Projects (Portfolio & Homepage)
+- project-1.jpg - Modern Villa Residence
+- project-2.jpg - Educational Campus
+- project-3.jpg - Garden Residence
+- project-4.jpg - Urban Living Complex
+- project-5.jpg - Corporate Office
+- project-6.jpg - Heritage Restoration
+- project-7.jpg - Retail Complex
+- project-8.jpg - School Extension
+
+### Services
+- service-1.jpg - Residential Design
+- service-2.jpg - Educational Spaces
+- service-3.jpg - Landscape Architecture
+
+### About Page
+- about-hero.jpg - Company story/team photo
+
+## Image Specifications:
+- Format: JPG or PNG
+- Recommended size: 1920x1080px for hero images, 800x600px for thumbnails
+- Optimize for web (< 500KB per image)
+
+## Placeholder Generation:
+You can use services like:
+- unsplash.com (search: "architecture", "modern building", "residential design")
+- pexels.com (search: "architectural design")
+- Or generate custom images with AI tools

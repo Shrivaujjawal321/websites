@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 20 14% 8%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 20 14% 8%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 14% 8%;
+
+    --primary: 353 53% 53%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 20 14% 95%;
+    --secondary-foreground: 20 14% 8%;
+
+    --muted: 20 14% 95%;
+    --muted-foreground: 20 14% 40%;
+
+    --accent: 8 71% 62%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 20 14% 90%;
+    --input: 20 14% 90%;
+    --ring: 353 53% 53%;
+
+    --radius: 0.5rem;
+
+    --chart-1: 353 53% 53%;
+    --chart-2: 8 71% 62%;
+    --chart-3: 20 14% 40%;
+    --chart-4: 20 14% 60%;
+    --chart-5: 20 14% 80%;
+  }
+
+  .dark {
+    --background: 20 14% 8%;
+    --foreground: 0 0% 95%;
+
+    --card: 20 14% 10%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 20 14% 8%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 353 53% 53%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 20 14% 15%;
+    --secondary-foreground: 0 0% 95%;
+
+    --muted: 20 14% 15%;
+    --muted-foreground: 20 14% 60%;
+
+    --accent: 8 71% 62%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 20 14% 20%;
+    --input: 20 14% 20%;
+    --ring: 353 53% 53%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cb4154;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ab2a44;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.6s ease-out forwards;
+}

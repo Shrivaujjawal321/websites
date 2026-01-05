@@ -15,8 +15,8 @@
     "experience": 19,
     "website_path": "businesses/saket-design-consultancy/website/index.html",
     "original_folder": "Saket Design Consultancy",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/saket-design-consultancy/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 2,
@@ -34,8 +34,8 @@
     "experience": 23,
     "website_path": "businesses/priya-kapoor-design-consultancy/website/index.html",
     "original_folder": "Priya Kapoor Design Consultancy",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/priya-kapoor-design-consultancy/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 3,
@@ -53,8 +53,8 @@
     "experience": 15,
     "website_path": "businesses/innovative-building-designers/website/index.html",
     "original_folder": "Innovative Building Designers",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/innovative-building-designers/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 4,
@@ -70,8 +70,8 @@
     "experience": 15,
     "website_path": "businesses/meera-kapoor-design-and-build/website/index.html",
     "original_folder": "Meera Kapoor Design & Build",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/meera-kapoor-design-and-build/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 5,
@@ -89,8 +89,8 @@
     "experience": 11,
     "website_path": "businesses/karan-mehta-interior-architects/website/index.html",
     "original_folder": "Karan Mehta Interior Architects",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/karan-mehta-interior-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 6,
@@ -125,8 +125,8 @@
     "experience": 8,
     "website_path": "businesses/nexus-architects/website/index.html",
     "original_folder": "Nexus Architects",
-    "build_status": "built",
-    "thumbnail": "businesses/nexus-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 8,
@@ -143,8 +143,8 @@
     "experience": 11,
     "website_path": "businesses/saket-construction-consultants/website/index.html",
     "original_folder": "Saket Construction Consultants",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/saket-construction-consultants/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 9,
@@ -161,8 +161,8 @@
     "experience": 21,
     "website_path": "businesses/silhouette-associates/website/index.html",
     "original_folder": "Silhouette Associates",
-    "build_status": "built",
-    "thumbnail": "businesses/silhouette-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 10,
@@ -179,8 +179,8 @@
     "experience": 11,
     "website_path": "businesses/greater-kailash-architect-and-associates/website/index.html",
     "original_folder": "Greater Kailash Architect & Associates",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/greater-kailash-architect-and-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 11,
@@ -197,8 +197,8 @@
     "experience": 18,
     "website_path": "businesses/premium-design-and-build/website/index.html",
     "original_folder": "Premium Design & Build",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/premium-design-and-build/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 12,
@@ -214,8 +214,8 @@
     "experience": 15,
     "website_path": "businesses/innovative-space-designers/website/index.html",
     "original_folder": "Innovative Space Designers",
-    "build_status": "built",
-    "thumbnail": "businesses/innovative-space-designers/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 13,
@@ -232,8 +232,8 @@
     "experience": 14,
     "website_path": "businesses/vasant-vihar-planning-consultants/website/index.html",
     "original_folder": "Vasant Vihar Planning Consultants",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/vasant-vihar-planning-consultants/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 14,
@@ -251,8 +251,8 @@
     "experience": 19,
     "website_path": "businesses/urban-design-workshop/website/index.html",
     "original_folder": "Urban Design Workshop",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/urban-design-workshop/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 15,
@@ -269,8 +269,8 @@
     "experience": 16,
     "website_path": "businesses/gaurav-kapoor-building-designers/website/index.html",
     "original_folder": "Gaurav Kapoor Building Designers",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/gaurav-kapoor-building-designers/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 16,
@@ -303,8 +303,8 @@
     "experience": 18,
     "website_path": "businesses/manish-kapoor-planning-consultants/website/index.html",
     "original_folder": "Manish Kapoor Planning Consultants",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/manish-kapoor-planning-consultants/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 18,
@@ -320,8 +320,8 @@
     "experience": 25,
     "website_path": "businesses/defence-colony-planning-studio/website/index.html",
     "original_folder": "Defence Colony Planning Studio",
-    "build_status": "built",
-    "thumbnail": "businesses/defence-colony-planning-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 19,
@@ -338,8 +338,8 @@
     "experience": 13,
     "website_path": "businesses/matrix-design-studio/website/index.html",
     "original_folder": "Matrix Design Studio",
-    "build_status": "built",
-    "thumbnail": "businesses/matrix-design-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 20,
@@ -357,8 +357,8 @@
     "experience": 12,
     "website_path": "businesses/innovative-space-designers/website/index.html",
     "original_folder": "Innovative Space Designers",
-    "build_status": "built",
-    "thumbnail": "businesses/innovative-space-designers/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 21,
@@ -395,8 +395,8 @@
     "experience": 9,
     "website_path": "businesses/nikhil-jain-design-associates/website/index.html",
     "original_folder": "Nikhil Jain Design Associates",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/nikhil-jain-design-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 23,
@@ -412,8 +412,8 @@
     "experience": 16,
     "website_path": "businesses/ritu-sharma-construction-consultants/website/index.html",
     "original_folder": "Ritu Sharma Construction Consultants",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/ritu-sharma-construction-consultants/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 24,
@@ -431,8 +431,8 @@
     "experience": 9,
     "website_path": "businesses/vaastu-associates/website/index.html",
     "original_folder": "Vaastu Associates",
-    "build_status": "built",
-    "thumbnail": "businesses/vaastu-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 25,
@@ -469,8 +469,8 @@
     "experience": 25,
     "website_path": "businesses/green-park-architects/website/index.html",
     "original_folder": "Green Park Architects",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/green-park-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 27,
@@ -487,8 +487,8 @@
     "experience": 20,
     "website_path": "businesses/defence-colony-space-designers/website/index.html",
     "original_folder": "Defence Colony Space Designers",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/defence-colony-space-designers/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 28,
@@ -505,8 +505,8 @@
     "experience": 20,
     "website_path": "businesses/sanjay-chopra-planning-studio/website/index.html",
     "original_folder": "Sanjay Chopra Planning Studio",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/sanjay-chopra-planning-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 29,
@@ -524,8 +524,8 @@
     "experience": 21,
     "website_path": "businesses/elite-architecture-studio/website/index.html",
     "original_folder": "Elite Architecture Studio",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/elite-architecture-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 30,
@@ -541,8 +541,8 @@
     "experience": 13,
     "website_path": "businesses/vikram-malhotra-interior-architects/website/index.html",
     "original_folder": "Vikram Malhotra Interior Architects",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/vikram-malhotra-interior-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 31,
@@ -559,8 +559,8 @@
     "experience": 15,
     "website_path": "businesses/silhouette-architects/website/index.html",
     "original_folder": "Silhouette Architects",
-    "build_status": "built",
-    "thumbnail": "businesses/silhouette-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 32,
@@ -576,8 +576,8 @@
     "experience": 23,
     "website_path": "businesses/skyline-associates/website/index.html",
     "original_folder": "Skyline Associates",
-    "build_status": "built",
-    "thumbnail": "businesses/skyline-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 33,
@@ -595,8 +595,8 @@
     "experience": 19,
     "website_path": "businesses/modern-planning-studio/website/index.html",
     "original_folder": "Modern Planning Studio",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/modern-planning-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 34,
@@ -612,8 +612,8 @@
     "experience": 15,
     "website_path": "businesses/innovative-architecture-studio/website/index.html",
     "original_folder": "Innovative Architecture Studio",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/innovative-architecture-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 35,
@@ -630,8 +630,8 @@
     "experience": 8,
     "website_path": "businesses/modern-space-designers/website/index.html",
     "original_folder": "Modern Space Designers",
-    "build_status": "built",
-    "thumbnail": "businesses/modern-space-designers/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 36,
@@ -666,8 +666,8 @@
     "experience": 13,
     "website_path": "businesses/hauz-khas-architecture-studio/website/index.html",
     "original_folder": "Hauz Khas Architecture Studio",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/hauz-khas-architecture-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 38,
@@ -719,8 +719,8 @@
     "experience": 24,
     "website_path": "businesses/premium-planning-consultants/website/index.html",
     "original_folder": "Premium Planning Consultants",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/premium-planning-consultants/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 41,
@@ -736,8 +736,8 @@
     "experience": 13,
     "website_path": "businesses/nehru-place-design-workshop/website/index.html",
     "original_folder": "Nehru Place Design Workshop",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/nehru-place-design-workshop/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 42,
@@ -754,8 +754,8 @@
     "experience": 10,
     "website_path": "businesses/nexus-architects/website/index.html",
     "original_folder": "Nexus Architects",
-    "build_status": "built",
-    "thumbnail": "businesses/nexus-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 43,
@@ -791,8 +791,8 @@
     "experience": 17,
     "website_path": "businesses/nexus-architects/website/index.html",
     "original_folder": "Nexus Architects",
-    "build_status": "built",
-    "thumbnail": "businesses/nexus-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 45,
@@ -829,8 +829,8 @@
     "experience": 16,
     "website_path": "businesses/hauz-khas-architects/website/index.html",
     "original_folder": "Hauz Khas Architects",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/hauz-khas-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 47,
@@ -848,8 +848,8 @@
     "experience": 25,
     "website_path": "businesses/saket-space-designers/website/index.html",
     "original_folder": "Saket Space Designers",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/saket-space-designers/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 48,
@@ -867,8 +867,8 @@
     "experience": 9,
     "website_path": "businesses/vasant-kunj-design-consultancy/website/index.html",
     "original_folder": "Vasant Kunj Design Consultancy",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/vasant-kunj-design-consultancy/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 49,
@@ -884,8 +884,8 @@
     "experience": 24,
     "website_path": "businesses/vasant-kunj-urban-designers/website/index.html",
     "original_folder": "Vasant Kunj Urban Designers",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/vasant-kunj-urban-designers/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 50,
@@ -920,8 +920,8 @@
     "experience": 14,
     "website_path": "businesses/defence-colony-urban-designers/website/index.html",
     "original_folder": "Defence Colony Urban Designers",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/defence-colony-urban-designers/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 52,
@@ -937,8 +937,8 @@
     "experience": 24,
     "website_path": "businesses/hauz-khas-design-associates/website/index.html",
     "original_folder": "Hauz Khas Design Associates",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/hauz-khas-design-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 53,
@@ -990,8 +990,8 @@
     "experience": 17,
     "website_path": "businesses/skyline-design-studio/website/index.html",
     "original_folder": "Skyline Design Studio",
-    "build_status": "built",
-    "thumbnail": "businesses/skyline-design-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 56,
@@ -1027,8 +1027,8 @@
     "experience": 21,
     "website_path": "businesses/vikram-iyer-design-and-build/website/index.html",
     "original_folder": "Vikram Iyer Design & Build",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/vikram-iyer-design-and-build/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 58,
@@ -1045,8 +1045,8 @@
     "experience": 15,
     "website_path": "businesses/silhouette-architects/website/index.html",
     "original_folder": "Silhouette Architects",
-    "build_status": "built",
-    "thumbnail": "businesses/silhouette-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 59,
@@ -1063,8 +1063,8 @@
     "experience": 10,
     "website_path": "businesses/defence-colony-design-associates/website/index.html",
     "original_folder": "Defence Colony Design Associates",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/defence-colony-design-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 60,
@@ -1081,8 +1081,8 @@
     "experience": 23,
     "website_path": "businesses/nexus-associates/website/index.html",
     "original_folder": "Nexus Associates",
-    "build_status": "built",
-    "thumbnail": "businesses/nexus-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 61,
@@ -1118,8 +1118,8 @@
     "experience": 14,
     "website_path": "businesses/skyline-architects/website/index.html",
     "original_folder": "Skyline Architects",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/skyline-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 63,
@@ -1137,8 +1137,8 @@
     "experience": 20,
     "website_path": "businesses/priya-patel-design-associates/website/index.html",
     "original_folder": "Priya Patel Design Associates",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/priya-patel-design-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 64,
@@ -1175,8 +1175,8 @@
     "experience": 16,
     "website_path": "businesses/hauz-khas-construction-consultants/website/index.html",
     "original_folder": "Hauz Khas Construction Consultants",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/hauz-khas-construction-consultants/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 66,
@@ -1193,8 +1193,8 @@
     "experience": 12,
     "website_path": "businesses/defence-colony-design-workshop/website/index.html",
     "original_folder": "Defence Colony Design Workshop",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/defence-colony-design-workshop/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 67,
@@ -1249,8 +1249,8 @@
     "experience": 21,
     "website_path": "businesses/premium-construction-consultants/website/index.html",
     "original_folder": "Premium Construction Consultants",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/premium-construction-consultants/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 70,
@@ -1305,8 +1305,8 @@
     "experience": 13,
     "website_path": "businesses/sunita-verma-design-and-build/website/index.html",
     "original_folder": "Sunita Verma Design & Build",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/sunita-verma-design-and-build/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 73,
@@ -1323,8 +1323,8 @@
     "experience": 22,
     "website_path": "businesses/vasant-kunj-architects/website/index.html",
     "original_folder": "Vasant Kunj Architects",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/vasant-kunj-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 74,
@@ -1340,8 +1340,8 @@
     "experience": 8,
     "website_path": "businesses/greater-kailash-architectural-services/website/index.html",
     "original_folder": "Greater Kailash Architectural Services",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/greater-kailash-architectural-services/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 75,
@@ -1358,8 +1358,8 @@
     "experience": 11,
     "website_path": "businesses/shweta-jain-architect-and-associates/website/index.html",
     "original_folder": "Shweta Jain Architect & Associates",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/shweta-jain-architect-and-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 76,
@@ -1376,8 +1376,8 @@
     "experience": 19,
     "website_path": "businesses/rohit-patel-design-consultancy/website/index.html",
     "original_folder": "Rohit Patel Design Consultancy",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/rohit-patel-design-consultancy/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 77,
@@ -1395,8 +1395,8 @@
     "experience": 10,
     "website_path": "businesses/innovative-design-workshop/website/index.html",
     "original_folder": "Innovative Design Workshop",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/innovative-design-workshop/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 78,
@@ -1414,8 +1414,8 @@
     "experience": 21,
     "website_path": "businesses/skyline-design-studio/website/index.html",
     "original_folder": "Skyline Design Studio",
-    "build_status": "built",
-    "thumbnail": "businesses/skyline-design-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 79,
@@ -1431,8 +1431,8 @@
     "experience": 25,
     "website_path": "businesses/matrix-architects/website/index.html",
     "original_folder": "Matrix Architects",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/matrix-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 80,
@@ -1450,8 +1450,8 @@
     "experience": 10,
     "website_path": "businesses/vaastu-architects/website/index.html",
     "original_folder": "Vaastu Architects",
-    "build_status": "built",
-    "thumbnail": "businesses/vaastu-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 81,
@@ -1469,8 +1469,8 @@
     "experience": 16,
     "website_path": "businesses/vaastu-associates/website/index.html",
     "original_folder": "Vaastu Associates",
-    "build_status": "built",
-    "thumbnail": "businesses/vaastu-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 82,
@@ -1487,8 +1487,8 @@
     "experience": 16,
     "website_path": "businesses/greater-kailash-design-workshop/website/index.html",
     "original_folder": "Greater Kailash Design Workshop",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/greater-kailash-design-workshop/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 83,
@@ -1506,8 +1506,8 @@
     "experience": 25,
     "website_path": "businesses/shweta-reddy-urban-designers/website/index.html",
     "original_folder": "Shweta Reddy Urban Designers",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/shweta-reddy-urban-designers/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 84,
@@ -1525,8 +1525,8 @@
     "experience": 18,
     "website_path": "businesses/skyline-associates/website/index.html",
     "original_folder": "Skyline Associates",
-    "build_status": "built",
-    "thumbnail": "businesses/skyline-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 85,
@@ -1543,8 +1543,8 @@
     "experience": 25,
     "website_path": "businesses/urban-urban-designers/website/index.html",
     "original_folder": "Urban Urban Designers",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/urban-urban-designers/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 86,
@@ -1562,8 +1562,8 @@
     "experience": 19,
     "website_path": "businesses/premium-design-consultancy/website/index.html",
     "original_folder": "Premium Design Consultancy",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/premium-design-consultancy/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 87,
@@ -1581,8 +1581,8 @@
     "experience": 23,
     "website_path": "businesses/vaastu-design-studio/website/index.html",
     "original_folder": "Vaastu Design Studio",
-    "build_status": "built",
-    "thumbnail": "businesses/vaastu-design-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 88,
@@ -1598,8 +1598,8 @@
     "experience": 18,
     "website_path": "businesses/matrix-architects/website/index.html",
     "original_folder": "Matrix Architects",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/matrix-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 89,
@@ -1616,8 +1616,8 @@
     "experience": 21,
     "website_path": "businesses/elite-planning-studio/website/index.html",
     "original_folder": "Elite Planning Studio",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/elite-planning-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 90,
@@ -1652,8 +1652,8 @@
     "experience": 15,
     "website_path": "businesses/nikhil-malhotra-urban-designers/website/index.html",
     "original_folder": "Nikhil Malhotra Urban Designers",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/nikhil-malhotra-urban-designers/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 92,
@@ -1671,8 +1671,8 @@
     "experience": 25,
     "website_path": "businesses/vaastu-design-studio/website/index.html",
     "original_folder": "Vaastu Design Studio",
-    "build_status": "built",
-    "thumbnail": "businesses/vaastu-design-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 93,
@@ -1708,8 +1708,8 @@
     "experience": 25,
     "website_path": "businesses/pooja-arora-planning-studio/website/index.html",
     "original_folder": "Pooja Arora Planning Studio",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/pooja-arora-planning-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 95,
@@ -1727,8 +1727,8 @@
     "experience": 14,
     "website_path": "businesses/matrix-architects/website/index.html",
     "original_folder": "Matrix Architects",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/matrix-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 96,
@@ -1745,8 +1745,8 @@
     "experience": 17,
     "website_path": "businesses/creative-design-and-build/website/index.html",
     "original_folder": "Creative Design & Build",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/creative-design-and-build/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 97,
@@ -1764,8 +1764,8 @@
     "experience": 15,
     "website_path": "businesses/raj-verma-space-designers/website/index.html",
     "original_folder": "Raj Verma Space Designers",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/raj-verma-space-designers/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 98,
@@ -1798,8 +1798,8 @@
     "experience": 9,
     "website_path": "businesses/karan-verma-building-designers/website/index.html",
     "original_folder": "Karan Verma Building Designers",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/karan-verma-building-designers/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 100,
@@ -1817,8 +1817,8 @@
     "experience": 18,
     "website_path": "businesses/vikram-arora-architects/website/index.html",
     "original_folder": "Vikram Arora Architects",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/vikram-arora-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 101,
@@ -1836,8 +1836,8 @@
     "experience": 13,
     "website_path": "businesses/green-park-urban-designers/website/index.html",
     "original_folder": "Green Park Urban Designers",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/green-park-urban-designers/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 102,
@@ -1853,8 +1853,8 @@
     "experience": 10,
     "website_path": "businesses/urban-architecture-studio/website/index.html",
     "original_folder": "Urban Architecture Studio",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/urban-architecture-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 103,
@@ -1871,8 +1871,8 @@
     "experience": 10,
     "website_path": "businesses/innovative-architect-and-associates/website/index.html",
     "original_folder": "Innovative Architect & Associates",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/innovative-architect-and-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 104,
@@ -1909,8 +1909,8 @@
     "experience": 25,
     "website_path": "businesses/vasant-kunj-planning-consultants/website/index.html",
     "original_folder": "Vasant Kunj Planning Consultants",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/vasant-kunj-planning-consultants/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 106,
@@ -1927,8 +1927,8 @@
     "experience": 24,
     "website_path": "businesses/matrix-associates/website/index.html",
     "original_folder": "Matrix Associates",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/matrix-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 107,
@@ -1944,8 +1944,8 @@
     "experience": 18,
     "website_path": "businesses/modern-design-associates/website/index.html",
     "original_folder": "Modern Design Associates",
-    "build_status": "built",
-    "thumbnail": "businesses/modern-design-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 108,
@@ -1962,8 +1962,8 @@
     "experience": 9,
     "website_path": "businesses/dwarka-interior-architects/website/index.html",
     "original_folder": "Dwarka Interior Architects",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/dwarka-interior-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 109,
@@ -1979,8 +1979,8 @@
     "experience": 9,
     "website_path": "businesses/premium-interior-architects/website/index.html",
     "original_folder": "Premium Interior Architects",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/premium-interior-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 110,
@@ -2013,8 +2013,8 @@
     "experience": 13,
     "website_path": "businesses/neha-verma-architecture-studio/website/index.html",
     "original_folder": "Neha Verma Architecture Studio",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/neha-verma-architecture-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 112,
@@ -2030,8 +2030,8 @@
     "experience": 19,
     "website_path": "businesses/priya-kapoor-architect-and-associates/website/index.html",
     "original_folder": "Priya Kapoor Architect & Associates",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/priya-kapoor-architect-and-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 113,
@@ -2064,8 +2064,8 @@
     "experience": 10,
     "website_path": "businesses/vikram-mehta-space-designers/website/index.html",
     "original_folder": "Vikram Mehta Space Designers",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/vikram-mehta-space-designers/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 115,
@@ -2083,8 +2083,8 @@
     "experience": 20,
     "website_path": "businesses/hauz-khas-design-associates/website/index.html",
     "original_folder": "Hauz Khas Design Associates",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/hauz-khas-design-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 116,
@@ -2100,8 +2100,8 @@
     "experience": 25,
     "website_path": "businesses/vasant-kunj-planning-studio/website/index.html",
     "original_folder": "Vasant Kunj Planning Studio",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/vasant-kunj-planning-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 117,
@@ -2119,8 +2119,8 @@
     "experience": 15,
     "website_path": "businesses/hauz-khas-design-and-build/website/index.html",
     "original_folder": "Hauz Khas Design & Build",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/hauz-khas-design-and-build/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 118,
@@ -2171,8 +2171,8 @@
     "experience": 20,
     "website_path": "businesses/deepa-menon-planning-consultants/website/index.html",
     "original_folder": "Deepa Menon Planning Consultants",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/deepa-menon-planning-consultants/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 121,
@@ -2188,8 +2188,8 @@
     "experience": 18,
     "website_path": "businesses/vikram-khanna-architecture-studio/website/index.html",
     "original_folder": "Vikram Khanna Architecture Studio",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/vikram-khanna-architecture-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 122,
@@ -2205,8 +2205,8 @@
     "experience": 21,
     "website_path": "businesses/premium-construction-consultants/website/index.html",
     "original_folder": "Premium Construction Consultants",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/premium-construction-consultants/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 123,
@@ -2222,8 +2222,8 @@
     "experience": 23,
     "website_path": "businesses/matrix-associates/website/index.html",
     "original_folder": "Matrix Associates",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/matrix-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 124,
@@ -2241,8 +2241,8 @@
     "experience": 25,
     "website_path": "businesses/meera-arora-design-and-build/website/index.html",
     "original_folder": "Meera Arora Design & Build",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/meera-arora-design-and-build/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 125,
@@ -2259,8 +2259,8 @@
     "experience": 24,
     "website_path": "businesses/sanjay-verma-architectural-services/website/index.html",
     "original_folder": "Sanjay Verma Architectural Services",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/sanjay-verma-architectural-services/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 126,
@@ -2278,8 +2278,8 @@
     "experience": 20,
     "website_path": "businesses/nexus-design-studio/website/index.html",
     "original_folder": "Nexus Design Studio",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/nexus-design-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 127,
@@ -2297,8 +2297,8 @@
     "experience": 16,
     "website_path": "businesses/karan-reddy-design-consultancy/website/index.html",
     "original_folder": "Karan Reddy Design Consultancy",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/karan-reddy-design-consultancy/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 128,
@@ -2350,8 +2350,8 @@
     "experience": 23,
     "website_path": "businesses/pooja-verma-design-and-build/website/index.html",
     "original_folder": "Pooja Verma Design & Build",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/pooja-verma-design-and-build/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 131,
@@ -2367,8 +2367,8 @@
     "experience": 24,
     "website_path": "businesses/modern-design-associates/website/index.html",
     "original_folder": "Modern Design Associates",
-    "build_status": "built",
-    "thumbnail": "businesses/modern-design-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 132,
@@ -2386,8 +2386,8 @@
     "experience": 17,
     "website_path": "businesses/green-park-architect-and-associates/website/index.html",
     "original_folder": "Green Park Architect & Associates",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/green-park-architect-and-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 133,
@@ -2404,8 +2404,8 @@
     "experience": 23,
     "website_path": "businesses/sanjay-malhotra-urban-designers/website/index.html",
     "original_folder": "Sanjay Malhotra Urban Designers",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/sanjay-malhotra-urban-designers/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 134,
@@ -2422,8 +2422,8 @@
     "experience": 20,
     "website_path": "businesses/gaurav-menon-building-designers/website/index.html",
     "original_folder": "Gaurav Menon Building Designers",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/gaurav-menon-building-designers/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 135,
@@ -2439,8 +2439,8 @@
     "experience": 23,
     "website_path": "businesses/modern-space-designers/website/index.html",
     "original_folder": "Modern Space Designers",
-    "build_status": "built",
-    "thumbnail": "businesses/modern-space-designers/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 136,
@@ -2456,8 +2456,8 @@
     "experience": 16,
     "website_path": "businesses/shweta-rao-architecture-studio/website/index.html",
     "original_folder": "Shweta Rao Architecture Studio",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/shweta-rao-architecture-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 137,
@@ -2493,8 +2493,8 @@
     "experience": 20,
     "website_path": "businesses/neha-agarwal-design-and-build/website/index.html",
     "original_folder": "Neha Agarwal Design & Build",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/neha-agarwal-design-and-build/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 139,
@@ -2512,8 +2512,8 @@
     "experience": 10,
     "website_path": "businesses/deepa-malhotra-urban-designers/website/index.html",
     "original_folder": "Deepa Malhotra Urban Designers",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/deepa-malhotra-urban-designers/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 140,
@@ -2529,8 +2529,8 @@
     "experience": 15,
     "website_path": "businesses/pooja-khanna-design-workshop/website/index.html",
     "original_folder": "Pooja Khanna Design Workshop",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/pooja-khanna-design-workshop/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 141,
@@ -2601,8 +2601,8 @@
     "experience": 15,
     "website_path": "businesses/defence-colony-planning-studio/website/index.html",
     "original_folder": "Defence Colony Planning Studio",
-    "build_status": "built",
-    "thumbnail": "businesses/defence-colony-planning-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 145,
@@ -2619,8 +2619,8 @@
     "experience": 23,
     "website_path": "businesses/saket-design-associates/website/index.html",
     "original_folder": "Saket Design Associates",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/saket-design-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 146,
@@ -2638,8 +2638,8 @@
     "experience": 9,
     "website_path": "businesses/urban-design-associates/website/index.html",
     "original_folder": "Urban Design Associates",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/urban-design-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 147,
@@ -2656,8 +2656,8 @@
     "experience": 12,
     "website_path": "businesses/modern-architectural-services/website/index.html",
     "original_folder": "Modern Architectural Services",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/modern-architectural-services/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 148,
@@ -2675,8 +2675,8 @@
     "experience": 25,
     "website_path": "businesses/nehru-place-architects/website/index.html",
     "original_folder": "Nehru Place Architects",
-    "build_status": "built",
-    "thumbnail": "businesses/nehru-place-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 149,
@@ -2693,8 +2693,8 @@
     "experience": 10,
     "website_path": "businesses/silhouette-associates/website/index.html",
     "original_folder": "Silhouette Associates",
-    "build_status": "built",
-    "thumbnail": "businesses/silhouette-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 150,
@@ -2712,8 +2712,8 @@
     "experience": 20,
     "website_path": "businesses/nehru-place-interior-architects/website/index.html",
     "original_folder": "Nehru Place Interior Architects",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/nehru-place-interior-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 151,
@@ -2729,8 +2729,8 @@
     "experience": 18,
     "website_path": "businesses/vasant-kunj-design-workshop/website/index.html",
     "original_folder": "Vasant Kunj Design Workshop",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/vasant-kunj-design-workshop/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 152,
@@ -2747,8 +2747,8 @@
     "experience": 23,
     "website_path": "businesses/vikram-jain-architecture-studio/website/index.html",
     "original_folder": "Vikram Jain Architecture Studio",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/vikram-jain-architecture-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 153,
@@ -2766,8 +2766,8 @@
     "experience": 19,
     "website_path": "businesses/ritu-gupta-design-workshop/website/index.html",
     "original_folder": "Ritu Gupta Design Workshop",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/ritu-gupta-design-workshop/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 154,
@@ -2783,8 +2783,8 @@
     "experience": 14,
     "website_path": "businesses/skyline-design-studio/website/index.html",
     "original_folder": "Skyline Design Studio",
-    "build_status": "built",
-    "thumbnail": "businesses/skyline-design-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 155,
@@ -2800,8 +2800,8 @@
     "experience": 16,
     "website_path": "businesses/matrix-design-studio/website/index.html",
     "original_folder": "Matrix Design Studio",
-    "build_status": "built",
-    "thumbnail": "businesses/matrix-design-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 156,
@@ -2818,8 +2818,8 @@
     "experience": 17,
     "website_path": "businesses/meera-bhatia-planning-studio/website/index.html",
     "original_folder": "Meera Bhatia Planning Studio",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/meera-bhatia-planning-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 157,
@@ -2836,8 +2836,8 @@
     "experience": 9,
     "website_path": "businesses/neha-menon-design-and-build/website/index.html",
     "original_folder": "Neha Menon Design & Build",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/neha-menon-design-and-build/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 158,
@@ -2854,8 +2854,8 @@
     "experience": 25,
     "website_path": "businesses/manish-reddy-planning-consultants/website/index.html",
     "original_folder": "Manish Reddy Planning Consultants",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/manish-reddy-planning-consultants/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 159,
@@ -2891,8 +2891,8 @@
     "experience": 9,
     "website_path": "businesses/innovative-space-designers/website/index.html",
     "original_folder": "Innovative Space Designers",
-    "build_status": "built",
-    "thumbnail": "businesses/innovative-space-designers/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 161,
@@ -2908,8 +2908,8 @@
     "experience": 22,
     "website_path": "businesses/skyline-design-studio/website/index.html",
     "original_folder": "Skyline Design Studio",
-    "build_status": "built",
-    "thumbnail": "businesses/skyline-design-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 162,
@@ -2926,8 +2926,8 @@
     "experience": 9,
     "website_path": "businesses/deepa-menon-space-designers/website/index.html",
     "original_folder": "Deepa Menon Space Designers",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/deepa-menon-space-designers/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 163,
@@ -2943,8 +2943,8 @@
     "experience": 15,
     "website_path": "businesses/vaastu-architects/website/index.html",
     "original_folder": "Vaastu Architects",
-    "build_status": "built",
-    "thumbnail": "businesses/vaastu-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 164,
@@ -2962,8 +2962,8 @@
     "experience": 19,
     "website_path": "businesses/elite-interior-architects/website/index.html",
     "original_folder": "Elite Interior Architects",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/elite-interior-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 165,
@@ -2979,8 +2979,8 @@
     "experience": 10,
     "website_path": "businesses/vasant-vihar-architects/website/index.html",
     "original_folder": "Vasant Vihar Architects",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/vasant-vihar-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 166,
@@ -3033,8 +3033,8 @@
     "experience": 15,
     "website_path": "businesses/sanjay-rao-design-associates/website/index.html",
     "original_folder": "Sanjay Rao Design Associates",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/sanjay-rao-design-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 169,
@@ -3052,8 +3052,8 @@
     "experience": 18,
     "website_path": "businesses/silhouette-design-studio/website/index.html",
     "original_folder": "Silhouette Design Studio",
-    "build_status": "built",
-    "thumbnail": "businesses/silhouette-design-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 170,
@@ -3088,8 +3088,8 @@
     "experience": 22,
     "website_path": "businesses/hauz-khas-urban-designers/website/index.html",
     "original_folder": "Hauz Khas Urban Designers",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/hauz-khas-urban-designers/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 172,
@@ -3107,8 +3107,8 @@
     "experience": 14,
     "website_path": "businesses/nexus-associates/website/index.html",
     "original_folder": "Nexus Associates",
-    "build_status": "built",
-    "thumbnail": "businesses/nexus-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 173,
@@ -3126,8 +3126,8 @@
     "experience": 15,
     "website_path": "businesses/nehru-place-architects/website/index.html",
     "original_folder": "Nehru Place Architects",
-    "build_status": "built",
-    "thumbnail": "businesses/nehru-place-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 174,
@@ -3160,8 +3160,8 @@
     "experience": 15,
     "website_path": "businesses/amit-agarwal-building-designers/website/index.html",
     "original_folder": "Amit Agarwal Building Designers",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/amit-agarwal-building-designers/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 176,
@@ -3196,8 +3196,8 @@
     "experience": 11,
     "website_path": "businesses/skyline-associates/website/index.html",
     "original_folder": "Skyline Associates",
-    "build_status": "built",
-    "thumbnail": "businesses/skyline-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 178,
@@ -3232,8 +3232,8 @@
     "experience": 25,
     "website_path": "businesses/vaastu-design-studio/website/index.html",
     "original_folder": "Vaastu Design Studio",
-    "build_status": "built",
-    "thumbnail": "businesses/vaastu-design-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 180,
@@ -3251,8 +3251,8 @@
     "experience": 20,
     "website_path": "businesses/premium-design-workshop/website/index.html",
     "original_folder": "Premium Design Workshop",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/premium-design-workshop/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 181,
@@ -3269,8 +3269,8 @@
     "experience": 19,
     "website_path": "businesses/nexus-architects/website/index.html",
     "original_folder": "Nexus Architects",
-    "build_status": "built",
-    "thumbnail": "businesses/nexus-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 182,
@@ -3303,8 +3303,8 @@
     "experience": 21,
     "website_path": "businesses/vaastu-design-studio/website/index.html",
     "original_folder": "Vaastu Design Studio",
-    "build_status": "built",
-    "thumbnail": "businesses/vaastu-design-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 184,
@@ -3339,8 +3339,8 @@
     "experience": 19,
     "website_path": "businesses/vasant-kunj-architectural-services/website/index.html",
     "original_folder": "Vasant Kunj Architectural Services",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/vasant-kunj-architectural-services/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 186,
@@ -3374,8 +3374,8 @@
     "experience": 16,
     "website_path": "businesses/nexus-associates/website/index.html",
     "original_folder": "Nexus Associates",
-    "build_status": "built",
-    "thumbnail": "businesses/nexus-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 188,
@@ -3393,8 +3393,8 @@
     "experience": 16,
     "website_path": "businesses/modern-architecture-studio/website/index.html",
     "original_folder": "Modern Architecture Studio",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/modern-architecture-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 189,
@@ -3429,8 +3429,8 @@
     "experience": 22,
     "website_path": "businesses/silhouette-architects/website/index.html",
     "original_folder": "Silhouette Architects",
-    "build_status": "built",
-    "thumbnail": "businesses/silhouette-architects/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 191,
@@ -3448,8 +3448,8 @@
     "experience": 17,
     "website_path": "businesses/premium-planning-studio/website/index.html",
     "original_folder": "Premium Planning Studio",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/premium-planning-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 192,
@@ -3465,8 +3465,8 @@
     "experience": 23,
     "website_path": "businesses/elite-design-consultancy/website/index.html",
     "original_folder": "Elite Design Consultancy",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/elite-design-consultancy/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 193,
@@ -3500,8 +3500,8 @@
     "experience": 13,
     "website_path": "businesses/nikhil-chopra-construction-consultants/website/index.html",
     "original_folder": "Nikhil Chopra Construction Consultants",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/nikhil-chopra-construction-consultants/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 195,
@@ -3517,8 +3517,8 @@
     "experience": 18,
     "website_path": "businesses/vasant-vihar-architectural-services/website/index.html",
     "original_folder": "Vasant Vihar Architectural Services",
-    "build_status": "enhanced",
-    "thumbnail": "businesses/vasant-vihar-architectural-services/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 196,
@@ -3572,8 +3572,8 @@
     "experience": 22,
     "website_path": "businesses/matrix-design-studio/website/index.html",
     "original_folder": "Matrix Design Studio",
-    "build_status": "built",
-    "thumbnail": "businesses/matrix-design-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 199,
@@ -3591,8 +3591,8 @@
     "experience": 19,
     "website_path": "businesses/silhouette-design-studio/website/index.html",
     "original_folder": "Silhouette Design Studio",
-    "build_status": "built",
-    "thumbnail": "businesses/silhouette-design-studio/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   },
   {
     "id": 200,
@@ -3609,7 +3609,7 @@
     "experience": 12,
     "website_path": "businesses/vaastu-associates/website/index.html",
     "original_folder": "Vaastu Associates",
-    "build_status": "built",
-    "thumbnail": "businesses/vaastu-associates/website/assets/images/hero-bg.png"
+    "build_status": "pending",
+    "thumbnail": null
   }
 ]

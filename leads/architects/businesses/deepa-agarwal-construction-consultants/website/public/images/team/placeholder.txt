@@ -1,0 +1,9 @@
+Team Member Photos Placeholder
+
+Add your team member photos here with the following names:
+- team-1.jpg (Deepa Agarwal - Principal Architect)
+- team-2.jpg (Team Member - Senior Architect)
+- team-3.jpg (Team Member - Project Manager)
+
+Recommended size: 400x400px (square)
+Format: JPG or PNG

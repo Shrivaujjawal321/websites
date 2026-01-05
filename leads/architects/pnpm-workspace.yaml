@@ -1,0 +1,6 @@
+packages:
+  - 'businesses/*/website'
+  - 'businesses/*/nextjs-app'
+  - 'businesses/*/nextjs-website'
+  - 'businesses/*/website-nextjs'
+  - 'businesses/*/nextjs-site'

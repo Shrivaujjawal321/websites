@@ -1,0 +1,553 @@
+{
+  "original_data": {
+    "id": "4",
+    "name": "Iron Paradise Rohini",
+    "locality": "Rohini",
+    "city": "Delhi",
+    "address": "Plot No. 396, Rohini, Delhi",
+    "phone": "+91-8814854433",
+    "email": "fitness230@gmail.com",
+    "has_email": "True",
+    "website": "https://www.ironparadiserohini.com",
+    "has_website": "True",
+    "website_score": "36",
+    "is_boring_website": "True",
+    "website_issues": "Not mobile responsive; Outdated design; No social media links; Slow loading speed; No SSL certificate",
+    "opportunity_score": "100",
+    "rating": "3.3",
+    "review_count": "426",
+    "services": "Personal Training; Group Classes; Body Transformation; Kickboxing; Diet Consultation; Cardio; Aerobics; Pilates",
+    "timing": "6:00 AM - 10:00 PM",
+    "source": "Direct Search",
+    "discovered_date": "2025-12-08"
+  },
+  "website_content": {
+    "gym_info": {
+      "name": "Iron Paradise Rohini",
+      "locality": "Rohini",
+      "city": "Delhi",
+      "address": "Plot No. 396, Rohini, Delhi",
+      "phone": "+91-8814854433",
+      "email": "fitness230@gmail.com",
+      "timing": "6:00 AM - 10:00 PM",
+      "established_year": 2013,
+      "area_sqft": 4000,
+      "member_count": 1593
+    },
+    "hero_section": {
+      "tagline": "Where Champions Are Made",
+      "subtitle": "Your Premier Fitness Destination in Rohini, Delhi",
+      "cta_primary": "Start Your Journey",
+      "cta_secondary": "Book a Free Trial"
+    },
+    "about_section": {
+      "content": "Iron Paradise Rohini was founded with a single mission: to create a fitness space where everyone feels welcome, motivated, and empowered to achieve their goals. What started as a small gym in Rohini has grown into a comprehensive fitness center serving hundreds of members.\n\nOur approach combines traditional training methods with modern fitness science to deliver programs that work. We understand that every individual is unique, which is why we focus on creating personalized fitness experiences that address your specific needs and goals.\n\nOur 4000 sq. ft. facility features top-of-the-line equipment from leading manufacturers, ensuring you have access to the best tools for your workout. But equipment is just the beginning—our real strength lies in our people. Our team of 11+ certified trainers brings expertise in various disciplines, from strength training to yoga, from HIIT to rehabilitation.\n\nAt Iron Paradise Rohini, we celebrate every victory, big or small. Join our community and let us help you write your own fitness success story.",
+      "mission": "To make quality fitness training accessible to everyone and inspire lasting lifestyle changes that promote health and well-being.",
+      "vision": "To be recognized as Delhi's most trusted fitness destination, known for transforming lives and building healthier communities.",
+      "stats": {
+        "years_experience": 7,
+        "happy_members": 1593,
+        "expert_trainers": 11,
+        "fitness_programs": 8
+      }
+    },
+    "services_section": {
+      "title": "Our Services",
+      "subtitle": "Comprehensive fitness solutions tailored to your goals",
+      "services": [
+        {
+          "title": "Personal Training",
+          "description": "Get one-on-one attention from our certified personal trainers who will create a customized workout plan tailored to your specific goals, fitness level, and preferences.",
+          "features": [
+            "Initial fitness assessment",
+            "Customized workout plans",
+            "Nutrition guidance",
+            "Progress tracking",
+            "Flexible scheduling",
+            "Goal-oriented programs"
+          ],
+          "benefits": [
+            "Faster results",
+            "Proper form and technique",
+            "Accountability and motivation",
+            "Injury prevention",
+            "Personalized attention"
+          ]
+        },
+        {
+          "title": "Group Fitness Classes",
+          "description": "Join our energetic group fitness classes for a motivating workout experience. From high-intensity sessions to relaxation classes, we have something for everyone.",
+          "features": [
+            "Multiple class types daily",
+            "Certified group instructors",
+            "All levels welcome",
+            "Community atmosphere",
+            "Scheduled timetable"
+          ],
+          "benefits": [
+            "Social motivation",
+            "Structured workouts",
+            "Expert guidance",
+            "Variety in training",
+            "Fun and engaging"
+          ]
+        },
+        {
+          "title": "Body Transformation Program",
+          "description": "Ready for a complete transformation? Our structured body transformation program combines training, nutrition, and accountability to help you achieve dramatic results.",
+          "features": [
+            "12-week structured program",
+            "Personal trainer assigned",
+            "Customized diet plan",
+            "Weekly progress tracking",
+            "Before/after documentation"
+          ],
+          "benefits": [
+            "Significant visible results",
+            "Complete lifestyle change",
+            "Expert support throughout",
+            "Sustainable habits",
+            "Confidence boost"
+          ]
+        },
+        {
+          "title": "Kickboxing",
+          "description": "Combine martial arts techniques with fast-paced cardio for an exhilarating workout. Kickboxing builds strength, flexibility, and confidence.",
+          "features": [
+            "Professional training area",
+            "Protective equipment provided",
+            "Technique-focused training",
+            "Cardio kickboxing options",
+            "All levels welcome"
+          ],
+          "benefits": [
+            "Total body workout",
+            "Improved flexibility",
+            "Self-defense awareness",
+            "Stress relief",
+            "Increased confidence"
+          ]
+        },
+        {
+          "title": "Diet & Nutrition Consultation",
+          "description": "Achieve your fitness goals faster with expert nutrition guidance. Our certified nutritionists create personalized meal plans that complement your training.",
+          "features": [
+            "Initial diet assessment",
+            "Customized meal plans",
+            "Regular follow-ups",
+            "Supplement guidance",
+            "Flexible diet options"
+          ],
+          "benefits": [
+            "Optimized results",
+            "Sustainable eating habits",
+            "Better energy levels",
+            "Weight management",
+            "Improved overall health"
+          ]
+        },
+        {
+          "title": "Cardio Training",
+          "description": "Improve your cardiovascular health and burn calories with our extensive cardio zone. Featuring the latest equipment, our cardio section helps you achieve your endurance and weight loss goals.",
+          "features": [
+            "Treadmills with incline settings",
+            "Elliptical cross-trainers",
+            "Stationary bikes",
+            "Rowing machines",
+            "Stair climbers",
+            "Personal entertainment screens"
+          ],
+          "benefits": [
+            "Improved heart health",
+            "Increased stamina and endurance",
+            "Effective calorie burning",
+            "Reduced stress and anxiety",
+            "Better sleep quality"
+          ]
+        },
+        {
+          "title": "Aerobics Classes",
+          "description": "Get your heart pumping with our dynamic aerobics classes. Combining rhythmic exercises with stretching and strength training, aerobics improves overall fitness.",
+          "features": [
+            "Spacious aerobics hall",
+            "Step aerobics equipment",
+            "Morning and evening batches",
+            "Upbeat music",
+            "Trained instructors"
+          ],
+          "benefits": [
+            "Improved cardiovascular health",
+            "Weight management",
+            "Increased energy levels",
+            "Better coordination",
+            "Social workout environment"
+          ]
+        },
+        {
+          "title": "Pilates",
+          "description": "Strengthen your core, improve flexibility, and enhance body awareness with our Pilates classes. Perfect for all fitness levels seeking controlled, precise movements.",
+          "features": [
+            "Mat Pilates classes",
+            "Core-focused exercises",
+            "Small class sizes",
+            "Certified Pilates instructors",
+            "Props and equipment provided"
+          ],
+          "benefits": [
+            "Core strength development",
+            "Improved posture",
+            "Increased flexibility",
+            "Mind-body awareness",
+            "Injury rehabilitation"
+          ]
+        }
+      ]
+    },
+    "trainers_section": {
+      "title": "Meet Our Expert Trainers",
+      "subtitle": "Certified professionals dedicated to your success",
+      "trainers": [
+        {
+          "name": "Ritu Agarwal",
+          "gender": "F",
+          "experience_years": 7,
+          "specializations": [
+            "Powerlifting",
+            "Boxing & MMA",
+            "Strength & Conditioning"
+          ],
+          "certifications": [
+            "CrossFit Level 1 Trainer",
+            "Zumba Certified Instructor",
+            "Yoga Alliance RYT 200",
+            "REPs India Certified"
+          ],
+          "bio": "Ritu has been a certified fitness professional for 7 years. She believes in a holistic approach to fitness, focusing on powerlifting combined with proper nutrition.",
+          "clients_trained": 967
+        },
+        {
+          "name": "Pooja Mehta",
+          "gender": "F",
+          "experience_years": 3,
+          "specializations": [
+            "Boxing & MMA",
+            "Nutrition & Diet"
+          ],
+          "certifications": [
+            "Gold's Gym Certified Trainer",
+            "REPs India Certified",
+            "Yoga Alliance RYT 200"
+          ],
+          "bio": "Pooja brings 3 years of experience in fitness training. Specializing in Boxing & MMA and Nutrition & Diet, Pooja has helped hundreds of clients achieve their fitness goals.",
+          "clients_trained": 414
+        },
+        {
+          "name": "Ritu Agarwal",
+          "gender": "F",
+          "experience_years": 3,
+          "specializations": [
+            "Zumba & Dance Fitness",
+            "Bodybuilding",
+            "Yoga & Flexibility"
+          ],
+          "certifications": [
+            "ACE Certified Personal Trainer",
+            "Zumba Certified Instructor"
+          ],
+          "bio": "Ritu brings 3 years of experience in fitness training. Specializing in Zumba & Dance Fitness, Bodybuilding and Yoga & Flexibility, Ritu has helped hundreds of clients achieve their fitness goals.",
+          "clients_trained": 680
+        },
+        {
+          "name": "Amit Singh",
+          "gender": "M",
+          "experience_years": 14,
+          "specializations": [
+            "Calisthenics",
+            "Strength & Conditioning"
+          ],
+          "certifications": [
+            "Sports Nutrition Specialist",
+            "CPR & First Aid Certified",
+            "NASM Certified Personal Trainer"
+          ],
+          "bio": "Amit has been a certified fitness professional for 14 years. He believes in a holistic approach to fitness, focusing on calisthenics combined with proper nutrition.",
+          "clients_trained": 707
+        },
+        {
+          "name": "Rahul Joshi",
+          "gender": "M",
+          "experience_years": 15,
+          "specializations": [
+            "Senior Fitness",
+            "Women's Fitness",
+            "Nutrition & Diet",
+            "Powerlifting"
+          ],
+          "certifications": [
+            "Gold's Gym Certified Trainer",
+            "K11 Fitness Academy Certified",
+            "BodyPower Certified Coach"
+          ],
+          "bio": "Rahul brings 15 years of experience in fitness training. Specializing in Senior Fitness, Women's Fitness, Nutrition & Diet and Powerlifting, Rahul has helped hundreds of clients achieve their fitness goals.",
+          "clients_trained": 568
+        },
+        {
+          "name": "Suresh Yadav",
+          "gender": "M",
+          "experience_years": 4,
+          "specializations": [
+            "Bodybuilding",
+            "Women's Fitness"
+          ],
+          "certifications": [
+            "CrossFit Level 1 Trainer",
+            "Gold's Gym Certified Trainer",
+            "Zumba Certified Instructor",
+            "ACE Certified Personal Trainer"
+          ],
+          "bio": "With 4 years in the fitness industry, Suresh Yadav is passionate about helping people transform their lives through fitness. His expertise lies in Bodybuilding and Women's Fitness.",
+          "clients_trained": 185
+        },
+        {
+          "name": "Amit Singh",
+          "gender": "M",
+          "experience_years": 12,
+          "specializations": [
+            "Powerlifting",
+            "Yoga & Flexibility",
+            "Rehabilitation"
+          ],
+          "certifications": [
+            "Yoga Alliance RYT 200",
+            "BodyPower Certified Coach",
+            "ACE Certified Personal Trainer",
+            "REPs India Certified"
+          ],
+          "bio": "Amit has been a certified fitness professional for 12 years. He believes in a holistic approach to fitness, focusing on powerlifting combined with proper nutrition.",
+          "clients_trained": 341
+        }
+      ]
+    },
+    "testimonials_section": {
+      "title": "What Our Members Say",
+      "subtitle": "Real stories from real transformations",
+      "testimonials": [
+        {
+          "name": "Nitin Bhatia",
+          "text": "I was skeptical about joining a gym at my age, but the trainers at Iron Paradise Rohini designed a program perfect for me. I feel stronger and healthier than I did 10 years ago!",
+          "rating": 5,
+          "date": "8 months ago",
+          "type": "senior"
+        },
+        {
+          "name": "Anita Desai",
+          "text": "The transformation program at Iron Paradise Rohini changed my life. Not just physically, but mentally too. I'm more confident, energetic, and positive. Thank you to the entire team!",
+          "rating": 4,
+          "date": "1 months ago",
+          "type": "transformation"
+        },
+        {
+          "name": "Divya Patel",
+          "text": "I've achieved my bodybuilding goals thanks to the expert guidance at Iron Paradise Rohini. The equipment for serious lifters is excellent, and the trainers really know their stuff.",
+          "rating": 4,
+          "date": "2 months ago",
+          "type": "bodybuilding"
+        },
+        {
+          "name": "Arun Mehta",
+          "text": "The yoga classes at Iron Paradise Rohini are exceptional. The instructors are well-trained, and the peaceful atmosphere helps me de-stress after long work days. Highly recommended!",
+          "rating": 4,
+          "date": "10 months ago",
+          "type": "yoga"
+        },
+        {
+          "name": "Kavya Nair",
+          "text": "The yoga classes at Iron Paradise Rohini are exceptional. The instructors are well-trained, and the peaceful atmosphere helps me de-stress after long work days. Highly recommended!",
+          "rating": 4,
+          "date": "11 months ago",
+          "type": "yoga"
+        },
+        {
+          "name": "Pooja Reddy",
+          "text": "I've achieved my bodybuilding goals thanks to the expert guidance at Iron Paradise Rohini. The equipment for serious lifters is excellent, and the trainers really know their stuff.",
+          "rating": 4,
+          "date": "6 months ago",
+          "type": "bodybuilding"
+        }
+      ]
+    },
+    "pricing_section": {
+      "title": "Membership Plans",
+      "subtitle": "Flexible plans to fit your lifestyle and budget",
+      "plans": [
+        {
+          "name": "Monthly",
+          "duration": "1 Month",
+          "price": 3158,
+          "features": [
+            "Full gym access",
+            "Group classes",
+            "Locker facility",
+            "Fitness assessment"
+          ]
+        },
+        {
+          "name": "Quarterly",
+          "duration": "3 Months",
+          "price": 7914,
+          "features": [
+            "Full gym access",
+            "All group classes",
+            "Locker facility",
+            "1 PT session/month",
+            "Diet consultation"
+          ],
+          "discount": "10% off"
+        },
+        {
+          "name": "Half Yearly",
+          "duration": "6 Months",
+          "price": 12629,
+          "features": [
+            "Full gym access",
+            "All group classes",
+            "Locker facility",
+            "2 PT sessions/month",
+            "Diet plan",
+            "Body composition analysis"
+          ],
+          "discount": "15% off"
+        },
+        {
+          "name": "Annual",
+          "duration": "12 Months",
+          "price": 19972,
+          "features": [
+            "Full gym access",
+            "Unlimited group classes",
+            "Premium locker",
+            "4 PT sessions/month",
+            "Quarterly diet plan",
+            "Priority booking",
+            "Guest passes"
+          ],
+          "discount": "25% off"
+        },
+        {
+          "name": "Personal Training",
+          "duration": "Per Session",
+          "price": 858,
+          "features": [
+            "One-on-one training",
+            "Customized workout",
+            "Progress tracking",
+            "Flexible timing"
+          ]
+        }
+      ]
+    },
+    "facilities_section": {
+      "title": "World-Class Facilities",
+      "subtitle": "Everything you need for an exceptional workout experience",
+      "facilities": [
+        {
+          "name": "Towel Service",
+          "icon": "🧺",
+          "description": "Fresh towels available for members"
+        },
+        {
+          "name": "Supplement Store",
+          "icon": "💊",
+          "description": "In-house supplement and nutrition store"
+        },
+        {
+          "name": "First Aid",
+          "icon": "🏥",
+          "description": "First aid facilities and trained staff"
+        },
+        {
+          "name": "Music System",
+          "icon": "🎵",
+          "description": "High-quality sound system with motivating playlists"
+        },
+        {
+          "name": "Drinking Water",
+          "icon": "💧",
+          "description": "RO purified drinking water stations"
+        },
+        {
+          "name": "Air Conditioned",
+          "icon": "❄️",
+          "description": "Fully air-conditioned workout spaces for comfortable training"
+        },
+        {
+          "name": "Juice Bar",
+          "icon": "🥤",
+          "description": "Fresh juice and protein shake bar"
+        }
+      ]
+    },
+    "faq_section": {
+      "title": "Frequently Asked Questions",
+      "faqs": [
+        {
+          "question": "Can I freeze my membership?",
+          "answer": "Yes, membership freezing is available for valid reasons such as medical issues or travel. Terms and conditions apply based on your membership type."
+        },
+        {
+          "question": "What should I bring for my workout?",
+          "answer": "We recommend bringing comfortable workout clothes, training shoes, a towel, and a water bottle. Lockers are available to store your belongings."
+        },
+        {
+          "question": "What are your operating hours?",
+          "answer": "We are open 6:00 AM - 10:00 PM. Our facility operates 7 days a week to accommodate your schedule."
+        },
+        {
+          "question": "What payment methods do you accept?",
+          "answer": "We accept cash, credit/debit cards, UPI payments, and bank transfers. EMI options are also available for annual memberships."
+        },
+        {
+          "question": "Do you provide diet plans?",
+          "answer": "Yes, our certified nutritionists can create personalized diet plans to complement your fitness goals. Diet consultation is included in premium memberships."
+        },
+        {
+          "question": "Is there a trial session available?",
+          "answer": "Yes, we offer a complimentary trial session for first-time visitors. This allows you to experience our facility and services before committing to a membership."
+        },
+        {
+          "question": "Is there a separate section for women?",
+          "answer": "Yes, we have a dedicated ladies-only section with female trainers for members who prefer a private workout environment."
+        },
+        {
+          "question": "Are group classes included in the membership?",
+          "answer": "Most group classes are included in our standard membership. Some specialized workshops or programs may have additional charges."
+        }
+      ]
+    },
+    "contact_section": {
+      "title": "Get In Touch",
+      "subtitle": "Ready to start your fitness journey? Contact us today!",
+      "address": "Plot No. 396, Rohini, Delhi",
+      "phone": "+91-8814854433",
+      "email": "fitness230@gmail.com",
+      "timing": "6:00 AM - 10:00 PM",
+      "map_embed": "https://maps.google.com/?q=Rohini+Delhi+gym"
+    },
+    "seo_content": {
+      "meta_title": "Iron Paradise Rohini - Best Gym in Rohini, Delhi | Fitness Center",
+      "meta_description": "Iron Paradise Rohini is a premier fitness center in Rohini, Delhi offering Personal Training, Group Classes, Body Transformation and more. Join 1593+ happy members today!",
+      "keywords": [
+        "gym in Rohini",
+        "fitness center Rohini Delhi",
+        "best gym Rohini",
+        "personal training Delhi",
+        "weight loss gym Delhi",
+        "personal training Rohini",
+        "group classes Rohini",
+        "body transformation Rohini",
+        "kickboxing Rohini",
+        "diet consultation Rohini"
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Lato:wght@300;400;700;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 345 71% 18%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 345 71% 18%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 345 71% 18%;
+
+    --primary: 345 71% 25%;
+    --primary-foreground: 345 10% 98%;
+
+    --secondary: 344 68% 27%;
+    --secondary-foreground: 345 10% 98%;
+
+    --muted: 345 10% 95%;
+    --muted-foreground: 345 10% 40%;
+
+    --accent: 345 10% 95%;
+    --accent-foreground: 345 71% 18%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 345 10% 98%;
+
+    --border: 345 20% 90%;
+    --input: 345 20% 90%;
+    --ring: 345 71% 25%;
+
+    --radius: 0.5rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fdf2f4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #a8204a;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #751c3e;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Page transitions */
+.page-transition {
+  animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

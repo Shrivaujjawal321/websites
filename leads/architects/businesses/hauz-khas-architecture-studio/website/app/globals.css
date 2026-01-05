@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Spectral:wght@400;600;700;800&family=Jost:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-midnight text-light font-jost;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-spectral;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --lavender-50: #faf8fc;
+    --lavender-100: #f5f0fa;
+    --lavender-600: #967bb6;
+    --violet: #8a2be2;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-body text-lavender-900 bg-lavender-50;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--lavender-100);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--lavender-600);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--violet);
+}

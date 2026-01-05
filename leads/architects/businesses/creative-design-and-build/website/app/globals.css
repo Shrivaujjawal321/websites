@@ -1,0 +1,186 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --sage-50: #f6f8f6;
+  --sage-100: #e3e9e3;
+  --sage-200: #c7d3c7;
+  --sage-300: #a1b5a1;
+  --sage-400: #7a927a;
+  --sage-500: #5f765f;
+  --sage-600: #4a5d4a;
+  --sage-700: #3d4c3d;
+  --sage-800: #333f33;
+  --sage-900: #2c352c;
+
+  --cream-50: #fdfcfb;
+  --cream-100: #faf8f5;
+  --cream-200: #f5f1ea;
+  --cream-300: #ebe5da;
+  --cream-400: #dfd5c5;
+  --cream-500: #d1c3ac;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-assistant), sans-serif;
+  line-height: 1.7;
+  color: var(--sage-900);
+  background-color: var(--cream-50);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-sorts-mill-goudy), serif;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--sage-800);
+}
+
+h1 {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+}
+
+h3 {
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+h4 {
+  font-size: clamp(1.25rem, 2.5vw, 2rem);
+}
+
+p {
+  font-size: clamp(1rem, 2vw, 1.125rem);
+  line-height: 1.8;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .dotted-surface {
+    background-image: radial-gradient(circle, var(--sage-300) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+
+  .dotted-surface-light {
+    background-image: radial-gradient(circle, var(--sage-200) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+
+  .sage-gradient {
+    background: linear-gradient(135deg, var(--sage-600) 0%, var(--sage-800) 100%);
+  }
+
+  .cream-gradient {
+    background: linear-gradient(135deg, var(--cream-50) 0%, var(--cream-200) 100%);
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply py-16 md:py-24 lg:py-32;
+  }
+
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn-primary {
+    @apply px-8 py-3.5 bg-sage-700 text-cream-50 font-medium rounded-none
+           hover:bg-sage-800 transition-all duration-300
+           hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0
+           font-body uppercase tracking-wider text-sm;
+  }
+
+  .btn-secondary {
+    @apply px-8 py-3.5 bg-transparent text-sage-700 font-medium rounded-none
+           border-2 border-sage-700 hover:bg-sage-700 hover:text-cream-50
+           transition-all duration-300 font-body uppercase tracking-wider text-sm;
+  }
+
+  .card-hover {
+    @apply transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl;
+  }
+
+  .link-underline {
+    @apply relative after:absolute after:bottom-0 after:left-0 after:h-0.5
+           after:w-0 after:bg-sage-700 after:transition-all after:duration-300
+           hover:after:w-full;
+  }
+}
+
+/* Smooth reveal animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.reveal.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger animation for children */
+.stagger > * {
+  opacity: 0;
+  animation: fadeUp 0.6s ease-out forwards;
+}
+
+.stagger > *:nth-child(1) { animation-delay: 0ms; }
+.stagger > *:nth-child(2) { animation-delay: 100ms; }
+.stagger > *:nth-child(3) { animation-delay: 200ms; }
+.stagger > *:nth-child(4) { animation-delay: 300ms; }
+.stagger > *:nth-child(5) { animation-delay: 400ms; }
+.stagger > *:nth-child(6) { animation-delay: 500ms; }
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--cream-100);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--sage-500);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--sage-700);
+}
+
+/* Selection color */
+::selection {
+  background-color: var(--sage-400);
+  color: var(--cream-50);
+}
